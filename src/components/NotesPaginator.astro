@@ -10,31 +10,40 @@ const { current, total } = Astro.props;
 const pages = Array.from({ length: total }, (_, i) => i + 1);
 ---
 
-<div class="paginator-list">
-  {
-    total > 1 && (
-      <span class="pagination">
+{
+  total > 1 && (
+    <nav class="pager" aria-label="Notes pages">
+      <ul class="pager__list">
         {current > 1 && (
-          <a class="page-prev" href={notesPageUrl(current - 1)}>
-            &laquo; Prev
-          </a>
-        )}
-        {pages.map((n) =>
-          n === current ? (
-            <div class="paginator-current">Page {n}</div>
-          ) : (
-            <a class="page-number" href={notesPageUrl(n)}>
-              /{n}
+          <li class="pager__item pager__item--prev">
+            <a class="pager__link" href={notesPageUrl(current - 1)} rel="prev">
+              <span aria-hidden="true">⇐</span> Prev
             </a>
-          )
+          </li>
         )}
+        {pages.map((n) => (
+          <li class="pager__item pager__item--num">
+            {n === current ? (
+              <span class="pager__link is-current" aria-current="page">
+                <span class="sr-only">Page </span>
+                {n}
+              </span>
+            ) : (
+              <a class="pager__link" href={notesPageUrl(n)}>
+                <span class="sr-only">Page </span>
+                {n}
+              </a>
+            )}
+          </li>
+        ))}
         {current < total && (
-          <a class="page-next" href={notesPageUrl(current + 1)}>
-            Next &raquo;
-          </a>
+          <li class="pager__item pager__item--next">
+            <a class="pager__link" href={notesPageUrl(current + 1)} rel="next">
+              Next <span aria-hidden="true">⇒</span>
+            </a>
+          </li>
         )}
-      </span>
-    )
-  }
-  <br />
-</div>
+      </ul>
+    </nav>
+  )
+}
