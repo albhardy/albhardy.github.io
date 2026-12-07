@@ -81,7 +81,9 @@ export function imageFullHtml(attrs, { manifest = {}, priority = false } = {}) {
       },
       sizes
     );
-    return `<figure class="image-full${full}">\n${img}\n<figcaption>${attrs.caption}</figcaption>\n</figure>`;
+    // An empty caption still means "show as a figure", but without an empty caption box.
+    const caption = attrs.caption.trim() ? `\n<figcaption>${attrs.caption}</figcaption>` : '';
+    return `<figure class="image-full${full}">\n${img}${caption}\n</figure>`;
   }
 
   const style = attrs.height ? ` style="height:${attr(attrs.height)}"` : '';
