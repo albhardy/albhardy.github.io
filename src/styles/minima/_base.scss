@@ -73,7 +73,7 @@ img {
 /**
  * Figures
  */
-figure > img {
+figure > img, figure > picture > img {
   display: block;
 }
 
@@ -234,7 +234,7 @@ pre {
 }
 
 .grey {
-  color: #828282;
+  color: #727272;
 }
 
 // .svg-icon {

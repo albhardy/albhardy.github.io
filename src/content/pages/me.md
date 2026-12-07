@@ -111,7 +111,7 @@ My professional journey has evolved over time; I have assembled [external refere
 .project__item .project__title, .project__item .project__date{
    font-size:1.2rem;
    margin:0;
-   font-family:"Roboto", sans-serif;
+   font-family: var(--font-roboto);
 }
 .project__item .project__title{
    font-weight:600;

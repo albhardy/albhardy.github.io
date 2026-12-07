@@ -23,9 +23,9 @@ const { groups, viewAll, style } = Astro.props;
   {
     groups.map((group, g) => (
       <div class={g === 0 ? 'project__container' : 'project__container__next'}>
-        <h4 class={g === 0 ? 'project__year' : 'project__year project__year__next'} id={`${group.year}-ref`}>
+        <h2 class={g === 0 ? 'project__year' : 'project__year project__year__next'} id={`${group.year}-ref`}>
           Year {group.year}
-        </h4>
+        </h2>
         <div class="project__list">
           {group.items.map((item) => (
             <a class="project__item" href={item.href}>

@@ -26,7 +26,7 @@ const title = 'Notes and Scribbles';
         {
           groups.map((group) => (
             <Fragment>
-              <h4 class="note__year" id={`${group.year}-ref`}>Year {group.year}</h4>
+              <h2 class="note__year" id={`${group.year}-ref`}>Year {group.year}</h2>
               <ul class="note-list">
                 {group.items.map((note) => (
                   <li>

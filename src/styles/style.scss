@@ -1,6 +1,4 @@
-@import
-  url('https://fonts.googleapis.com/css?family=Oswald'),
-  url('https://fonts.googleapis.com/css?family=Roboto');
+// Oswald and Roboto are self-hosted through Astro's fonts config (astro.config.mjs).
 
 // Font files live in public/assets/fonts.
 $fa-font-path: "/assets/fonts";
@@ -24,16 +22,176 @@ $fa-font-path: "/assets/fonts";
   border: 0;
 }
 
+/* Minima colours this text with $brand-color (#828282, 3.8:1); use the accessible grey instead.
+   ($brand-color itself is kept because Minima derives border and table tints from it.) */
+.footer-col-wrapper,
+.social-links,
+.post-meta,
+blockquote {
+  color: $grey-color;
+}
+
 /* --------------------------------
-Full-width image blocks (`::image-full{... type="full"}`).
-Replaces the old trick of closing the page wrapper from inside the content.
+Content headings renumbered by the Markdown plugin keep the size of the level they were
+written at: `.h3` is an h2 that looks like Minima's .post-content h3, and so on.
+-------------------------------- */
+.post-content {
+  .h1 {
+    @include relative-font-size(2.625);
+    letter-spacing: -1px;
+    line-height: 1.15;
+    margin-top: $spacing-unit * 2;
+  }
+  .h2 {
+    @include relative-font-size(1.75);
+    margin-top: $spacing-unit * 2;
+    @media screen and (min-width: $on-large) {
+      @include relative-font-size(2);
+    }
+  }
+  .h3 {
+    @include relative-font-size(1.375);
+    margin-top: $spacing-unit * 2;
+    @media screen and (min-width: $on-large) {
+      @include relative-font-size(1.625);
+    }
+  }
+  .h4 {
+    @include relative-font-size(1.25);
+    margin-top: $spacing-unit;
+  }
+  .h5 {
+    @include relative-font-size(1.125);
+    margin-top: $spacing-unit;
+  }
+  .h6 {
+    @include relative-font-size(1.0625);
+    margin-top: $spacing-unit;
+  }
+}
+
+/* --------------------------------
+Year headings (h2 for a correct heading order; same size as the h4 they replace)
+-------------------------------- */
+h2.note__year,
+h2.project__year {
+  font-size: 1em;
+}
+.post-content h2.note__year,
+.post-content h2.project__year {
+  @include relative-font-size(1.25);
+  margin-top: $spacing-unit;
+}
+
+/* --------------------------------
+Image blocks (`::image-full{...}`)
 -------------------------------- */
 .page-content {
   overflow-x: clip;
 }
+// Full-width blocks (`type="full"`).
 .is-full-bleed {
   width: 100vw;
   position: relative;
   left: 50%;
   margin-left: -50vw;
+}
+// Figures: <picture> must not change the figure's layout.
+.image-full picture {
+  display: contents;
+}
+.image-full img.has-intrinsic-size {
+  height: auto;
+}
+// Banners: a cropped image filling a fixed-height box (was a CSS background image).
+.BannerImage--img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+  object-position: 50% 50%;
+}
+
+/* --------------------------------
+Embedded video
+-------------------------------- */
+// Players not wrapped in .video-container scale to the content width.
+.post-content :not(.video-container) > iframe[src*="player.vimeo.com"],
+.yt-facade {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  margin-bottom: $spacing-unit / 2;
+}
+.video-container > .yt-facade {
+  position: absolute;
+  inset: 0;
+  height: 100%;
+  margin: 0;
+}
+
+// YouTube placeholder: a thumbnail and play button; the player loads on click.
+.yt-facade {
+  position: relative;
+  background: #000;
+  overflow: hidden;
+
+  iframe {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+  }
+}
+.yt-facade__button {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+
+  img {
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    object-fit: cover;
+  }
+
+  &:focus-visible {
+    outline: 3px solid $custom-brand-color-primary;
+    outline-offset: -3px;
+  }
+}
+.yt-facade__play {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 72px;
+  height: 72px;
+  margin: -36px 0 0 -36px;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.7);
+  transition: background 0.2s ease;
+
+  &::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    margin: -14px 0 0 -9px;
+    border-style: solid;
+    border-width: 14px 0 14px 24px;
+    border-color: transparent transparent transparent #fff;
+  }
+}
+.yt-facade__button:hover .yt-facade__play,
+.yt-facade__button:focus-visible .yt-facade__play {
+  background: $custom-brand-color-primary;
 }

@@ -4,11 +4,13 @@
 @import "../custom/mixin-grid";
 
 // Define defaults for each variable.
-$base-font-family1: 'Oswald',sans-serif !default;
+// Font families are self-hosted through Astro's fonts config (astro.config.mjs).
+$base-font-family1: var(--font-oswald) !default;
 $base-font-family2: 'Playfair Display', serif;
-$base-font-family3: 'Roboto',sans-serif;
+$base-font-family3: var(--font-roboto);
 $base-font-size: 18px !default;
-$custom-brand-color-primary:#f51010; //#f92672;
+// Was #f51010; darkened slightly to reach a 4.5:1 text contrast ratio.
+$custom-brand-color-primary:#e60e0e; //#f92672;
 
 
 //Used in Homepage and Section Title
@@ -208,7 +210,7 @@ Figure Caption
 https://stackoverflow.com/questions/8572952/border-length-smaller-than-div-width
 
 -------------------------------- */
-figure > img{
+figure > img, figure > picture > img{
   margin: 0 auto;
 }
 figcaption {
@@ -231,7 +233,7 @@ figcaption:before {
   border-top: 5px solid $grey-color-light;
 }
 @include small-screen() {
-  figure > img{
+  figure > img, figure > picture > img{
     height: auto;
   }
 }
@@ -472,7 +474,7 @@ SEARCH
 
 -------------------------------- */
 .result-category{
-  color:#828282;
+  color:#727272;
 }
 
  @include small-screen() {

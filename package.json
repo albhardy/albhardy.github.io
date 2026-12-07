@@ -8,6 +8,7 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
+    "images": "node scripts/optimize-images.mjs",
     "astro": "astro"
   },
   "author": "Albert Hardy",
@@ -19,6 +20,7 @@
     "unist-util-visit": "^5.2.0"
   },
   "devDependencies": {
-    "sass": "^1.108.2"
+    "sass": "^1.108.2",
+    "sharp": "^0.35.6"
   }
 }

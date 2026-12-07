@@ -27,12 +27,19 @@ const links = NAVIGATION.map((link) => ({ ...link, active: path.includes(link.ur
     </ul>
   </nav>
 
-  <a class="cd-primary-nav-trigger" href="#">
+  <a
+    class="cd-primary-nav-trigger"
+    href="#primary-nav"
+    role="button"
+    aria-label="Menu"
+    aria-expanded="false"
+    aria-controls="primary-nav"
+  >
     <span class="cd-menu-text">Menu</span><span class="cd-menu-icon"></span>
   </a>
 </header>
-<nav>
-  <ul class="cd-primary-nav">
+<nav aria-label="Pages">
+  <ul class="cd-primary-nav" id="primary-nav">
     <li class="cd-label">Pages</li>
     {
       links.map((link, i) => (
@@ -47,3 +54,53 @@ const links = NAVIGATION.map((link) => ({ ...link, active: path.includes(link.ur
     }
   </ul>
 </nav>
+
+<script>
+  // Header behaviour (was assets/js/navigation.js with jQuery).
+  const WIDE = 1170; // same breakpoint as _header-fullscreen.scss
+  const header = document.querySelector<HTMLElement>('.cd-header');
+  const trigger = document.querySelector<HTMLElement>('.cd-primary-nav-trigger');
+  const nav = document.querySelector<HTMLElement>('.cd-primary-nav');
+  const icon = document.querySelector<HTMLElement>('.cd-menu-icon');
+
+  // On wide screens, hide the header while scrolling down and show it when scrolling up.
+  if (header && document.documentElement.clientWidth > WIDE) {
+    const headerHeight = header.offsetHeight;
+    let previousTop = 0;
+    window.addEventListener(
+      'scroll',
+      () => {
+        const currentTop = window.scrollY;
+        if (currentTop < previousTop) {
+          if (currentTop > 0 && header.classList.contains('is-fixed')) header.classList.add('is-visible');
+          else header.classList.remove('is-visible', 'is-fixed');
+        } else {
+          header.classList.remove('is-visible');
+          if (currentTop > headerHeight && !header.classList.contains('is-fixed')) header.classList.add('is-fixed');
+        }
+        previousTop = currentTop;
+      },
+      { passive: true }
+    );
+  }
+
+  // Open / close the full-screen menu.
+  function toggleMenu(event: Event) {
+    event.preventDefault();
+    if (!header || !nav || !trigger) return;
+    const open = !nav.classList.contains('is-visible');
+    icon?.classList.toggle('is-clicked', open);
+    header.classList.toggle('menu-is-open', open);
+    nav.classList.toggle('is-visible', open);
+    trigger.setAttribute('aria-expanded', String(open));
+    // Change the body overflow after the transition (Firefox breaks transitions otherwise).
+    nav.addEventListener('transitionend', () => document.body.classList.toggle('overflow-hidden', open), {
+      once: true,
+    });
+  }
+
+  trigger?.addEventListener('click', toggleMenu);
+  trigger?.addEventListener('keydown', (event) => {
+    if (event.key === ' ') toggleMenu(event);
+  });
+</script>

@@ -34,5 +34,16 @@ const { wrap = true, ...head } = Astro.props;
       }
     </main>
     <Footer />
+    <script>
+      // Load a YouTube player only when its placeholder is clicked (see src/plugins/remark-site.mjs).
+      document.addEventListener('click', (event) => {
+        const button = (event.target as Element | null)?.closest?.('.yt-facade__button');
+        const facade = button?.parentElement;
+        const template = facade?.querySelector('template');
+        if (!facade || !template) return;
+        facade.replaceChildren(template.content.cloneNode(true));
+        facade.querySelector('iframe')?.focus();
+      });
+    </script>
   </body>
 </html>

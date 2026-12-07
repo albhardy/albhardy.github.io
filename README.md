@@ -47,6 +47,11 @@ Put the image block on its own line, with a blank line before and after:
 
 Plain Markdown images (`![alt](/assets/images/...)`) also work.
 
+After adding or replacing images, run `npm run images`. It writes resized WebP versions
+(`<name>-800w.webp`, `<name>-1600w.webp`) next to each JPG/PNG and records image sizes in
+`src/data/images.json`; image blocks then serve the WebP versions automatically. Originals are
+never changed. Commit the generated files with the images.
+
 ### Editing in the browser
 
 Netlify CMS is available at `/admin/` (configuration in `public/admin/config.yml`).
