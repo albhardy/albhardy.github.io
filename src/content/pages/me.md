@@ -28,19 +28,23 @@ From 2014, [community hackathons](/projects/) organised by [UP Singapore](https:
 
 **Social value creation R&D (2016–now).** I joined NEC Laboratories Singapore as its first team member with a design background. The work described above started here, from mobility projects such as [ALLY](/projects/2019-10-itswc-ally/) to open innovation with partners.
 
-## Recognition
+## Patents and Awards
 
-**Patent Submissions**
+**Patents**
 <div class="project__container">
     <div class="project__list">
-       <a class="project__item" href="https://patents.google.com/patent/JP2021177379A/">
+       <div class="project__item">
+          <div class="project__date"><time datetime="">2024 </time></div>
+          <div class="project__title"><a href="https://patents.google.com/patent/WO2025057587A1/en">Information processing apparatus, information processing method, and program</a> <div class="project__subtitle">Filed</div></div>
+        </div>
+       <div class="project__item">
           <div class="project__date"><time datetime="">2020 </time></div>
-          <div class="project__title">Method and device for adaptively optimizing limited resource <div class="project__subtitle">Filed</div></div>
-        </a>
-        <a class="project__item" href="https://patents.google.com/patent/WO2020049981A1/">
+          <div class="project__title"><a href="https://patents.google.com/patent/JP2021177379A/">Method and device for adaptively optimizing limited resource</a> <div class="project__subtitle">Filed</div></div>
+        </div>
+        <div class="project__item">
           <div class="project__date"><time datetime="">2018 </time></div>
-          <div class="project__title">An apparatus and a method for adaptively managing event-related data in a control room  <div class="project__subtitle">Filed</div></div>
-       </a>
+          <div class="project__title"><a href="https://patents.google.com/patent/WO2020049981A1/">An apparatus and a method for adaptively managing event-related data in a control room</a> <div class="project__subtitle">Filed · <a href="https://patents.google.com/patent/JP7279776B2/en">Granted in Japan</a></div></div>
+       </div>
     </div>
 </div>
 
@@ -48,6 +52,18 @@ From 2014, [community hackathons](/projects/) organised by [UP Singapore](https:
 **Awards**
 <div class="project__container" style="margin-bottom:2rem">
     <div class="project__list">
+       <div class="project__item">
+          <div class="project__date"><time datetime="">2026</time></div>
+          <div class="project__title">NEC Service Excellence Award (Group) for CFO Corner at Singapore FinTech Festival</div>
+       </div>
+       <div class="project__item">
+          <div class="project__date"><time datetime="">2025</time></div>
+          <div class="project__title">NEC Service Excellence Award (Group) for AI Concierge at Singapore FinTech Festival</div>
+       </div>
+       <div class="project__item">
+          <div class="project__date"><time datetime="">2024</time></div>
+          <div class="project__title">NEC Service Excellence Award (Group) for AI Concierge at Milipol Asia-Pacific and NLB Blackbox</div>
+       </div>
        <div class="project__item">
           <div class="project__date"><time datetime="">2019</time></div>
           <div class="project__title">NEC APAC Innovation Award for <a href="/projects/2019-10-itswc-ally/">Project Ally</a></div>
