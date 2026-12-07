@@ -4,9 +4,7 @@ export const SITE = {
   title: '+ Albert',
   name: 'Albert',
   author: 'Albert Hardy',
-  email: 'albert@tanutama.com',
-  description:
-    'Integrative Design for Impact : Navigating Toward a Sustainable and Equitable Future.',
+  description: 'Shaping a human-centred, sustainable future.',
   social: { twitter: 'alberthardy', linkedin: 'alberthardy' },
   notesPerPage: 5,
 };

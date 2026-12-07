@@ -22,10 +22,14 @@
 
 .intro {
   margin-bottom: ($spacer * 0);
-  &__pre,
-  &__post {
+  &__pre {
     text-transform: uppercase;
     letter-spacing: 4px;
+  }
+  // The description is a full sentence: keep it in normal case for readability.
+  &__post {
+    font-size: 1.15rem;
+    line-height: 1.6;
   }
   &__main {
     font-size: 1.8rem;

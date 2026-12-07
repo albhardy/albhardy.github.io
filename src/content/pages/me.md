@@ -3,67 +3,32 @@ layout: page
 title: About
 permalink: /me/
 ---
-<!-- <h2 class='sublead'> Social Value Design Practitioner </h2> -->
 
-<!-- <h3 class='sublead'>Purpose driven Product Designer with over 20 years of experience based in Singapore. </h3> -->
+## Navigating the Unknown, Designing for People
 
-<!-- **I bootstrap ideas with pragmatic user experience, technology feasibility and business model viability toward larger societal impacts. Bring agility, integrative thinking and collaborative mindset to intuit trends, latent needs, and anticipate future. Proficient in design thinking, data visualisation and rapid prototyping.** -->
+__Most of my work starts before anyone knows what the answer looks like. I help organisations make sense of what technology now allows, test early ideas with prototypes, and find designs that work for people and the business.__
 
-## Harnessing Innovation for Societal Progress
+### What I do
 
-__Guided by vision for a more equitable and sustainable world, I set personal mission to discern emerging innovations, uncover hidden needs, and anticipate future possibilities. Collaborating with stakeholders, I translate abstract ideas into tangible solutions by aligning the potential of technologies and the realities of business.__
+**Make sense of emerging technology.** At [NEC Laboratories Singapore](https://sg.nec.com/en_SG/about/about-nec-asia-pacific/nec-labs-singapore/index.html), I work with early research in video analytics and recognition AI, digital identity, recommendation systems and natural language processing, across public safety, transport, tourism, hospitality and healthcare. My part is working out where a technology is useful, and for whom.
 
-<!-- #InnovationForSocialImpact -->
+**Prototype with people.** I set up the lab's user experience practice and helped launch the [Advanced Centre for Experimentation](https://www.nec.com/en/press/201708/global_20170803_01.html) in 2017, a living lab for building proofs-of-concept with customers and partners. Recent work includes [The GEAR](/projects/2023-08-Kajima-TheGear/), Kajima's innovation hub for human-centric, sustainable workplaces, where NEC is a technology partner.
 
-### Web 1.0 & Information Studies (2001 - 2006)
+**Shape the business case.** I lead business design for new platforms, products and services: value propositions, partnerships and the path from research to market.
 
-I earned my degree in [Computer Engineer](https://www.ntu.edu.sg/) and embarked on my professional journey as a Web Designer at [Singapore Network Services](https://hbr.org/1992/05/singapore-invests-in-the-nation-corporation) (Now [CrimsonLogic](https://www.crimsonlogic.com/)). In this role, I contributed to the design of Corporate Intranet and Internet products related to Legal, Trade and Logistics sectors such as TradeNet, TradePallette, TradeXChange, EFS, Lawnet, and AsianConnect.
+### Where I come from
 
-Within our team, we created animated intros and interactive demos utilizing Macromedia Flash and ActionScript. Embracing Rich Internet Application concept, we introduced new user experience that combine responsiveness of desktop and intelligence of online web. My understanding of architectural requirements deepened when our team undertook the challenge of developing a CRM Rich Internet Application for an in-house call center, which was featured during Macromedia Product Launch in 2004.
+**Web design and HCI (2001–2006).** After a degree in [Computer Engineering](https://www.ntu.edu.sg/), I joined Singapore Network Services (now [CrimsonLogic](https://www.crimsonlogic.com/)) as a web designer for legal, trade and logistics platforms such as TradeNet and LawNet. Our team built Rich Internet Applications in Flash, including a call-centre CRM shown at Macromedia's 2004 product launch. Alongside, I completed a part-time [Master's in Information Studies](https://www.ntu.edu.sg/education/graduate-programme/master-of-science-in-information-studies), focusing on human-computer interaction.
 
-Other technical projects that I contributed were Corporate Design System based on JSP Tag Library and TrustSg project, a nationwide digital trust mark initiative by the National Trust Council. This initiative aimed to instill confidence in e-commerce transactions through motion and dynamically generated watermarks. Through close collaboration with administrators and the technical development team, my interest in systems administration & operations grew, leading me to obtain Microsoft Certification as a System Administrator for Windows Server 2003.
+**Instructional design (2006–2008).** As a visual designer at ICUS, a corporate e-learning provider, I designed interactive courses for aviation, banking and consulting professionals. Instructional designers taught me to design for how adults learn: clear structure, motivation and engagement.
 
-Simultaneously, as the awareness of design's broader applications and the rise of the Social Web unfolded, I pursued part-time [Postgraduate on Information Studies](https://www.ntu.edu.sg/education/graduate-programme/master-of-science-in-information-studies). This endeavor aimed to enhance my skills in Human-Computer Interaction (HCI) and traditional as well as digital information asset management.
+**Corporate R&D and hackathons (2008–2016).** At ST Electronics (now [ST Engineering](https://www.stengg.com/)), I helped conceptualise command-and-control systems such as [iSAAC](/projects/2010-2-singaporeairshow/) for airport operations and SCDF's [emergency response system ACES](https://www.dsta.gov.sg/latest-news/news-releases/news-releases-2009/fact-sheet-contract-signing-ceremony-for-scdfs-next-generation-command-and-control-system). My role grew into project and product management. In an organisation built around structured, plan-driven project delivery, I introduced user-centred design alongside Agile development, both still relatively new there at the time. Complex systems work better when the people who operate them help shape the design.
 
-<!-- During that period, Macromedia Dreamweaver and ["spacer.gif"](https://en.wikipedia.org/wiki/Spacer_GIF) were the way we did UI design. In 2003, [CSS Zen Garden](http://www.csszengarden.com/) appeared - inspiring designers to adopt cleaner HTML based on Web Standard. Combining CSS and JSP Tag Library, we developed primitive version of “Design System” to promote consistent and reusable user interfaces.  -->
+From 2014, [community hackathons](/projects/) organised by [UP Singapore](https://upsingapore.com/) became my place to prototype ideas on ageing, health, tourism and port operations with people from the public, private and people sectors. They moved my work toward social impact.
 
-### Elearning and Gamification (2006 - 2008)
-I joined as Visual Designer of ICUS, one of leading [corporate eLearning service providers](https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches/archived/ida/speeches/2001/20061218103646), to craft interactive content tailored that enrich the learning journey of Aviation, Banking, and Consulting professionals.
+**Social value creation R&D (2016–now).** I joined NEC Laboratories Singapore as its first team member with a design background. The work described above started here, from mobility projects such as [ALLY](/projects/2019-10-itswc-ally/) to open innovation with partners.
 
-During my time at ICUS, I gained valuable insights from instructional designers in incorporating adult learning principles. This approach aimed to enhance clarity, motivation, and engagement in the learning materials we developed. The company's robust visual design, project management and collaborative team culture also enabled us to establish strong connections with our clients.
-
-In 2007, ICUS was acquired by the UK-based Academee and eventually by  [Oliver Wyman](https://www.oliverwyman.com/media-center/2008/oliver-wyman-acquires-academee.html) in April 2008, marking a significant milestone in the company's growth.
-
-### Web 2.0, Corporate R&D and Hackathons (2008 - 2016)
-I moved to the Technology Office department at ST Electronics Info-Software Systems (now [ST Engineering](https://www.stengg.com/)), a prominent ICT player in Singapore. This marked my entry into the Corporate R&D realm as Individual Contributor in conceptualizing and envisioning innovative solutions for both internal and external clients.
-
-Notable projects that received public attention include [iSAAC for Airport Operations](https://apps.dtic.mil/sti/citations/ADA608625), showcased during the Singapore Airshow 2010, and the SCDF [Advanced C3 Emergency System (ACES)](https://www.dsta.gov.sg/latest-news/news-releases/news-releases-2009/fact-sheet-contract-signing-ceremony-for-scdfs-next-generation-command-and-control-system), commissioned in late November 2013.
-
-My role evolved beyond design, encompassing project and product management. I closely collaborated with engineering and business teams, overseeing aspects such as requirements, design, roadmap planning, execution, funding, and KPI monitoring. This period witnessed the growing recognition of User Experience design, prompting the integration of User-Centered Design with Agile development practices—an unconventional approach in the context of the prevailing project engineering culture.
-
-In addition to my primary responsibilities, I took on the role of CTO Secretary, handling diverse tasks in support of the CTO's agenda across various ST Electronics subsidiaries. This required effective communication and coordination with senior management.
-
-Outside of my professional work, I became involved in "community hackathons" organized by [Urban Prototyping (UP) Singapore](https://upsingapore.com/) since 2014. These events provided a platform for individuals from the public, private, and people sectors to collaborate on addressing socio-economic and environmental challenges such as aging, health, tourism, and maritime port activities.
-
-Participating in these hackathons was a roller coaster experience with numerous highs and lows—from pitching ideas to realizing them. The process fueled my inspiration and motivation to drive positive social change through the application of design thinking, prototyping, business models, and value proposition design. The desire to make a meaningful social impact became a pivotal factor in my decision to transition to my next professional endeavor.
-
-### Social Value Creation R&D (2016 - Now)
-After eight years, I transitioned to [NEC Laboratories Singapore (NLS)](https://sg.nec.com/en_SG/about/about-nec-asia-pacific/nec-labs-singapore/index.html), established in 2013 as one of the global R&D labs of NEC Corporation. With a legacy dating back to 1899, NEC has consistently pioneered innovations from the depths of the sea to the outer reaches of space, driven by a commitment to creating societal value and fostering a more sustainable world.
-
-Being the first NLS member with a design background, I played a pivotal role in introducing and establishing the User Experience Design Practice. In 2017, we inaugurated the [Advanced Center for Experimentation](https://www.nec.com/en/press/201708/global_20170803_01.html), serving as a dynamic "living lab" for collaboratively creating innovative solutions with our customers and partners.
-
-Our core mission is to leverage early R&D technologies for Proof-of-Concepts and Open Innovation initiatives. These technologies cover a broad spectrum of Video Analytics and Recognition AI (including Face, Behavior, Gaze, Pose, Vehicle, and more), alongside Digital Identity, Recommendation Systems and Natural Language Processing. My experience extends across various domains, including Public Safety, Transport Mobility, Tourism, Hospitality, and Healthcare.
-
-At present, I lead Business Design initiatives, spearheading the exploration of new platforms, products, and services. In this capacity, I leverage design expertise to expand our collaborative research works and accelerate time-to-market, contributing to the advancement of our mission.
-
-## Contributions
-<!-- As member of R&D organisations, we put relentless pursuit of innovation. Following are notable initiatives that demonstrate our contributions toward Business and Social Value Creation Principles.  -->
-
-<!-- - FY2019 : **NEC APAC Innovation Award for Project ALLY**
-- 1H FY2019 : **NEC APAC Innovation Award for Asian Transportation Society (Best Paper and Presentation Award)**
-- 1H FY2018 : **NEC Corporation Certificate of Achievements Award on Creation of Advanced Centre for Experimentation (ACE)**
-- 2H FY2017 : **NEC APAC Innovation Award for  Ministry of Home Affairs Multi-Analytics Integrated System Project** -->
-
+## Recognition
 
 **Patent Submissions**
 <div class="project__container">
@@ -85,8 +50,8 @@ At present, I lead Business Design initiatives, spearheading the exploration of 
     <div class="project__list">
        <div class="project__item">
           <div class="project__date"><time datetime="">2019</time></div>
-          <div class="project__title">NEC APAC Innovation Award for Project Ally</div>
-          <div class="project__title">NEC APAC Innovation Award for Asian Transportation Society Best Paper & Presentation</div>
+          <div class="project__title">NEC APAC Innovation Award for <a href="/projects/2019-10-itswc-ally/">Project Ally</a></div>
+          <div class="project__title">NEC APAC Innovation Award for <a href="/projects/2019-08-atrans/">Asian Transportation Society Best Paper & Presentation</a></div>
        </div>
       <div class="project__item">
           <div class="project__date"><time datetime="">2018</time></div>
@@ -98,11 +63,10 @@ At present, I lead Business Design initiatives, spearheading the exploration of 
        </div>
      </div>
 </div>
-<!---->
 
 <div class="custom-divider"></div>
 
-My professional journey has evolved over time; I have assembled [external references](/ref) to my past works and projects, providing a window into its development and narrative. [Numerous courses and workshops](/workshops) also played a pivotal role for my personal and professional development, equipping me with practical skills and deepening my self-awareness. My aspiration is to leverage this knowledge to foster meaningful change through collaborative and innovative design approaches.
+My work has evolved over time. The [external references](/ref) collect past projects and what others have written about them, and the [courses and workshops](/workshops) list what I've learned along the way, with notes and links for anyone exploring the same fields. Both reflect the same aim: collaborative, innovative design that leads to meaningful change.
 
 <style>
 .project__item {

@@ -39,8 +39,8 @@ const { groups, viewAll, style } = Astro.props;
             </a>
           ))}
           {viewAll && g === groups.length - 1 && (
-            <a class="project__item" href={viewAll.href}>
-              <div class="project__viewall">{viewAll.label} &rArr;</div>
+            <a class="project__item project__item--viewall" href={viewAll.href}>
+              <span class="project__viewall">{viewAll.label} &rArr;</span>
             </a>
           )}
         </div>

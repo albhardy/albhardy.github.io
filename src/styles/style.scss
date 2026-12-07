@@ -31,6 +31,36 @@ blockquote {
   color: $grey-color;
 }
 
+/* Footer: on wide screens the description sits flush with the right edge of the footer line. */
+@media screen and (min-width: $on-medium) {
+  .footer-col-3 {
+    text-align: right;
+  }
+}
+
+/* "View more projects": a centred button instead of a right-aligned link with a rule above it. */
+a.project__item--viewall {
+  display: block;
+  text-align: center;
+  margin-top: $spacing-unit;
+}
+a.project__item--viewall .project__viewall {
+  float: none;
+  display: inline-block;
+  min-width: 0;
+  margin: 0;
+  padding: 10px 24px;
+  border: 1px solid currentColor;
+  border-radius: 999px;
+  letter-spacing: 1px;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+a.project__item--viewall:hover .project__viewall,
+a.project__item--viewall:focus-visible .project__viewall {
+  background: $custom-brand-color-primary;
+  color: #fff;
+}
+
 /* --------------------------------
 Content headings renumbered by the Markdown plugin keep the size of the level they were
 written at: `.h3` is an h2 that looks like Minima's .post-content h3, and so on.
