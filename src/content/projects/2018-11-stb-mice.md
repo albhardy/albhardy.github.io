@@ -4,13 +4,13 @@ title: STB Tourism Innovation Challenge for MICE 2018
 image_path: 
 orderid: 26
 date: 2018-11-15
-blurb: 'Track event delegates to improve coordination and hospitality'
+blurb: 'Track event delegates and VIPs to improve coordination and hospitality'
 ---
 
 ::image-full{file="/2018/11/stbmice-1.jpg" alt="STB Tourism Innovation Challenge" height="250px"}
 
 <!--more-->
-Singapore Tourism Board (STB) partnered SACEOS to launch the Tourism Innovation Challenge for MICE, as a means to crowd-source amongst the technology community for new and innovative solutions to foster technology adoption, address problems and enable the MICE industry to stay ahead of the competition. 
+Singapore Tourism Board (STB) partnered with the Singapore Association of Convention & Exhibition Organisers & Suppliers (SACEOS) to launch the Tourism Innovation Challenge for MICE (meetings, incentives, conventions and exhibitions). It invited the technology community to propose solutions that help the MICE industry adopt technology, solve problems and stay ahead of the competition.
 
 There are 7 challenges organised into 3 categories:   
 
@@ -30,12 +30,12 @@ There are 7 challenges organised into 3 categories:
 7. How might we enable different stakeholders in the event value chain to measure and account for waste generated at each event, so they can develop an appropriate plan to reduce waste?
 
 
-## Challenge 3 : Tracking people movement - Pinpoint the location of VIPs or special guests
+## Challenge 5: Pinpoint the location of VIPs or special guests
 
 **Challenge Description**  
 _Large events take up multiple floors and have complex layouts that make wayfinding challenging. Event organisers attach dedicated staffers to special or important attendees  (e.g. the speakers, VIPs, and other special guests) to keep tabs on their locations around the venue so that they do not miss key engagements. Event Organiser currently need  to assign “Liaison Officers” or "Drivers" for updates which is a hassle, manpower intensive and may not be practical._ 
 
-NEC Laboratories Singapore submitted our innovation ideas using our R&D Video and Data Analytics technologies to address above challenge and was one of 28 companies shortlisted to the Industry Matchmaking Day. 
+NEC Laboratories Singapore proposed using its video and data analytics R&D to address this challenge, and was one of 28 companies shortlisted for Industry Matchmaking Day.
 
 ::image-full{file="/2018/11/stbmice-2.jpg" alt="STB Tourism Innovation Challenge" height="450px" caption=""}
 ::image-full{file="/2018/11/stbmice-3.jpg" alt="STB Tourism Innovation Challenge" height="450px" caption=""}

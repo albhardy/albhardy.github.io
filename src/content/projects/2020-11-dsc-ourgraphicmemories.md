@@ -10,9 +10,9 @@ blurb: 'Contribute artwork to Singapore’s collective memory of COVID-19'
 
 <!--more-->
 
-Presented by Tribal Worldwide and supported by DesignSingapore Council, A Beautiful Design, Asylum, BLACK, H55, Kilo, and Kinetic - This was a call to creatives in Singapore to share our experience of COVID-19 in a graphic artwork that will serve as Singapore’s collective COVID-19 memory for years to come.
+This open call, presented by Tribal Worldwide and supported by the DesignSingapore Council, A Beautiful Design, Asylum, BLACK, H55, Kilo and Kinetic, invited creatives in Singapore to share their experience of COVID-19 in a graphic artwork. Together, the works serve as Singapore’s collective memory of COVID-19 for years to come.
 
-Below is graphic illustration that I submitted, inspired by the many thermal measurement and imaging arrangement that residents have to face throughout pandemic period.
+Below is my submission, inspired by the temperature checks and thermal scanners that residents went through during the pandemic.
 
 ::image-full{file="/2020/11/iamaccb2.png" alt="I Am CCB" height="450px" caption=""}
 

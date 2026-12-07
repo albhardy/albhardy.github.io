@@ -10,9 +10,9 @@ blurb: 'Build AI “neighbots” that help residents look out for neighbours, sh
 <p class='sublead'>The inaugural HDB Cool Ideas Hack challenged participants to create technology-enabled solutions which would foster neighbourly ties, share relevant information quickly and easily or make HDB living greener as a community.</p>
 <!--more-->
 
-HDB, which provides homes for over 80% of Singaporeans is pivotal in realising Singapore vision of Smart Nation. Stronger community bonds where we live add to a happier, healthier nation. The more connected we are both physically and emotionally, the more the opportunity for us to care for one another. 
+HDB, which provides homes for over 80% of Singaporeans is pivotal in realising Singapore’s vision of Smart Nation. Stronger community bonds where we live add to a happier, healthier nation. The more connected we are both physically and emotionally, the more the opportunity for us to care for one another. 
 
-A total of 206 participants from student, start-up and open categories took part in the three-day events at HDB Hub.
+A total of 206 participants from student, start-up and open categories took part in the three-day event at HDB Hub.
 
 
 <div class="video-container" style="margin:2rem 0">
@@ -24,7 +24,7 @@ A total of 206 participants from student, start-up and open categories took part
 ::image-full{file="/2016/3/hdb-1.JPG" alt="demo caption" height="500px"}
 
 ### Idea: Cool Neighbots
-We proposed **HDB Cool Neighbots** as AI chatbot solution that help us automate connection with and care for our neighbours, share relevant information quickly and easily (including visual graphic and multimedia video), and take care of the environment as a community.
+We proposed **HDB Cool Neighbots** as an AI chatbot solution that helps residents connect with and look out for their neighbours, share relevant information quickly and easily (including images and video), and take care of the environment as a community.
 
 ::image-full{file="/2016/3/screenshots-app.png" alt="App Demo" height="350px"}
 ::image-full{file="/2016/3/screenshots-app2.png" alt="App Demo" height="350px"}

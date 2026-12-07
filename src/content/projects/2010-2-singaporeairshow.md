@@ -9,17 +9,19 @@ blurb: 'Conceptualise an intelligent system for an advanced control centre'
 
 ::image-full{file="/2010/02/airshow-1.JPG" alt="Singapore Airshow" height="500px"}
 
-The Singapore Airshow is a one of the largest global aerospace event held in Singapore biennially. During this event, the company showcased our capabilities in Advanced C2 Systems called **iSAAC**
+The Singapore Airshow is one of the largest aerospace events in the world, held in Singapore every two years. At the 2010 show, ST Electronics showcased its advanced command and control (C2) system, **iSACC**.
+
+I designed the overall command and control UI/UX and the usage scenarios for identifying and resolving operational crises.
 
 
 <!--more-->
-### INTELLIGENT SYSTEM FOR ADVANCED CONTROL CENTRES (iSACC)
+### Intelligent System for Advanced Control Centres (iSACC)
 
-iSACC is a networked system that integrates all major information and control systems to help an Operations Centre function effectively. It can be best deployed for an Operations Centre that needs to manage mission—critical resources as well as crises such as Airport Operations Centre. In this environment, iSACC synchronises all stakeholders and integrates the numerous functional systems already deployed for security, airlines, ground handling and immigration. 
+iSACC is a networked system that integrates all major information and control systems to help an Operations Centre function effectively. It can be best deployed for an Operations Centre that needs to manage mission-critical resources as well as crises such as an Airport Operations Centre. In this environment, iSACC synchronises all stakeholders and integrates the numerous functional systems already deployed for security, airlines, ground handling and immigration. 
 
-With iSACC, airports can now have real-time access to a comprehensive picture of airline schedules and airport. The System will provide time-on-time comparison of key performance indicators, as well as asset management, video views, collaborative planning and decision making functions. The system incorporates an advanced decision support system that anticipates issues associated With airline delays or faults in any airport resource. It will recommend a solution based on each airports Standard Operating Procedure, thus empowering users to make informed decisions. iSACC will also enhance the airports' ability to handle sudden capacity surges and crises eg. necessary shut-down Of a terminal due to security threats and the swift diversion Of travellers and airlines to other available terminals. 
+With iSACC, airports can now have real-time access to a comprehensive picture of airline schedules and airport resources. The system will provide time-on-time comparison of key performance indicators, as well as asset management, video views, collaborative planning and decision making functions. The system incorporates an advanced decision support system that anticipates issues associated with airline delays or faults in any airport resource. It will recommend a solution based on each airport’s standard operating procedures, thus empowering users to make informed decisions. iSACC will also enhance the airports' ability to handle sudden capacity surges and crises, e.g. the shutdown of a terminal due to security threats and the swift diversion of travellers and airlines to other available terminals. 
 
-The system functions on the suite of GENiiE products developed by ST Electronics. These include secured Voice, Video and Visual software for real-time multimedia communication; large scale 'live' and playback video management system; digitally-shared map of the entire infrastructure with real-time movement and tracking of assets and personnel; collaborative and interactive information portal for monitoring and managing of assets and back-end simulation System that allows commanders to create scenarios to train operators in Control Centres. 
+The system functions on the suite of GENiiE products developed by ST Electronics. These include secured Voice, Video and Visual software for real-time multimedia communication; large scale 'live' and playback video management system; digitally-shared map of the entire infrastructure with real-time movement and tracking of assets and personnel; collaborative and interactive information portal for monitoring and managing of assets and back-end simulation system that allows commanders to create scenarios to train operators in Control Centres. 
 
 ### Then
 ::image-full{file="/2010/02/airshow-2.JPG" alt="Singapore Airshow" height="500px"}

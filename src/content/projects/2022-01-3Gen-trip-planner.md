@@ -6,8 +6,10 @@ orderid: 31
 date: 2022-01-05
 blurb: 'Make planning and coordination easier for multi-generation family trips'
 ---
-We design and develop 3Gen Trip Planner to help manage difficult collaboration with various travel needs & preferences. Our aim is to  make it easy to organize a trip with a smart travel plan that is both comfortable … and knows your heart the most
+We designed and developed 3Gen Trip Planner with [KKday](https://www.kkday.com/), a Taiwan-based travel platform for booking tours, activities and attraction tickets across Asia. It helps families plan trips when grandparents, parents and children have different needs and preferences.
 <!--more-->
+
+The planner combines mobility, group collaboration, and recommendations for activities, places and events into one shared plan. During the trip, it proactively suggests adjustments when something unexpected happens, such as a delay or a sudden closure, so the family can carry on without replanning from scratch.
 
 <div class="video-container" style="margin:2rem 0">
 <iframe  src="https://www.youtube-nocookie.com/embed/L0wcaOtGZVg" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>

@@ -6,9 +6,14 @@ orderid: 30
 date: 2021-11-17
 blurb: 'Apply agile remote collaboration to prototype and explore new businesses'
 ---
-This is an example of creating business from the starting point of social issues by practicing agile values in order to realize a sustainable society based on NEC social values vision of safety, security, fairness, and efficiency.
+At Agile Japan 2021, NEC presented how a cross-border team turned a social issue, ageing populations, into a new business using agile and lean methods. As Scrum Master, I worked with the business unit in Japan and the development team in Vietnam to build an MVP using NEC technology. It later became the [3Gen Trip Planner](/projects/2022-01-3Gen-trip-planner/).
 
-During conference, the Product Owner and Agile Coach shared how business, design and engineering team can work together to manage uncertainties given background and cultural diversity. This is possible when we are guided by agile values of “Individuals and interactions over processes and tools” 
+The session, presented by Product Owner Lin Yao and Agile Coach Takaaki Ouchi, shared how the team:
+
+- understood the needs of an overseas market remotely
+- fed those needs back into the product backlog
+- measured the value of each increment
+- collaborated across members in Japan, Singapore, Vietnam and Thailand
 
 ::image-full{file="/2021/11/pj-agilejapan.png" alt="" caption=""}
 

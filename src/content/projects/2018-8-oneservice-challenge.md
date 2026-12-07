@@ -25,6 +25,8 @@ The three-day OSIC 2018 event, held from 31 August to 2 September 2018, serves a
 
 ### Idea: TRIBES
 
+TRIBES helps residents form interest groups to organise and join activities in their neighbourhood, encouraging an active lifestyle and greater neighbourliness.
+
 <div class="video-container" style="margin:2rem 0">
 <iframe  src="https://www.youtube-nocookie.com/embed/9eNUOMijXqs" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 </div>
