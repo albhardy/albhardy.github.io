@@ -1,4 +1,4 @@
-# tanutama.com
+# albhardy.github.io
 
 Personal website of Albert Hardy, built with [Astro](https://astro.build/). All content is Markdown.
 

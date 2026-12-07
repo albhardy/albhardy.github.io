@@ -4,7 +4,7 @@ import { unified } from '@astrojs/markdown-remark';
 import remarkSite from './src/plugins/remark-site.mjs';
 
 export default defineConfig({
-  site: 'https://tanutama.com',
+  site: 'https://albhardy.github.io',
   // `preserve` keeps the URL shapes of the old Jekyll site: `foo/index.astro` builds
   // `/foo/` while `foo.astro` builds `/foo.html` (used for event pages).
   build: { format: 'preserve' },
