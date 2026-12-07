@@ -10,7 +10,7 @@ __Most of my work starts before anyone knows what the answer looks like. I help 
 
 ### What I do
 
-**Make sense of emerging technology.** At [NEC Laboratories Singapore](https://sg.nec.com/en_SG/about/about-nec-asia-pacific/nec-labs-singapore/index.html), I work with early research in video analytics and recognition AI, digital identity, recommendation systems and natural language processing, across public safety, transport, tourism, hospitality and healthcare. My part is working out where a technology is useful, and for whom.
+**Make sense of emerging technology.** At [NEC Laboratories Asia Pacific](https://sg.nec.com/en_SG/about/about-nec-asia-pacific/nec-labs-singapore/) (formerly NEC Laboratories Singapore), I work with early research in generative and agentic AI, video analytics and recognition AI, digital identity and recommendation systems, across public safety, transport, tourism, hospitality and healthcare. My part is working out where a technology is useful, and for whom.
 
 **Prototype with people.** I set up the lab's user experience practice and helped launch the [Advanced Centre for Experimentation](https://www.nec.com/en/press/201708/global_20170803_01.html) in 2017, a living lab for building proofs-of-concept with customers and partners. Recent work includes [The GEAR](/projects/2023-08-Kajima-TheGear/), Kajima's innovation hub for human-centric, sustainable workplaces, where NEC is a technology partner.
 
@@ -22,35 +22,16 @@ __Most of my work starts before anyone knows what the answer looks like. I help 
 
 **Instructional design (2006–2008).** As a visual designer at ICUS, a corporate e-learning provider, I designed interactive courses for aviation, banking and consulting professionals. Instructional designers taught me to design for how adults learn: clear structure, motivation and engagement.
 
-**Corporate R&D and hackathons (2008–2016).** At ST Electronics (now [ST Engineering](https://www.stengg.com/)), I helped conceptualise command-and-control systems such as [iSAAC](/projects/2010-2-singaporeairshow/) for airport operations and SCDF's [emergency response system ACES](https://www.dsta.gov.sg/latest-news/news-releases/news-releases-2009/fact-sheet-contract-signing-ceremony-for-scdfs-next-generation-command-and-control-system). My role grew into project and product management. In an organisation built around structured, plan-driven project delivery, I introduced user-centred design alongside Agile development, both still relatively new there at the time. Complex systems work better when the people who operate them help shape the design.
+**Corporate R&D and hackathons (2008–2016).** At ST Electronics (now [ST Engineering](https://www.stengg.com/)), I helped conceptualise command-and-control systems such as [iSACC](/projects/2010-2-singaporeairshow/) for airport operations and SCDF's [emergency response system ACES](https://www.dsta.gov.sg/latest-news/news-releases/news-releases-2009/fact-sheet-contract-signing-ceremony-for-scdfs-next-generation-command-and-control-system). My role grew into project and product management. In an organisation built around structured, plan-driven project delivery, I introduced user-centred design alongside Agile development, both still relatively new there at the time. Complex systems work better when the people who operate them help shape the design.
 
 From 2014, [community hackathons](/projects/) organised by [UP Singapore](https://upsingapore.com/) became my place to prototype ideas on ageing, health, tourism and port operations with people from the public, private and people sectors. They moved my work toward social impact.
 
-**Social value creation R&D (2016–now).** I joined NEC Laboratories Singapore as its first team member with a design background. The work described above started here, from mobility projects such as [ALLY](/projects/2019-10-itswc-ally/) to open innovation with partners.
+**Social value creation R&D (2016–now).** I joined the lab, then NEC Laboratories Singapore, as its first team member with a design background. The work described above started here, from mobility projects such as [ALLY](/projects/2019-10-itswc-ally/) to open innovation with partners.
 
-## Patents and Awards
-
-**Patents**
-<div class="project__container">
-    <div class="project__list">
-       <div class="project__item">
-          <div class="project__date"><time datetime="">2024 </time></div>
-          <div class="project__title"><a href="https://patents.google.com/patent/WO2025057587A1/en">Information processing apparatus, information processing method, and program</a> <div class="project__subtitle">Filed</div></div>
-        </div>
-       <div class="project__item">
-          <div class="project__date"><time datetime="">2020 </time></div>
-          <div class="project__title"><a href="https://patents.google.com/patent/JP2021177379A/">Method and device for adaptively optimizing limited resource</a> <div class="project__subtitle">Filed</div></div>
-        </div>
-        <div class="project__item">
-          <div class="project__date"><time datetime="">2018 </time></div>
-          <div class="project__title"><a href="https://patents.google.com/patent/WO2020049981A1/">An apparatus and a method for adaptively managing event-related data in a control room</a> <div class="project__subtitle">Filed · <a href="https://patents.google.com/patent/JP7279776B2/en">Granted in Japan</a></div></div>
-       </div>
-    </div>
-</div>
-
+## Awards and Patents
 
 **Awards**
-<div class="project__container" style="margin-bottom:2rem">
+<div class="project__container">
     <div class="project__list">
        <div class="project__item">
           <div class="project__date"><time datetime="">2026</time></div>
@@ -78,6 +59,25 @@ From 2014, [community hackathons](/projects/) organised by [UP Singapore](https:
           <div class="project__title">NEC APAC Innovation Award for Ministry of Home Affairs Multi-Analytics Integrated System Project</div>
        </div>
      </div>
+</div>
+
+
+**Patents**
+<div class="project__container" style="margin-bottom:2rem">
+    <div class="project__list">
+       <div class="project__item">
+          <div class="project__date"><time datetime="">2024 </time></div>
+          <div class="project__title"><a href="https://patents.google.com/patent/WO2025057587A1/en">Information processing apparatus, information processing method, and program</a> <div class="project__subtitle">Filed</div></div>
+        </div>
+       <div class="project__item">
+          <div class="project__date"><time datetime="">2020 </time></div>
+          <div class="project__title"><a href="https://patents.google.com/patent/JP2021177379A/">Method and device for adaptively optimizing limited resource</a> <div class="project__subtitle">Filed</div></div>
+        </div>
+        <div class="project__item">
+          <div class="project__date"><time datetime="">2018 </time></div>
+          <div class="project__title"><a href="https://patents.google.com/patent/WO2020049981A1/">An apparatus and a method for adaptively managing event-related data in a control room</a> <div class="project__subtitle">Filed · <a href="https://patents.google.com/patent/JP7279776B2/en">Granted in Japan</a></div></div>
+       </div>
+    </div>
 </div>
 
 <div class="custom-divider"></div>
