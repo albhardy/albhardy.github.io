@@ -4,7 +4,7 @@ title: War on Diabetes Designathon
 image_path: 
 orderid: 22
 date: 2017-06-30
-blurb: 'Propose sound-based trigger to attract people and sustain their involvement in Pre-Diabetic Intervention program.'
+blurb: 'Use sound as a positive cue to build healthier habits for diabetes prevention'
 ---
 ::image-full{file="/2017/3/wod-2.jpg" alt="Group Photo" height="400px" type="full"}
 <p class='sublead'>The War on Diabetes Designathon organised by the Health Promotion Board (HPB), invites designers, healthcare professionals, developers, communication experts and community to design tools and programmes which will help people prevent and manage Type 2 Diabetes.</p> 

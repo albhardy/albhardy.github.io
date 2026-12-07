@@ -4,7 +4,7 @@ title: GeoHackathon 2014
 image_path: 
 orderid: 4
 date: 2014-06-06
-blurb: 'Use geospatial technologies to improve NGO & VWO operations'
+blurb: 'Help Food from the Heart volunteers take up nearby delivery routes and keep bread reaching beneficiaries'
 ---
 <p class='sublead'>GeoHackathon was a competition organised by the Singapore Land Authority (SLA) in partnership with UP Singapore to explore new and innovative ways to use mapping and geospatial technology. </p>
 

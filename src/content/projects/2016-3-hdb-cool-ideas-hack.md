@@ -4,7 +4,7 @@ title: HDB Cool Ideas Hack
 image_path: 
 orderid: 18
 date: 2016-06-24
-blurb: 'Help build better ties with our neighbours and enhance access to relevant information with Digital Chatbot.'
+blurb: 'Build AI “neighbots” that help residents look out for neighbours, share estate news and keep their block green'
 ---
 ::image-full{file="/2016/3/hdb-2.JPG" alt="demo caption" height="380px" type="full"}
 <p class='sublead'>The inaugural HDB Cool Ideas Hack challenged participants to create technology-enabled solutions which would foster neighbourly ties, share relevant information quickly and easily or make HDB living greener as a community.</p>

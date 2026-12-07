@@ -4,7 +4,7 @@ title: SingTel Accelerator Challenge
 image_path: 
 orderid: 6
 date: 2014-08-25
-blurb: 'Introduce Peer-to-Peer funding using SingTel Direct Billing APIs'
+blurb: 'Enable peer-to-peer funding through SingTel’s direct billing APIs'
 ---
 <p class='sublead'>SingTel Accelerator Challenge 2014 aims to find the next big consumer lifestyle and internet of things apps for consumer using telco APIs such as  communication (SMS/MMS and location awareness) and payment (direct carrier billing and credit card services) features.</p>
 

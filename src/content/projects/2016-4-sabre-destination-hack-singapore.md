@@ -4,7 +4,7 @@ title: "Sabre's Destination Hack : Singapore"
 image_path: 
 orderid: 19
 date: 2016-10-14
-blurb: '‘Reinvent Online Travel Booking’ with Collaborative Chatbots'
+blurb: 'Automate business-trip bookings and approvals with a chatbot that works across messaging channels'
 ---
 ::image-full{file="/2016/4/sabre-1.JPG" alt="demo caption" height="380px" type="full"}
 <p class='sublead'>Destination Hack is Sabre’s first ever Asia Pacific hackathon to code new applications designed to enhance anything that will ‘Reinvent Travel’, the theme of the hack.</p>

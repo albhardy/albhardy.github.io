@@ -4,7 +4,7 @@ title: Singapore Airshow 2010
 image_path: 
 orderid: 0
 date: 2010-02-02
-blurb: 'Conceptualise Intelligent System for Advanced Control Centre'
+blurb: 'Conceptualise an intelligent system for an advanced control centre'
 ---
 
 ::image-full{file="/2010/02/airshow-1.JPG" alt="Singapore Airshow" height="500px"}

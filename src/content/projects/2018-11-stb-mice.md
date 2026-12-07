@@ -4,7 +4,7 @@ title: STB Tourism Innovation Challenge for MICE 2018
 image_path: 
 orderid: 26
 date: 2018-11-15
-blurb: 'Track event delegates for efficient coordination and hospitality'
+blurb: 'Track event delegates to improve coordination and hospitality'
 ---
 
 ::image-full{file="/2018/11/stbmice-1.jpg" alt="STB Tourism Innovation Challenge" height="250px"}

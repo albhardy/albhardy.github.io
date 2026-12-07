@@ -4,7 +4,7 @@ title: Chinatown CoLAB 2014
 image_path: https://upload.wikimedia.org/wikipedia/commons/d/d1/AfghanBiscuit.jpg
 orderid: 1
 date: 2014-03-28
-blurb: "Prototype solutions to improve Chinatown’s visitor experience"
+blurb: 'Connect visitors with local volunteer guides in real time to hear Chinatown’s stories first-hand'
 ---
 ::image-full{file="/2014/1/chinatown-1.jpg" alt="Exploring Chinatown" height="500px" type="full"}
 <p class='sublead'>The Chinatown coLAB 2014 was a 3 day hackathon organised by the Singapore Tourism Board with UP Singapore to design and prototype solutions to improve Chinatown’s visitors experience. </p>

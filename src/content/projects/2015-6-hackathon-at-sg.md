@@ -4,7 +4,7 @@ title: Hackathon@SG 2015
 image_path: 
 orderid: 13
 date: 2015-07-25
-blurb: 'Enable caring communities through relevant and timely match of volunteer request and participation'
+blurb: 'Match volunteer requests with available volunteers at the right time'
 ---
 ::image-full{file="/2015/6/hack-1.JPG" alt="Competition" height="400px" type="full"}
 <p class='sublead'>Hackathon@SG2015 was Singapore’s largest hackathon with more than 1,000 students, programmers, academia, designers and entrepreneurs ideate, code and co-create innovative solutions in areas such as City Planning, Public Services, Healthcare, Safety &amp; Security, Urban Mobility and Urban Living. </p>

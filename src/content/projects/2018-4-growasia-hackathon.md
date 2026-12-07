@@ -4,7 +4,7 @@ title: Grow Asia Hackathon 2018
 image_path: 
 orderid: 24
 date: 2018-04-21
-blurb: 'Create smallholder famer data sharing platform using image analytics and digital tokens.'
+blurb: 'Reward smallholder farmers with digital tokens for sharing crop photos that feed image analytics'
 ---
 
 ::image-full{file="/2018/04/growasia-1b.png" alt="Growasia Participants" height="650px" type="full"}

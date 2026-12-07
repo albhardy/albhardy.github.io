@@ -4,7 +4,7 @@ title: The GEAR
 image_path: 
 orderid: 32
 date: 2023-08-04
-blurb: 'Co-Create Innovation for human-centric sustainable workplaces and buildings'
+blurb: 'Shape analytics around workplace scenarios to understand and improve human-centred, sustainable buildings'
 ---
 
 NEC Asia Pacific is one of [technology partners](https://www.linkedin.com/posts/nec-asia-pacific-pte-ltd_technologypartner-activity-7094514573591941120-Uc_e) to Kajima The GEAR (Global Engineering, Architecture and Real Estate) to test new ideas and drive innovations 💡 for human-centric sustainable workplaces and buildings.

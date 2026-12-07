@@ -4,7 +4,7 @@ title: Modern Aging 2015
 image_path: 
 orderid: 14
 date: 2015-09-16
-blurb: "Conceptualise micro-journaling service to cherish elderly life stories and perpetuate their legacy"
+blurb: 'Turn seniors’ memories into story cards to keep and share with family'
 ---
 ::image-full{file="/2015/7/story-1.JPG" alt="demo caption" height="400px" type="full"}
 

@@ -4,7 +4,7 @@ title: Our Graphic Memories of COVID-19
 image_path: 
 orderid: 29
 date: 2020-11-30
-blurb: 'Contribute artwork to serve as Singapore’s collective COVID-19 memory.'
+blurb: 'Contribute artwork to Singapore’s collective memory of COVID-19'
 ---
 ::image-full{file="/2020/11/iamaccb.png" alt="I Am CCB" height="450px" caption=""}
 

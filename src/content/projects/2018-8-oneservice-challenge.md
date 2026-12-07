@@ -4,7 +4,7 @@ title: OneService Innovation Challenge 2018
 image_path: 
 orderid: 25
 date: 2018-08-31
-blurb: 'Organize, participate and promote active lifestyle and greater neighbourliness'
+blurb: 'Help residents form interest groups to organise and join activities in their neighbourhood'
 ---
 ::image-full{file="/2018/08/oneservice-1.jpeg" alt="OneService App Participants" height="500px" type="full"}
 <p class='sublead'>Make our neighbourhoods a better place to live, work, and play, by building micro-services for the new OneService App</p> 

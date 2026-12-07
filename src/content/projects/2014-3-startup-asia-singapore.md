@@ -4,7 +4,7 @@ title: Startup Asia Singapore 2014
 image_path: 
 orderid: 3
 date: 2014-05-07
-blurb: 'Crowdfund assistive typing for mobile devices'
+blurb: 'Crowdfund SwipeTap, a gesture-based typing app for people with limited dexterity or vision'
 ---
 <p class='sublead'>Startup Asia was 2-day conference organised by Tech in Asia, Asia’s largest English-language technology and startup blog.</p>
 

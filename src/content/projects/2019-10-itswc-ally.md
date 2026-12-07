@@ -4,7 +4,7 @@ title: ITS World Congress 2019
 image_path: 
 orderid: 28
 date: 2019-10-15
-blurb: 'Integrate local attractions discovery with on-demand urban transportation system'
+blurb: 'Link local attraction discovery with on-demand urban transport'
 ---
 
 ::image-full{file="/2019/10/itswc-1.jpg" alt="ITS World Congress" height="450px"}
