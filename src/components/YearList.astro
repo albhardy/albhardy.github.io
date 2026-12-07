@@ -1,0 +1,50 @@
+---
+// Items grouped under "Year YYYY" headings (projects, events, homepage).
+import { truncateWords, plainText } from '../lib/site';
+
+export interface YearListItem {
+  href: string;
+  title: string;
+  dateLabel: string;
+  datetime?: string;
+  blurb?: string;
+}
+
+interface Props {
+  groups: { year: string; items: YearListItem[] }[];
+  viewAll?: { href: string; label: string };
+  style?: string;
+}
+
+const { groups, viewAll, style } = Astro.props;
+---
+
+<section class="project__section" style={style}>
+  {
+    groups.map((group, g) => (
+      <div class={g === 0 ? 'project__container' : 'project__container__next'}>
+        <h4 class={g === 0 ? 'project__year' : 'project__year project__year__next'} id={`${group.year}-ref`}>
+          Year {group.year}
+        </h4>
+        <div class="project__list">
+          {group.items.map((item) => (
+            <a class="project__item" href={item.href}>
+              <div class="project__date">
+                {item.datetime ? <time datetime={item.datetime}>{item.dateLabel}</time> : item.dateLabel}
+              </div>
+              <div class="project__title">{truncateWords(plainText(item.title), 18)}</div>
+              {item.blurb !== undefined && (
+                <div class="project__excerpt" set:html={item.blurb.replace(/<[^>]+>/g, '')} />
+              )}
+            </a>
+          ))}
+          {viewAll && g === groups.length - 1 && (
+            <a class="project__item" href={viewAll.href}>
+              <div class="project__viewall">{viewAll.label} &rArr;</div>
+            </a>
+          )}
+        </div>
+      </div>
+    ))
+  }
+</section>

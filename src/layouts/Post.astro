@@ -1,0 +1,46 @@
+---
+// Notes and events (was _layouts/post.html and event.html).
+import Base from './Base.astro';
+import PrevNext from '../components/PrevNext.astro';
+import { formatDate, isoDate } from '../lib/site';
+
+interface Link {
+  url: string;
+  title: string;
+}
+interface Props {
+  title: string;
+  heading?: string;
+  date: Date;
+  description?: string;
+  previous?: Link;
+  next?: Link;
+}
+
+const { title, heading = title, date, description, previous, next } = Astro.props;
+---
+
+<Base title={title} description={description} type="article" published={date} wrap={false}>
+  <div class="wrapper">
+    <article class="post" itemscope itemtype="http://schema.org/BlogPosting">
+      <div class="wrapper">
+        <header class="post-header">
+          <h1 class="section-title" itemprop="name headline">{heading}</h1>
+          <p class="post-meta">
+            <time datetime={isoDate(date)} itemprop="datePublished">{formatDate(date)}</time>
+          </p>
+        </header>
+        <div class="custom-divider"></div>
+      </div>
+      <div class="post-content" itemprop="articleBody">
+        <div class="wrapper">
+          <slot />
+        </div>
+      </div>
+    </article>
+  </div>
+  <div class="wrapper">
+    <div class="custom-divider"></div>
+    <PrevNext previous={previous} next={next} />
+  </div>
+</Base>

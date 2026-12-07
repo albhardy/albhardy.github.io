@@ -1,0 +1,38 @@
+---
+// Page shell (was _layouts/default.html and flexible.html).
+// `wrap` puts the content inside the centred `.wrapper` column.
+import Head from '../components/Head.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import '../styles/style.scss';
+
+interface Props {
+  title?: string;
+  description?: string;
+  type?: 'website' | 'article';
+  published?: Date;
+  wrap?: boolean;
+}
+
+const { wrap = true, ...head } = Astro.props;
+---
+
+<!doctype html>
+<html lang="en">
+  <Head {...head} />
+  <body>
+    <Header />
+    <main class="page-content" aria-label="Content">
+      {
+        wrap ? (
+          <div class="wrapper">
+            <slot />
+          </div>
+        ) : (
+          <slot />
+        )
+      }
+    </main>
+    <Footer />
+  </body>
+</html>

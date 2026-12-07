@@ -1,0 +1,28 @@
+---
+import Base from '../../layouts/Base.astro';
+import YearList from '../../components/YearList.astro';
+import { getProjects, groupByYear, projectUrl, monthName } from '../../lib/site';
+
+const projects = await getProjects();
+const groups = groupByYear(projects, (p) => p.data.date).map((g) => ({
+  year: g.year,
+  items: g.items.map((p) => ({
+    href: projectUrl(p),
+    title: p.data.title,
+    dateLabel: monthName(p.data.date),
+    blurb: p.data.blurb ?? '',
+  })),
+}));
+const title = 'Design Projects';
+---
+
+<Base title={title}>
+  <article class="no-title">
+    <div class="post-content">
+      <header class="post-header">
+        <h1 class="section-title">{title}</h1>
+      </header>
+      <YearList groups={groups} />
+    </div>
+  </article>
+</Base>

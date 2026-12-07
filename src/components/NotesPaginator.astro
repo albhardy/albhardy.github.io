@@ -1,0 +1,40 @@
+---
+import { notesPageUrl } from '../lib/site';
+
+interface Props {
+  current: number;
+  total: number;
+}
+
+const { current, total } = Astro.props;
+const pages = Array.from({ length: total }, (_, i) => i + 1);
+---
+
+<div class="paginator-list">
+  {
+    total > 1 && (
+      <span class="pagination">
+        {current > 1 && (
+          <a class="page-prev" href={notesPageUrl(current - 1)}>
+            &laquo; Prev
+          </a>
+        )}
+        {pages.map((n) =>
+          n === current ? (
+            <div class="paginator-current">Page {n}</div>
+          ) : (
+            <a class="page-number" href={notesPageUrl(n)}>
+              /{n}
+            </a>
+          )
+        )}
+        {current < total && (
+          <a class="page-next" href={notesPageUrl(current + 1)}>
+            Next &raquo;
+          </a>
+        )}
+      </span>
+    )
+  }
+  <br />
+</div>

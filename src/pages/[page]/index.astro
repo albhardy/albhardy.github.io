@@ -1,0 +1,22 @@
+---
+// Markdown pages in src/content/pages, served at their `permalink` (e.g. /me/).
+// workshops.md has its own route because it adds the event list.
+import type { GetStaticPaths } from 'astro';
+import { getCollection, render } from 'astro:content';
+import Page from '../../layouts/Page.astro';
+
+export const getStaticPaths = (async () => {
+  const pages = await getCollection('pages', (p) => p.id !== 'workshops');
+  return pages.map((entry) => ({
+    params: { page: entry.data.permalink.replace(/^\/|\/$/g, '') },
+    props: { entry },
+  }));
+}) satisfies GetStaticPaths;
+
+const { entry } = Astro.props;
+const { Content } = await render(entry);
+---
+
+<Page title={entry.data.title} description={entry.data.description}>
+  <Content />
+</Page>

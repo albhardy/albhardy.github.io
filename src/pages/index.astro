@@ -1,0 +1,40 @@
+---
+import Base from '../layouts/Base.astro';
+import YearList from '../components/YearList.astro';
+import { SITE, getProjects, groupByYear, projectUrl } from '../lib/site';
+
+const MON_YEAR = new Intl.DateTimeFormat('en-US', { timeZone: 'UTC', month: 'short', year: 'numeric' });
+const latest = (await getProjects()).slice(0, 4);
+const groups = groupByYear(latest, (p) => p.data.date).map((g) => ({
+  year: g.year,
+  items: g.items.map((p) => ({
+    href: projectUrl(p),
+    title: p.data.title,
+    dateLabel: MON_YEAR.format(p.data.date),
+    blurb: p.data.blurb ?? '',
+  })),
+}));
+---
+
+<Base wrap={false}>
+  <div class="wrapper">
+    <div class="jumbotron">
+      <div class="container">
+        <div class="intro">
+          <p class="intro__pre">Hello! I'm <span>{SITE.name}, an Integrative Designer</span></p>
+          <p class="intro__main">#IntegrativeDesign4Impact</p>
+          <p class="intro__post">
+            I uncover hidden needs, discern emerging innovations, and transform abstract ideas guided by vision for a
+            more sustainable and equitable future.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="wrapper">
+    <div class="container">
+      <h2>Projects</h2>
+      <YearList groups={groups} viewAll={{ href: '/projects/', label: 'View More Projects' }} />
+    </div>
+  </div>
+</Base>

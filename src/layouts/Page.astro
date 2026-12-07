@@ -1,0 +1,22 @@
+---
+// Simple titled page (was _layouts/page.html).
+import Base from './Base.astro';
+
+interface Props {
+  title: string;
+  description?: string;
+}
+
+const { title, description } = Astro.props;
+---
+
+<Base title={title} description={description}>
+  <article class="page">
+    <header class="post-header">
+      <h1 class="section-title">{title}</h1>
+    </header>
+    <div class="post-content">
+      <slot />
+    </div>
+  </article>
+</Base>

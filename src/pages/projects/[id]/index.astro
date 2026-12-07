@@ -1,0 +1,30 @@
+---
+import type { GetStaticPaths } from 'astro';
+import { render } from 'astro:content';
+import Project from '../../../layouts/Project.astro';
+import { getProjects, projectUrl, excerpt, type Project as ProjectEntry } from '../../../lib/site';
+
+export const getStaticPaths = (async () => {
+  // Previous / next follow the `orderid` field.
+  const ordered = (await getProjects()).sort((a, b) => a.data.orderid - b.data.orderid);
+  const link = (p?: ProjectEntry) => p && { url: projectUrl(p), title: p.data.title };
+  return ordered.map((project, i) => ({
+    params: { id: project.id },
+    props: { project, previous: link(ordered[i - 1]), next: link(ordered[i + 1]) },
+  }));
+}) satisfies GetStaticPaths;
+
+const { project, previous, next } = Astro.props;
+const { Content } = await render(project);
+---
+
+<Project
+  title={project.data.title}
+  blurb={project.data.blurb}
+  date={project.data.date}
+  description={project.data.description ?? excerpt(project.body)}
+  previous={previous}
+  next={next}
+>
+  <Content />
+</Project>

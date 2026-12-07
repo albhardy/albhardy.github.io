@@ -1,0 +1,11 @@
+---
+import Page from '../../layouts/Page.astro';
+import YearList from '../../components/YearList.astro';
+import { eventYearGroups } from '../../lib/site';
+
+const groups = await eventYearGroups();
+---
+
+<Page title="Event List">
+  <YearList groups={groups} />
+</Page>

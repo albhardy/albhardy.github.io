@@ -1,0 +1,49 @@
+---
+// Full-screen pop-out navigation (https://codyhouse.co/demo/full-screen-pop-out-navigation/).
+import { SITE, NAVIGATION } from '../lib/site';
+
+const path = Astro.url.pathname;
+const links = NAVIGATION.map((link) => ({ ...link, active: path.includes(link.url) }));
+---
+
+<header class="cd-header">
+  <div class="cd-logo">
+    <a class="site-title page-link nonanimated" href="/">{SITE.title}</a>
+  </div>
+
+  <nav>
+    <ul class="cd-secondary-nav">
+      {
+        links.map((link, i) => (
+          <Fragment>
+            <li class={link.active ? 'active' : ''}>
+              <a class="page-link animated" href={link.url}>{link.title}</a>
+            </li>
+            {" "}
+            {i < links.length - 1 && <span class="menu-separator" />}{" "}
+          </Fragment>
+        ))
+      }
+    </ul>
+  </nav>
+
+  <a class="cd-primary-nav-trigger" href="#">
+    <span class="cd-menu-text">Menu</span><span class="cd-menu-icon"></span>
+  </a>
+</header>
+<nav>
+  <ul class="cd-primary-nav">
+    <li class="cd-label">Pages</li>
+    {
+      links.map((link, i) => (
+        <Fragment>
+          <li class={link.active ? 'active' : ''}>
+            <a class="page-link" href={link.url}>{link.title}</a>
+          </li>
+          {" "}
+          {i < links.length - 1 && <span class="menu-separator" />}{" "}
+        </Fragment>
+      ))
+    }
+  </ul>
+</nav>

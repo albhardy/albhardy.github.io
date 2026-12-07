@@ -1,0 +1,76 @@
+---
+import Page from '../../../layouts/Page.astro';
+import { getNotes, noteDate, noteUrl, dateToString, slugify } from '../../../lib/site';
+
+const notes = await getNotes();
+const categories = [...new Set(notes.map((n) => n.data.category).filter((c): c is string => !!c))].sort();
+const uncategorised = notes.filter((n) => !n.data.category);
+const capitalize = (s: string) => s.charAt(0).toUpperCase() + s.slice(1).toLowerCase();
+---
+
+<Page title="Notes Category">
+  <div class="posts">
+    <p>
+      {
+        categories.map((c) => (
+          <Fragment>
+            <a href={`#${slugify(c)}`} class="codinfox-category-mark" style="color:#999;text-decoration: none;">
+              {capitalize(c)}
+            </a>
+            &nbsp;&nbsp;
+          </Fragment>
+        ))
+      }
+      {
+        uncategorised.length > 0 && (
+          <a href="#no-category" class="codinfox-category-mark" style="color:#999;text-decoration: none;">
+            Others
+          </a>
+        )
+      }
+    </p>
+
+    {
+      categories.map((c) => (
+        <Fragment>
+          <h2 id={slugify(c)} style="margin-top: 5px;">
+            {capitalize(c)}
+          </h2>
+          <ul class="codinfox-category-list">
+            {notes
+              .filter((n) => n.data.category === c)
+              .map((n) => (
+                <li>
+                  <div>
+                    <small>{dateToString(noteDate(n))}</small> : <a href={noteUrl(n)}>{n.data.title}</a>
+                  </div>
+                </li>
+              ))}
+          </ul>
+        </Fragment>
+      ))
+    }
+
+    {
+      uncategorised.length > 0 && (
+        <Fragment>
+          <div class="custom-divider" />
+          <h2 id="no-category" style="margin-top: 5px;">
+            Others
+          </h2>
+          <ul class="codinfox-category-list">
+            {uncategorised.map((n) => (
+              <li>
+                <div>
+                  <small>{dateToString(noteDate(n))}</small> <a href={noteUrl(n)}>{n.data.title}</a>
+                </div>
+              </li>
+            ))}
+          </ul>
+        </Fragment>
+      )
+    }
+  </div>
+  <div class="custom-divider"></div>
+  <p>You can also <a href="/search/">search</a> the site or view the <a href="/notes/archive/">archive</a>.</p>
+</Page>

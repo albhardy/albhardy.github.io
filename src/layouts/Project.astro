@@ -1,0 +1,39 @@
+---
+// Project page (was _layouts/project.html on top of flexible.html).
+import Base from './Base.astro';
+import PrevNext from '../components/PrevNext.astro';
+
+interface Link {
+  url: string;
+  title: string;
+}
+interface Props {
+  title: string;
+  blurb?: string;
+  date: Date;
+  description?: string;
+  previous?: Link;
+  next?: Link;
+}
+
+const { title, blurb, date, description, previous, next } = Astro.props;
+---
+
+<Base title={title} description={description} type="article" published={date} wrap={false}>
+  <article class="project">
+    <header class="post-header">
+      <h1 class="section-title">{title}</h1>
+    </header>
+    <div class="post-content">
+      <div class="wrapper">
+        <p class="blurb" set:html={blurb ?? ''} />
+        <slot />
+      </div>
+    </div>
+    <div class="wrapper">
+      <div class="custom-divider"></div>
+      <div class="paginator-list"></div>
+      <PrevNext previous={previous} next={next} />
+    </div>
+  </article>
+</Base>

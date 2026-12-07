@@ -1,0 +1,34 @@
+---
+// Builds /events/YYYY/MM/DD/slug.html (build.format "preserve" keeps the .html URL).
+import type { GetStaticPaths } from 'astro';
+import { render } from 'astro:content';
+import Post from '../../../../../layouts/Post.astro';
+import { getEvents, neighbours, eventUrl, excerpt, type Event } from '../../../../../lib/site';
+
+export const getStaticPaths = (async () => {
+  const events = await getEvents();
+  return events.map((event) => {
+    const [, , year, month, day, file] = eventUrl(event).split('/');
+    const { previous, next } = neighbours(events, event);
+    const link = (e?: Event) => e && { url: eventUrl(e), title: e.data.title };
+    return {
+      params: { year, month, day, slug: file.replace(/\.html$/, '') },
+      props: { event, previous: link(previous), next: link(next) },
+    };
+  });
+}) satisfies GetStaticPaths;
+
+const { event, previous, next } = Astro.props;
+const { Content } = await render(event);
+---
+
+<Post
+  title={event.data.title}
+  heading={`Event: ${event.data.title}`}
+  date={event.data.date}
+  description={event.data.blurb ?? excerpt(event.body)}
+  previous={previous}
+  next={next}
+>
+  <Content />
+</Post>

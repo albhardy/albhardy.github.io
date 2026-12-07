@@ -1,0 +1,48 @@
+---
+import { SITE } from '../lib/site';
+
+const social = [
+  { name: 'linkedin', href: `https://www.linkedin.com/in/${SITE.social.linkedin}`, title: SITE.social.linkedin },
+  { name: 'twitter', href: `https://twitter.com/${SITE.social.twitter}`, title: SITE.social.twitter },
+];
+---
+
+<footer class="site-footer">
+  <div class="wrapper">
+    <div class="footer-heading">&nbsp;</div>
+    <div class="footer-col-wrapper">
+      <div class="footer-col footer-col-1">
+        <ul class="contact-list">
+          <li>{SITE.author}</li>
+          <li><a href={`mailto:${SITE.email}`}>{SITE.email}</a></li>
+        </ul>
+        <ul class="social-media-list">
+          {
+            social.map((s) => (
+              <li>
+                <a rel="me" href={s.href} title={s.title}>
+                  <svg class="svg-icon grey">
+                    <use href={`/assets/minima-social-icons.svg#${s.name}`} />
+                  </svg>
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+      <div class="footer-col footer-col-2">
+        <ul class="social-media-list"></ul>
+      </div>
+      <div class="footer-col footer-col-3">
+        <p>{SITE.description}</p>
+      </div>
+    </div>
+  </div>
+</footer>
+<script
+  is:inline
+  src="https://code.jquery.com/jquery-2.2.4.min.js"
+  integrity="sha256-BbhdlvQf/xTY9gja0Dq3HiwQF8LaCRTXxZKRutelT44="
+  crossorigin="anonymous"></script>
+<script is:inline src="/assets/js/navigation.js"></script>
+<script is:inline src="/assets/js/video.js"></script>

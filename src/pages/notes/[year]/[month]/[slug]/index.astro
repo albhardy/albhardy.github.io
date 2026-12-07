@@ -1,0 +1,29 @@
+---
+import type { GetStaticPaths } from 'astro';
+import { render } from 'astro:content';
+import Post from '../../../../../layouts/Post.astro';
+import { getNotes, neighbours, noteDate, noteUrl, excerpt, type Note } from '../../../../../lib/site';
+
+export const getStaticPaths = (async () => {
+  const notes = await getNotes();
+  return notes.map((note) => {
+    const [, , year, month, slug] = noteUrl(note).split('/');
+    const { previous, next } = neighbours(notes, note);
+    const link = (n?: Note) => n && { url: noteUrl(n), title: n.data.title };
+    return { params: { year, month, slug }, props: { note, previous: link(previous), next: link(next) } };
+  });
+}) satisfies GetStaticPaths;
+
+const { note, previous, next } = Astro.props;
+const { Content } = await render(note);
+---
+
+<Post
+  title={note.data.title}
+  date={noteDate(note)}
+  description={note.data.description ?? excerpt(note.body)}
+  previous={previous}
+  next={next}
+>
+  <Content />
+</Post>

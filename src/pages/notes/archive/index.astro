@@ -1,0 +1,32 @@
+---
+import Page from '../../../layouts/Page.astro';
+import { getNotes, noteDate, noteUrl, monthYear } from '../../../lib/site';
+
+const notes = await getNotes();
+const months: { name: string; items: typeof notes }[] = [];
+for (const note of notes) {
+  const name = monthYear(noteDate(note));
+  if (months.at(-1)?.name !== name) months.push({ name, items: [] });
+  months.at(-1)!.items.push(note);
+}
+const day = (d: Date) => String(d.getUTCDate()).padStart(2, '0');
+---
+
+<Page title="Notes Archive">
+  {
+    months.map((month) => (
+      <Fragment>
+        <h2>{month.name}</h2>
+        <ul class="archive-list">
+          {month.items.map((note) => (
+            <li>
+              <span class="grey">{day(noteDate(note))}</span> : <a href={noteUrl(note)}>{note.data.title}</a>
+            </li>
+          ))}
+        </ul>
+        <div class="custom-divider" />
+      </Fragment>
+    ))
+  }
+  <p>You can also <a href="/search/">search</a> the site or view <a href="/notes/category/">categories</a>.</p>
+</Page>

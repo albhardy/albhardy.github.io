@@ -1,0 +1,39 @@
+@import
+  url('https://fonts.googleapis.com/css?family=Oswald'),
+  url('https://fonts.googleapis.com/css?family=Roboto');
+
+// Font files live in public/assets/fonts.
+$fa-font-path: "/assets/fonts";
+
+@import
+  "font-awesome/font-awesome",
+  "minima/skins/classic",
+  "minima/initialize",
+  "tanutama/custom";
+
+/* Visually hidden, still read by screen readers (used by the Markdown footnotes heading). */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* --------------------------------
+Full-width image blocks (`::image-full{... type="full"}`).
+Replaces the old trick of closing the page wrapper from inside the content.
+-------------------------------- */
+.page-content {
+  overflow-x: clip;
+}
+.is-full-bleed {
+  width: 100vw;
+  position: relative;
+  left: 50%;
+  margin-left: -50vw;
+}

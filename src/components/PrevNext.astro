@@ -1,0 +1,31 @@
+---
+// Previous / next links, also reachable with the left and right arrow keys.
+interface Link {
+  url: string;
+  title: string;
+}
+interface Props {
+  previous?: Link;
+  next?: Link;
+}
+
+const { previous, next } = Astro.props;
+const prevUrl = previous?.url ?? null;
+const nextUrl = next?.url ?? null;
+---
+
+<div class="paginator-project">
+  <div class="paginator-project-prev">
+    {previous && <a href={previous.url} class="prev PaginatorLinkButton">&lArr; {previous.title}</a>}
+  </div>
+  <div class="paginator-project-next">
+    {next && <a href={next.url} class="nxt PaginatorLinkButton">{next.title} &rArr;</a>}
+  </div>
+</div>
+<script is:inline define:vars={{ prevUrl, nextUrl }}>
+  document.body.addEventListener('keyup', function (e) {
+    if (e.target.closest && e.target.closest('input, textarea, select')) return;
+    if (e.key === 'ArrowLeft' && prevUrl) window.location = prevUrl;
+    if (e.key === 'ArrowRight' && nextUrl) window.location = nextUrl;
+  });
+</script>

@@ -1,0 +1,15 @@
+---
+// /notes/page2/, /notes/page3/, ... (page 1 is /notes/)
+import type { GetStaticPaths } from 'astro';
+import NotesListing from '../../../components/NotesListing.astro';
+import { SITE, getNotes } from '../../../lib/site';
+
+export const getStaticPaths = (async () => {
+  const total = Math.ceil((await getNotes()).length / SITE.notesPerPage);
+  return Array.from({ length: Math.max(total - 1, 0) }, (_, i) => ({ params: { page: String(i + 2) } }));
+}) satisfies GetStaticPaths;
+
+const page = Number(Astro.params.page);
+---
+
+<NotesListing page={page} />
