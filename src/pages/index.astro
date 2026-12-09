@@ -1,16 +1,15 @@
 ---
 import Base from '../layouts/Base.astro';
 import YearList from '../components/YearList.astro';
-import { SITE, getProjects, groupByYear, projectUrl } from '../lib/site';
+import { SITE, getProjects, groupByYear, monthName, projectUrl } from '../lib/site';
 
-const MON_YEAR = new Intl.DateTimeFormat('en-US', { timeZone: 'UTC', month: 'short', year: 'numeric' });
 const latest = (await getProjects()).slice(0, 4);
 const groups = groupByYear(latest, (p) => p.data.date).map((g) => ({
   year: g.year,
   items: g.items.map((p) => ({
     href: projectUrl(p),
     title: p.data.title,
-    dateLabel: MON_YEAR.format(p.data.date),
+    dateLabel: monthName(p.data.date),
     blurb: p.data.blurb ?? '',
   })),
 }));
