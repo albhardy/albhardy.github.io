@@ -12,7 +12,7 @@ excerpt_separator: <!--more-->
 
 Facilitated by Mic, Mul and Ignas
 
-First conceived by The Collab Folks in 2016, **COWTOPIA: Mission to Mars** is an online game to help product teams learn about themselves and how agile concepts, design and product development.
+First conceived by The Collab Folks in 2016, **COWTOPIA: Mission to Mars** is an online game to help product teams learn about themselves and how agile concepts, design and product development fit together.
 
 ## Gameplay
 
@@ -22,7 +22,7 @@ First conceived by The Collab Folks in 2016, **COWTOPIA: Mission to Mars** is an
 ## Learning takeaways
 
 - Be curious: we ask questions every day, but under stress we easily revert to delivering without understanding the impact
-- Balancing Value, Quality and Constraints [Time, Cost, Schedule] is an art
+- Balancing Value, Quality and Constraints (Time, Cost, Scope) is an art
 - The roles of Team Captain and Product Owner involve a tension between team health and getting poop delivered!
 - There is a growing awareness of the need to shift your style depending on the situation and the time available to deliver.
 - Change is constant, expect chaos: What’s your plan B? How might you de-risk a critical launch? 

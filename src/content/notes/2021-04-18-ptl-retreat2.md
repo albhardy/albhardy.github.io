@@ -48,7 +48,7 @@ The meeting is timeboxed and consists of two parts:
 - The first half of the meeting is when the team asks questions of the Product Owner to help clarify the product backlog items (PBIs) in question.
 - In the second half of planning, the team breaks down the PBIs to which they are committing into tasks.
 
-The goal of this meeting is for the team to commit to what they’ll be delivering to the PO by the end of the Sprint. With practice, teams do quite well basing their commitments on the estimates (usually in story points) without having to consider the tasks.”
+With practice, teams do quite well basing their commitments on the estimates (usually in story points) without having to consider the tasks.
 
 _Daily Scrum_    
 The Daily Scrum is one of our inspect and adapt loops. It’s timeboxed to 15 minutes. The goal of this meeting isn’t to blurt out a status report and fill our time with another meeting. It’s there to help team members synchronise their work. While the Scrum Master is there to listen for impediments she may have to help the team remove, she doesn’t run the meeting. It’s the team members’ meeting, and they self-organize to get it done.
