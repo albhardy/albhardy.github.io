@@ -4,7 +4,17 @@ title: References
 permalink: /ref/
 ---
 
-External readings, resources, or project references of interests. 
+Press coverage, event recaps and talks about my work. For the story behind each piece of work, see [Prototypes and Projects](/projects/).
+
+# 2026
+- Singapore FinTech Festival 2026: [Agentic Finance in Action](/projects/2026-11-agentic-finance-in-action/) - NEC Financial Insights & Supply Chain Finance and the panel "Human in Command. AI in the Loop. Agentic AI and the future of CFO and treasury decision-making" - [Press Release](https://www.straitstimes.com/paid-press-releases/nec-returns-to-singapore-fintech-festival-with-ai-powered-financial-services-solutions-20261110), [LinkedIn](https://www.linkedin.com/feed/update/urn:li:ugcPost:7529040235146477568/), [Fireside Chat](https://www.linkedin.com/posts/fintech-ai-sftt2026-share-7528660788841172992-jIXm/), [Fireside Chats Programme](https://www.linkedin.com/posts/fireside-chats-at-necs-booth-during-sff-ugcPost-7526887780401131520-Yhsu/), [Solution Summary](https://images.global-demand02.nec.com/Web/NECApac/%7B70d003cd-a695-4836-9825-0990222e2279%7D_Singapore_FinTech_Festival_2026_-_NEC_Solution_Summary_Final.pdf) and [Product Brochure](https://sg.nec.com/en_SG/pdf/brochures/financial/NEC_Financial_Insights_and_Supply_Chain_Financing_Sep2026.pdf)
+
+# 2025
+- Singapore FinTech Festival 2025: [Shaping Agentic AI for Supply Chain Financing](/projects/2025-11-shaping-agentic-ai-supply-chain-financing/) in the CFO's Corner and the panel "Intelligence in Motion – Agentic AI & the Future of Supply Chain Finance" - [Press Release](https://sg.nec.com/en_SG/press/PR/20251013224118_21776.html), [Highlights Video](https://www.nec.com/en/global/solutions/finance/sff-highlights-video/index.html), [LinkedIn](https://www.linkedin.com/posts/digitalfinance-singaporefintechfestival2025-ugcPost-7413880479118196736-DPdE/), [Product Page](https://www.nec.com/en/global/solutions/finance/nfi_scf/index.html) and [Leaflet](https://www.nec.com/en/global/solutions/finance/nfi_scf/pdf/nfi_scf_Leaflet.pdf)
+
+# 2024
+- Singapore FinTech Festival 2024: [AI Concierge for Digital Banking](/projects/2024-11-ai-concierge-digital-banking/) - [Press Release](https://sg.nec.com/en_SG/press/PR/20241016080731_22685.html) and [Event Report (Japanese)](https://wisdom.nec.com/ja/series/yamaguchi/2024121301/index.html)
+- Milipol Asia-Pacific – TechX Summit 2024: [AI Concierge for Public Services](/projects/2024-04-ai-concierge-public-services/) - [Event Page](https://sg.nec.com/en_SG/about/about-nec-asia-pacific/event/milipol2024.html), [Press Release](https://sg.nec.com/en_SG/press/202403/20240318.html) and [LinkedIn](https://www.linkedin.com/posts/irisrecognition-txs-htxsg-ugcPost-7183031514119503872-TcL0/)
 
 # 2023
 - LKYSPP Executive Education: [Futures for Public Policy wrap up](https://www.linkedin.com/posts/lkysppee_weve-wrapped-up-the-third-run-of-our-futures-ugcPost-7112728517309562880-nT88)
@@ -15,7 +25,7 @@ External readings, resources, or project references of interests.
 - Product Tonic Lab Unconference 2023: [Journey in Co-Designing an Open Space for Good](https://www.linkedin.com/pulse/journey-co-designing-open-space-good-j%25C3%25A9r%25C3%25B4me-bourgeon-l0klc/)
 - Level C: [Masterclass #1 Liquid Death Edition](https://www.eventbrite.com/e/masterclass-1-a-branding-workshop-by-level-c-the-liquid-death-edition-tickets-443968751487) with wrap up posts by [Level C](https://www.linkedin.com/posts/levelcorg_levelup-brand-branding-activity-7024797610192384000-tnM4), [Dorothy](https://www.linkedin.com/posts/dorothyfulop_is-that-really-stephen-nilsen-from-liquid-activity-7024700299856556033-5kPX), [Angela](https://www.linkedin.com/posts/angelamerzib_branding-business-strategy-activity-7024829877002403840-7D3O), [Zachy](https://www.linkedin.com/posts/zachyperez_branding-business-strategy-activity-7024856023073001472-So0I), [Nicole](https://www.linkedin.com/posts/nicoleandrewanonsen_warmabrup-fomoabrisabrreal-brand-activity-7021545825042395136-2NYi), [Elise](https://www.linkedin.com/posts/elise-kaiser-56457224_levelc-disrupt2023-branding-activity-7024776023833505794-nvsK), [Teila](https://www.linkedin.com/posts/teilabaxter_levelc-disrupt2023-branding-activity-7024793364856283137-sUfL), [Kevin](https://www.linkedin.com/posts/kevinarndtstl_7abrofabrthose-levelup-brand-activity-7024781668653637632-57XL) and [Andy](https://www.linkedin.com/posts/the-andy-starr_7abrofabrthose-levelup-brand-activity-7024593477950722048-Su_P)
 - Project Launch: [Kajima launches The GEAR](https://www.thegear.sg/post/kajima-launches-the-gear), [Press Release 1](https://www.kajima.co.jp/english/news/info/pdf/20230807_1.pdf) and [Press Release 2](https://www.kajima.co.jp/english/news/info/pdf/20230807_2.pdf)
-- Delivered Project IMMERSE and BIZMATCH Trusted Metaverse - Patent Filed
+- Delivered Project IMMERSE and BIZMATCH Trusted Metaverse - [Patent Filed](https://patents.google.com/patent/WO2025057587A1/en)
 
 # 2022
 - Included in [NEC DX Innovator 100](https://jpn.nec.com/dx/special/innovators100/), part of [NEC Innovation Day Briefing](https://www.nec.com/en/global/ir/pdf/library/221130/221130_01.pdf) highlight
@@ -31,7 +41,7 @@ External readings, resources, or project references of interests.
 
 # 2020
 - Participated in [NHB Open Innovation Challenge](https://www.facebook.com/photo/?fbid=2977730752309629&set=a.147007502048649) which was eventually awarded to [Trakomatic](https://www.straitstimes.com/tech/tech-news/virtual-museum-gallerys-new-ai-powered-tour-guide-can-answer-visitors-questions)
-- Filed “Method and Apparatus for adaptively optimising a limited resource” 
+- Filed “[Method and Apparatus for adaptively optimising a limited resource](https://patents.google.com/patent/JP2021177379A/)” 
 - Delivered NEOCENTER 3D 
 
 # 2019
@@ -40,7 +50,7 @@ External readings, resources, or project references of interests.
 - Delivered [Project ALLY](https://www.youtube.com/watch?v=13aN8tgRjkQ) - [YouTube](https://www.youtube.com/watch?v=cF_0ZFcLMr8)
 
 # 2018
-- Filed "An Apparatus and A Method for Adaptively Managing Event Data in A Control Room"
+- Filed "[An Apparatus and A Method for Adaptively Managing Event Data in A Control Room](https://patents.google.com/patent/WO2020049981A1/)" - [Granted in Japan](https://patents.google.com/patent/JP7279776B2/en)
 - Delivered Traffic Monitoring Command Center and Commuter Information System Project
 
 # 2017

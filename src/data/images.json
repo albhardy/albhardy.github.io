@@ -2279,5 +2279,43 @@
    800,
    1080
   ]
+ },
+ "/2024/11/sff2024-ai-concierge.jpg": {
+  "width": 800,
+  "height": 300,
+  "webp": [
+   800
+  ]
+ },
+ "/2025/11/sff2025-panel-discussion.jpg": {
+  "width": 1619,
+  "height": 1080,
+  "webp": [
+   800,
+   1600
+  ]
+ },
+ "/2025/11/sff2025-panel-team.jpg": {
+  "width": 1619,
+  "height": 1080,
+  "webp": [
+   800,
+   1600
+  ]
+ },
+ "/2026/11/sff2026-booth-team.jpg": {
+  "width": 480,
+  "height": 640,
+  "webp": [
+   480
+  ]
+ },
+ "/2026/11/sff2026-panel-discussion.jpg": {
+  "width": 1280,
+  "height": 853,
+  "webp": [
+   800,
+   1280
+  ]
  }
 }
