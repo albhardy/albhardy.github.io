@@ -130,6 +130,7 @@ export function plainText(md: string): string {
     .replace(/<(style|script)[\s\S]*?<\/\1>/gi, ' ')
     .replace(/<[^>]+>/g, ' ')
     .replace(/^::image-full\{.*\}\s*$/gm, ' ')
+    .replace(/\s*\[\^[^\]]+\]/g, '')
     .replace(/!\[[^\]]*\]\([^)]*\)/g, ' ')
     .replace(/\[([^\]]*)\]\([^)]*\)/g, '$1')
     .replace(/^\s{0,3}#{1,6}\s+/gm, '')
