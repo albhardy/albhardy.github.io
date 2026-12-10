@@ -17,11 +17,11 @@ Singapore’s overall recycling rate was 60% in 2014 and only 19% of the waste g
 
 ### Idea: Project Baggins
 *Universal, Perpetual Reward System for your Eco-friendly Behaviour*
-::image-full{file="/2015/5/screenshots-app.png" alt="App Demo" height="350px"}
+::image-full{file="/2015/5/screenshots-app.png" alt="Three phone screens: an SG50 recycling bag with a list of points earned per kilogram recycled, a 500-point total, and a marketplace listing for upcycled toys" height="350px" caption="Prototype screens: points earned per recycling bag, a running total and a marketplace for upcycled items"}
 We created a system that uses blockchain technology to keep track of users’ eco-friendly actions and corresponding rewards. Users have a personal, permanent and secure record of their eco-friendly behaviour. Any company or agency can use this system to sponsor campaigns that encourage and reward good behaviour. Because rewards sit on a shared ledger, points earned through one sponsor’s campaign can be recognised by other organisations.
 
 ### Result
-::image-full{file="/2015/5/nea-2.jpg" alt="Award" height="400px"}
+::image-full{file="/2015/5/nea-2.jpg" alt="A man holds a blue envelope marked Best Tech, standing with another man, a woman and two children in front of a Clean and Green Hackathon 2015 banner" height="400px" caption="Receiving the Best Technology Prize"}
 Project Baggins was awarded Best Technology Prize.
 
 <iframe src="//player.vimeo.com/video/132393180?title=0&amp;byline=0&amp;portrait=0" width="640" height="360" frameborder="0" webkitallowfullscreen mozallowfullscreen allowfullscreen></iframe>

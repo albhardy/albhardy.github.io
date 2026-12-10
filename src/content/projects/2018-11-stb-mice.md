@@ -37,9 +37,17 @@ _Large events take up multiple floors and have complex layouts that make wayfind
 
 NEC Laboratories Singapore proposed using its video and data analytics R&D to address this challenge, and was one of 28 companies shortlisted for Industry Matchmaking Day.
 
-::image-full{file="/2018/11/stbmice-2.jpg" alt="STB Tourism Innovation Challenge" height="450px" caption=""}
-::image-full{file="/2018/11/stbmice-3.jpg" alt="STB Tourism Innovation Challenge" height="450px" caption=""}
-::image-full{file="/2018/11/stbmice-4.jpg" alt="STB Tourism Innovation Challenge" height="450px" caption=""}
+### Our proposal
+Face recognition alone has limits: cameras leave blind spots, and some areas are private or sensitive. We proposed combining two technologies:
+
+- **NeoCenter:** a command centre and mobile app that uses video face recognition to alert staff when a VIP arrives and show where they were last seen
+- **Radio Sensing:** locates VIPs from the signals their smartphones already give off, without them turning on location data or joining a network, and without complex infrastructure
+
+Together, the two cover each other's gaps. With image data mining added, organisers can also see which booths VIPs visited and for how long, and tailor their hospitality.
+
+::image-full{file="/2018/11/stbmice-2.jpg" alt="The vendor directory board in a ballroom, listing 27 booths and the challenges each tackled, with NEC Laboratories Singapore at booth 6" height="450px" caption="The vendor directory at Industry Matchmaking Day, with NEC Laboratories Singapore at booth 6"}
+::image-full{file="/2018/11/stbmice-3.jpg" alt="A colleague presents an introduction to NEC to an audience of event organisers" height="450px" caption="Pitching our proposal to MICE event organisers"}
+::image-full{file="/2018/11/stbmice-4.jpg" alt="Two team members at the NEC Laboratories Singapore booth, with a monitor showing the command centre and a tablet titled Smart Command Center and Radio Sensing for VIP Tracking" height="450px" caption="At our booth, demonstrating the Smart Command Center and Radio Sensing for VIP tracking"}
 
 <!-- 
 Tourism Innovation Challenges was launched in 2017 by Singapore Tourism Board (STB) to catalyse the adoption of new technologies in Singapore's tourism industry. 

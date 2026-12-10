@@ -38,11 +38,11 @@ Unfortunately, limited inventory visibility and accounting has led to inefficien
 Better tracking of catering logistics could therefore cut cost and waste at scale. 
 
 ### Idea: Aircounter
-::image-full{file="/2017/4/screenshots-app.png" alt="App Demo" height="350px"}
+::image-full{file="/2017/4/screenshots-app.png" alt="Aircounter screens: a web inventory list counting spoons and forks for a flight, an analytics page with charts of crockery, cutlery and glassware in and out, and a phone camera view drawing boxes around a fork, knife and spoon with running counts" height="350px" caption="Aircounter prototype: counting cutlery with the phone camera, with web screens for flight inventory and analytics"}
 "Aircounter" is designed as a practical way to count many items at once for inventory tracking. 
 Using Computer Vision (i.e. Tensorflow Object Detection API) technology, our solution identifies and counts items simply by pointing a mobile phone camera at it. 
 
-::image-full{file="/2017/4/sia-2.jpg" alt="Team Airfly" height="350px"}
+::image-full{file="/2017/4/sia-2.jpg" alt="Three team members in blue AppChallenge T-shirts pose beside the Singapore Airlines AppChallenge backdrop reading Be Part of SIA's Digital Transformation" height="350px" caption="Our team at the SIA App Challenge"}
 
 As compared to RFID, our solution will not incur additional cost and time for purchasing and applying electronic tags or sensors and avoids the electronic waste they create. This approach can be applied to a diverse range of objects, including assets that are too small for the use of barcodes. 
 

@@ -19,7 +19,7 @@ Singapore has one of the fastest ageing populations in the world. This has far-r
 Our proposed solution is to take over this function using the “Botler: The Autonomous Mobility Solution” in the nursing homes. Botler uses Segway Robotics’ Loomo robot. It recognises residents by face, attaches to their wheelchair with an electromagnetic coupling device, and follows a map of the nursing home to take them to daily activities such as meals, recreation and therapy sessions. This will increase productivity and allow staff more time to perform tasks that require a human.
 
 ### Highlights
-::image-full{file="/2017/1/mit-1.jpg" alt="demo caption" height="400px"}
+::image-full{file="/2017/1/mit-1.jpg" alt="The Botler team and judges on stage holding a 1st Prize Winner cheque for 5,000 dollars, under a screen reading 1st Place, Botler" height="400px" caption="Botler won first place at the hackathon"}
 
 <iframe  src="//www.youtube.com/embed/VKthdoPYUdQ?rel=0&amp;showinfo=0" frameborder="0"  width="640" height="360"  webkitallowfullscreen mozallowfullscreen allowfullscreen></iframe>
 <p>Highlight Reel from <a href="https://smart.mit.edu/innovation-centre/innovation-centre-highlights/mit-hacking-medicine-robotics---first-hackathon-in-asia-focused-on-social-use-of-robotics-for-eldercare">SMART</a>.</p>

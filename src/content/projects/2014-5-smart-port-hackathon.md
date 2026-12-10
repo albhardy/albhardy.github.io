@@ -23,8 +23,8 @@ The proposed solution should enhance the productivity and drive improved operati
 
 ### Idea: Smart Port Dashboard
 *Visualise complex relationships in maritime data through interactive, multi-dimensional dashboard*
-::image-full{file="/2014/5/screenshots-app.png" alt="App Demo" height="350px"}
-::image-full{file="/2014/5/port-2.jpg" alt="Team" height="500px"}
+::image-full{file="/2014/5/screenshots-app.png" alt="Vessel, Berth and Weather Analysis System dashboard with donut charts of berthing periods, bar charts of rainfall and deviation, and vessel activity per month and per berth." height="350px" caption="Dashboard: berthing times broken down by period, berth, vessel type and rainfall"}
+::image-full{file="/2014/5/port-2.jpg" alt="A man kneeling with a laptop showing the dashboard, beside a woman and two young children, in front of a Smart Port Hackathon banner." height="500px" caption="Showing the Smart Port Dashboard running on a laptop"}
 During the hackathon, the organisers made a wide range of datasets available to enable the community to conceptualise innovative services and solutions to the maritime industry. 
 
 These large datasets were hard to interpret, so we developed an interactive dashboard of berthing times in relation to berths location, ship types, and weather. 
@@ -32,8 +32,8 @@ These large datasets were hard to interpret, so we developed an interactive dash
 This allows port operations managers to easily visualise, analyse and identify critical factors as well as areas of improvement for berth and vessel operations. 
 
 ### Result
-::image-full{file="/2014/5/port-4.jpg" alt="Group Photo" height="500px" type="full"}
-::image-full{file="/2014/5/port-3.jpg" alt="Award" height="500px"}
+::image-full{file="/2014/5/port-4.jpg" alt="Around a hundred participants gathered for a group photo, with a Smart Port Hackathon 2014 poster held up at the front." height="500px" type="full" caption="Smart Port Hackathon 2014 participants in a group photo"}
+::image-full{file="/2014/5/port-3.jpg" alt="A smiling man holding a green envelope stands with a woman, two young children and a man in a blue shirt, in front of a Smart Port Hackathon 2014 banner." height="500px" caption="Receiving the Honourable Mention for the Smart Port Dashboard"}
 With guidance from subject matter experts from MPA and PSA, we presented our idea to the following judges:
 
   * Mr. Andrew Tan, Chief Executive, MPA (In attendance)

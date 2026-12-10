@@ -24,9 +24,9 @@ Given their scale, FFTH relies on a custom logistics system to provide operation
 
 ### Idea: FoodTrek 2.0
 *Resource Management and Map Visualisation System.*
-::image-full{file="/2014/4/screenshots-app.png" alt="App Demo" height="350px"}
-::image-full{file="/2014/4/screenshots-app2.png" alt="App Demo" height="350px"}
-::image-full{file="/2014/4/screenshots-app3.png" alt="App Demo" height="350px"}
+::image-full{file="/2014/4/screenshots-app.png" alt="Two pages of the FoodTrek web portal: a job request form with partner, beneficiary and volunteer tables, and an in-progress collection job with a route map." height="350px" caption="Coordinator portal: creating a job request and tracking a collection in progress"}
+::image-full{file="/2014/4/screenshots-app2.png" alt="Three volunteer app screens: a list of urgent collection jobs, job details with a map of the bakery pick-up point, and availability settings with travel mode and travel area." height="350px" caption="Volunteer app screens: requested jobs, job details with a map, and setting availability and travel area"}
+::image-full{file="/2014/4/screenshots-app3.png" alt="Two app screens: a collection schedule listing upcoming bread collections, and a form to enter the date and number of items available for collection." height="350px" caption="App screens: the collection schedule and logging how much bread is ready for collection"}
 
 
 Our inspiration comes from understanding the need to address FFTH operational supply and demand fluctuation as well as the need to improve their operational scale and outreach. To achieve this objective, we proposed both web and mobile based application that provide operational visibility and automation for FFTH partners, beneficiaries and volunteers. 

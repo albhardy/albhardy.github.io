@@ -19,10 +19,10 @@ Internet and mobile technology have transformed the way consumers make their pur
 
 ### Idea: Catalyst
 *Crowdsourcing ideas at every customer touchpoint - Engaging and building community through idea crowdsourcing platform*
-::image-full{file="/2015/2/screenshots-app.png" alt="App Demo" height="350px"}
-::image-full{file="/2015/2/dbs-2.JPG" alt="Presentation" height="500px"}
+::image-full{file="/2015/2/screenshots-app.png" alt="Three phone screens: a challenge asking how to make banking joyful with an idea to vote up, a form to submit an idea for PayLah! rewards, and a community page of trending challenges, thought leaders and hot ideas" height="350px" caption="Prototype screens: voting on ideas, submitting your own and browsing trending challenges"}
+::image-full{file="/2015/2/dbs-2.JPG" alt="A large audience of bank staff seated on colourful cube seats, some with clipboards, while a camera operator films; the walls behind are covered in sticky notes" height="500px" caption="Judges and DBS staff during the pitches"}
 Our solution is to enhance the bank’s existing customer engagement channels with an interactive ideas and feedback service that will recognise and reward participants. By leveraging gamification and crowdstorming concepts, we enable individual members of community to collectively solve relevant and meaningful problems. 
 
 ### Result
-::image-full{file="/2015/2/dbs-3.JPG" alt="Winner" height="500px"}
+::image-full{file="/2015/2/dbs-3.JPG" alt="Six team members smile while holding an oversized DBS cheque for four thousand dollars made out to Postlah" height="500px" caption="Our team with the S$4,000 prize cheque"}
 In this project, we collaborated with experienced staff from across the bank and received hands-on mentorship on their human-centred design and innovation process. We won our challenge, reached the top four and took third prize. 

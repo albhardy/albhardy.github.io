@@ -21,7 +21,7 @@ The three-day OSIC 2018 event, held from 31 August to 2 September 2018, serves a
 <iframe  src="https://www.youtube-nocookie.com/embed/s2fzMbKYnqw?controls=0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 </div>
 
-::image-full{file="/2018/08/oneservice-2.jpg" alt="OneService App Challenge" height="450px"}
+::image-full{file="/2018/08/oneservice-2.jpg" alt="The guest of honour speaks at a podium to a seated audience and TV cameras, beside a screen and backdrop reading OneService Innovation Challenge 2018" height="450px" caption="The guest of honour opening the OneService Innovation Challenge 2018"}
 
 ### Idea: TRIBES
 
@@ -35,7 +35,7 @@ TRIBES helps residents form interest groups to organise and join activities in t
 .video-container iframe, .video-container object, .video-container embed { position: absolute; top: 0; left: 0; width: 100%; height: 100%; }
 </style>
 
-::image-full{file="/2018/08/oneservice-3.jpg" alt="OneService App Challenge" height="450px"}
+::image-full{file="/2018/08/oneservice-3.jpg" alt="Five participants in black OneService Innovation Challenge 2018 T-shirts pose arm in arm in a busy workroom" height="450px" caption="Participants at the OneService Innovation Challenge 2018"}
 
 <!--
 Hacking by the Community, for the Community

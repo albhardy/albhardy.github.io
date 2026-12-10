@@ -15,7 +15,7 @@ The session, presented by Product Owner Lin Yao and Agile Coach Takaaki Ouchi, s
 - measured the value of each increment
 - collaborated across members in Japan, Singapore, Vietnam and Thailand
 
-::image-full{file="/2021/11/pj-agilejapan.png" alt="" caption=""}
+::image-full{file="/2021/11/pj-agilejapan.png" alt="The Agile Japan website banner reading Agile Japan, The Heart of Agile, November 16th and 17th, 2021, Online, over a globe, with a Japanese note that the conference has ended and thanking attendees" caption="Agile Japan 2021, held online on 16 and 17 November"}
 
 <!--more-->
 

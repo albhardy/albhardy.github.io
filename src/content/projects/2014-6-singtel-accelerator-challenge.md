@@ -22,8 +22,8 @@ A 2009 McKinsey study found that more than half the world’s adults do not use 
 
 ### Idea: PeerPledge
 *Private fundraising on-the-go* 
-::image-full{file="/2014/6/screenshots-app.png" alt="App Demo" height="350px"}
-::image-full{file="/2014/6/singtel-2.jpg" alt="Presentation" height="500px"}
+::image-full{file="/2014/6/screenshots-app.png" alt="Four PeerPledge app screens: a home feed of pledges and donation requests, a form to start a pledge, a pledge page listing supporters, and a screen to enter a pledge amount." height="350px" caption="App screens: pledge feed, making a pledge, tracking supporters and pledging to a friend"}
+::image-full{file="/2014/6/singtel-2.jpg" alt="A presenter in a checked shirt and red lanyard speaking into a microphone while holding a slide clicker." height="500px" caption="Presenting the PeerPledge idea"}
 We focused on the difficulties of personal fundraising, which involve convincing people to support the cause as well as collecting, tracking and managing payment process. We proposed *PeerPledge* mobile app to simplify raising money for any situation. It provides a hassle-free way to raise and pledge funds anytime, anywhere, within the privacy of your social connections, offering 3 key value propositions:  
 
    * **Instant**
@@ -39,7 +39,7 @@ We focused on the difficulties of personal fundraising, which involve convincing
    PeerPledge’s fund collection, approval and disbursement process is aligned with pledge accomplishment to promote accountability and transparency. Funds are released only when the promised task has been completed. Supporters can approve the release automatically or manually once the pledge is fulfilled.
 
 ### Result
-::image-full{file="/2014/6/singtel-3.jpg" alt="Group" height="500px" type="full"}
+::image-full{file="/2014/6/singtel-3.jpg" alt="About fifty people in lanyards waving at the camera, some holding red heart-shaped cushions, beside a SingTel Accelerator Challenge banner." height="500px" type="full" caption="SingTel Accelerator Challenge participants in a group photo"}
 We received valuable mentorship from SingTel API, Marketing and Business Development teams. Our team was one of 20 invited to Clinic Day and went on as a top 10 finalist to present our idea to the following judges:
 
   * Chan Yim Leng, Vice President, Consumer Products

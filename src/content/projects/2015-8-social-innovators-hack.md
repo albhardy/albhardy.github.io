@@ -11,11 +11,11 @@ blurb: 'Reach volunteers by SMS on any phone, with no app to install, so urgent 
 
 The hackathon aims to spark ideas to build a robust social marketplace and accelerate the growth of the social sector. 
 <!--more-->
-::image-full{file="/2015/8/sih-1.jpg" alt="Group Photo" height="500px"}
+::image-full{file="/2015/8/sih-1.jpg" alt="Four adults and two children pose at a photo booth holding signs reading Digital Health, The Greater Good, The Next Big Thing and #socialinnovatorshack" height="500px" caption="At the Social Innovators Hack! photo booth"}
 
 ### Idea: GrabHelp for Volunteer
 
-::image-full{file="/2015/8/sih-3.jpg" alt="App Demo" height="430px"}
+::image-full{file="/2015/8/sih-3.jpg" alt="A slide titled Intelligent SMS beside a phone showing GrabHelp messages: a request to transport three elderly people after a minibus breakdown, a Y reply, and a confirmation with a number to call" height="430px" caption="A volunteer receives an urgent request by SMS, replies Y and gets a contact number"}
 
 Many Social Organisations lack the ability and knowledge to effectively engage their volunteers and to retain them. This has an impact on the efficiency of the organisation, ultimately limiting the number of people it can help. We proposed GrabHelp for Social Organisations, building on the GrabHelp idea we first developed at [Hackathon@SG 2015](/projects/2015-6-hackathon-at-sg/). It lets volunteers find and accept requests themselves by SMS. Because SMS works on any phone with no app to install, urgent requests reach volunteers immediately.
 

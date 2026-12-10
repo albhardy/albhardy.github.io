@@ -22,18 +22,18 @@ Approximately 3% of Singaporeans are living with a disability. Unfortunately, la
 
 ### Idea: SwipeTap
 *Improve ability of those with dexterity, physical and visual disability to type on small, mobile devices*
-::image-full{file="/2014/2/screenshots-app.png" alt="App Demo" height="350px"}
-::image-full{file="/2014/2/screenshots-app2.png" alt="App Demo" height="350px"}
-::image-full{file="/2014/2/screenshots-app3.png" alt="App Demo" height="350px"}
+::image-full{file="/2014/2/screenshots-app.png" alt="Tablet mock-up of SwipeTap with a line of typed text, the word ENABLE being built from colour-coded letters, and a row of extra-large letter keys." height="350px" caption="Tablet concept: extra-large, colour-coded letter keys for typing a word"}
+::image-full{file="/2014/2/screenshots-app2.png" alt="Smartwatch mock-up on a wrist at a cafe table, with an enlarged watch face showing a large selected letter W and a Send button." height="350px" caption="Smartwatch concept: picking one large letter at a time and sending a message"}
+::image-full{file="/2014/2/screenshots-app3.png" alt="Three Android phone screens of SwipeTap with hand icons showing how to swipe up or down to change characters and tap to confirm." height="350px" caption="Phone screens: swipe up or down to change the character, tap to confirm it"}
 
 Our inspiration comes from the awareness that people with disabilities are increasingly relying on their mobile for communication, working and entertainment. Despite significant improvement in making mobile technology accessible, we observed their difficulty and frustration to get through some of the basic actions, including typing to communicate their thoughts and ideas.
 
-::image-full{file="/2014/2/enable-1.jpg" alt="Team" height="500px"}
+::image-full{file="/2014/2/enable-1.jpg" alt="A man and a woman smiling beside an Enabling Community coLAB banner about empowering persons with disabilities." height="500px" caption="Two of our team at the Enabling Community coLAB"}
 
 We set out to improve the typing experience on small devices for those with visual, dexterity and physical disabilities. Our solution provides bigger touch areas, so users need less precision to type. Built-in accessibility features still rely on small, precise taps on a standard keyboard. We also provide audio feedback and word recommendation to improve their typing efficiency. 
 
 ### Result
-::image-full{file="/2014/2/enable-4.jpg" alt="Final Group Photo" height="500px"}
+::image-full{file="/2014/2/enable-4.jpg" alt="Large group of participants and guests, including several wheelchair users, posing under a screen reading Award Presentation." height="500px" caption="Participants and guests at the Enabling Community coLAB award presentation"}
 We are encouraged with support and feedback given by mentors from SGEnable, Social Enterprise Singapore, as well as Singapore Society of Physically Disabled. Our idea was shortlisted among the top 10 finalists and received a Seed Award to further refine and validate our proposed solution.
 
 <div class="video-container" style="margin:2rem 0">

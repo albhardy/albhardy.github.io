@@ -21,17 +21,17 @@ In fact, it may unintentionally result in behaviours contrary to users’ goals:
 Smart Health coLAB is organised to explore how data, tech and innovative services can drive healthy behaviours and help manage chronic diseases. Highlighting the importance and current challenges of Food Journaling, Zuellig Pharma sponsored a challenge to identify new opportunities to improve food journaling design and technology with the following question: *How can we use technology or develop appropriate nudges so that people learn and make changes to their diets to achieve their goals? What can we do to make the necessary changes and stick to them?* 
 
 The proposed idea should help increase awareness of food intake, identify opportunities for improvement to achieve maximum impact and succeed with minimal changes, and finally sustain the improvement by tracking progress and momentum.
-::image-full{file="/2015/4/health-2.jpg" alt="Mentor" height="400px"}
-::image-full{file="/2015/4/health-3.jpg" alt="Discussion" height="400px"}
+::image-full{file="/2015/4/health-2.jpg" alt="A participant takes notes in a notebook while a mentor seated on a sofa explains a point" height="400px" caption="Getting feedback from a mentor during the coLAB"}
+::image-full{file="/2015/4/health-3.jpg" alt="Three participants with laptops laugh during a discussion in front of bookshelves" height="400px" caption="Discussing ideas with fellow participants"}
 
 ### Idea: Project Stickers
 *Making food journaling a stickier habit*
-::image-full{file="/2015/4/screenshots-app.png" alt="App Demo" height="350px"}
+::image-full{file="/2015/4/screenshots-app.png" alt="A Healthy Family web dashboard with plate charts and a log of meal entries, beside a Healthy Adventure phone app analysing a photo of a sticker sheet with coloured dots" height="350px" caption="A family food challenge dashboard and a phone app that reads sticker sheets by image recognition"}
 We propose a blended food journaling system which brings journaling activities into both physical and digital realms. We incorporate stickers and activity sheets as a fun and interactive way to capture food intake and promote conversation with family members to support and sustain development of healthy habits. Through the use of Image Recognition technology, we are able to capture, process and analyse such data digitally. This allows us to track progress and recommend proactive measures to achieve health goals.   
 
 
 ### Result
-::image-full{file="/2015/4/health-4.jpg" alt="Award" height="400px"}
+::image-full{file="/2015/4/health-4.jpg" alt="A participant and a child hold a framed Zuellig Pharma Switch Challenge prize certificate for $2,000 with a judge, in front of a Smart Health coLAB banner" height="400px" caption="Receiving the Zuellig Pharma Switch Challenge prize from judge Balaji Venkatesan"}
 Project Stickers was awarded Zuellig Pharma Switch Challenge Prize.
 
 <iframe src="//player.vimeo.com/video/144329143?title=0&amp;byline=0&amp;portrait=0" width="640" height="360" frameborder="0" webkitallowfullscreen mozallowfullscreen allowfullscreen></iframe>

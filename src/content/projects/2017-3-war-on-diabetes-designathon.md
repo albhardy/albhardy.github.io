@@ -15,10 +15,10 @@ There were two problem statements given at the challenge:
 
 Participants were coached by expert mentors and expected to test proposed solutions in the real world. The event culminated at Pitch Day where 21 teams presented their solutions to a panel of senior healthcare industry leaders attended by Mr Chee Hong Tat, Senior Minister of State, Ministry of Health &amp; Ministry of Communication and Information, and Mr Amrin Amin, Parliamentary Secretary, Ministry of Home Affairs &amp; Ministry of Health.
 <!--more-->
-::image-full{file="/2017/3/wod-1.jpg" alt="demo caption" height="450px"}
+::image-full{file="/2017/3/wod-1.jpg" alt="A presenter stands in front of a projected slide reading DING, Beat diabetes subconsciously, beside a War on Diabetes Designathon 2017 banner" height="450px" caption="Presenting DING at the War on Diabetes Designathon"}
 
 ### Idea: DING 
-::image-full{file="/2017/3/screenshots-app.png" alt="App Demo" height="350px"}
+::image-full{file="/2017/3/screenshots-app.png" alt="A DING-branded bell on a strap next to a phone showing a Let's Beat Diabetes web page with a large red button and a tip on blood glucose control" height="350px" caption="DING prototype: a physical bell and a web app with a button to ring and a health tip"}
 We started with the question _how might we attract people and sustain their involvement in Pre-Diabetic Intervention program_. Inspired by "fidget spinner" novelty - Our idea is to leverage behavioural positive reinforcement and auditory senses to engage your subconscious enabling Pavlovian associative learning. 
 
 <div class="video-container" style="margin:2rem 0">

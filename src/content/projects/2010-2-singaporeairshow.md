@@ -24,11 +24,11 @@ With iSACC, airports can now have real-time access to a comprehensive picture of
 The system functions on the suite of GENiiE products developed by ST Electronics. These include secured Voice, Video and Visual software for real-time multimedia communication; large scale 'live' and playback video management system; digitally-shared map of the entire infrastructure with real-time movement and tracking of assets and personnel; collaborative and interactive information portal for monitoring and managing of assets and back-end simulation system that allows commanders to create scenarios to train operators in Control Centres. 
 
 ### Then
-::image-full{file="/2010/02/airshow-2.JPG" alt="Singapore Airshow" height="500px"}
-::image-full{file="/2010/02/airshow-3.JPG" alt="Singapore Airshow" height="500px"}
+::image-full{file="/2010/02/airshow-2.JPG" alt="ST Electronics iSACC exhibition booth with a wide video wall of airport maps and performance dashboards above a row of operator workstations." height="500px" caption="The iSACC demo booth: a shared video wall above operator workstations"}
+::image-full{file="/2010/02/airshow-3.JPG" alt="A crowd of visitors in business dress gathered in front of the iSACC video wall at the ST Electronics booth." height="500px" caption="Visitors watching the iSACC command view at the Singapore Airshow 2010"}
 
 <!--
-::image-full{file="/2010/02/airshow-4.JPG" alt="Singapore Airshow" height="500px"}
+::image-full{file="/2010/02/airshow-4.JPG" alt="Silhouetted visitors walking along a sunlit walkway beside an exhibition hall, with parked aircraft in the distance." height="500px" caption="Visitors heading towards the aircraft on display at the airshow grounds"}
 -->
 ### Now
 

@@ -24,26 +24,26 @@ Yet, despite efforts to preserve the history and culture of Singapore Chinatown 
   * **Challenge 3: Connecting Chinatown Businesses with Visitors:** *How might we use technology to help Chinatown businesses do to better connect with visitors/customers?*
 
 ### Context Discovery
-::image-full{file="/2014/1/chinatown-2.jpg" alt="Discussion" height="500px"}
+::image-full{file="/2014/1/chinatown-2.jpg" alt="Two men in conversation at a table, with other participants working on laptops in a brick-walled room." height="500px" caption="Talking through Chinatown stories during context discovery"}
 Our team had a great time learning about Chinatown story from local Chinatown community member such as Victor Yue, Blogger bullockcartwater as well as mentors from NUS Enterprise and Kreta Ayer Community. The opportunity to interact with local community members is really inspiring. We met many passionate members who are  willing to volunteer their time and share their Chinatown story to visitors. 
 
 ### Idea: Today Tomorrow
 
 *Connect visitors and local Chinatown community of volunteers in real-time*
-::image-full{file="/2014/1/screenshots-app.png" alt="App Demo" height="350px"}
-::image-full{file="/2014/1/screenshots-app2.png" alt="App Demo" height="350px"}
-::image-full{file="/2014/1/screenshots-app3.png" alt="App Demo" height="350px"}
+::image-full{file="/2014/1/screenshots-app.png" alt="Three Today Tomorrow mobile screens: a sign-up form, a volunteer profile with a short story and meeting address, and a list of meet-up times for today." height="350px" caption="App screens: visitor sign-up, a volunteer's profile and choosing a meet-up time for today"}
+::image-full{file="/2014/1/screenshots-app2.png" alt="Two Today Tomorrow web pages for volunteers: a table of meet-ups booked for today and tomorrow, and a form to add meet-up times and locations." height="350px" caption="Volunteer web screens: upcoming meet-ups for today and tomorrow, and setting available times"}
+::image-full{file="/2014/1/screenshots-app3.png" alt="Three phone mock-ups of Today Tomorrow: a welcome screen, a volunteer offering to talk about Chinatown Market, and a list of time slots with a Let's Meet button." height="350px" caption="Phone mock-ups: welcome screen, a volunteer's offer and picking a time slot to join"}
 We began to realise that connecting these volunteers and visitors who are curious, interested or care to know more about Chinatown heritage is not an easy task, due to various factors such as location, time, and interest. 
 
 Our solution aims to make planning meet-ups between volunteers and visitors simple, easy and spontaneous. One way to achieve this is through a mobile app with real-time list of currently available volunteers and letting visitors book a meet-up for today or tomorrow. This results in better control and flexibility for both visitor and volunteers to manage their appointments according to their current availability. 
 
 In addition, our app allows visitors to leave feedback (or token of appreciation) to respective volunteer, which would bring a more positive, pleasant and rewarding experience.
 
-::image-full{file="/2014/1/chinatown-3.jpg" alt="Presentation" height="500px"}
+::image-full{file="/2014/1/chinatown-3.jpg" alt="Three team members at the front of the room, one speaking into a microphone, in front of a slide titled Engaging Volunteer." height="500px" caption="Presenting how Today Tomorrow engages volunteers"}
 
 ### Result
 
-::image-full{file="/2014/1/chinatown-5.jpg" alt="Award" height="500px"}
+::image-full{file="/2014/1/chinatown-5.jpg" alt="Six team members smiling beside a Chinatown coLAB 2014 banner, one holding an envelope marked 3rd Prize." height="500px" caption="Our team with the 2nd runner-up prize"}
 Our application was awarded "2nd Runner Up" prize. 
 
 <div class="video-container" style="margin:2rem 0">

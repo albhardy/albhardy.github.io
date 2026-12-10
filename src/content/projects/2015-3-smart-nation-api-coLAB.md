@@ -24,7 +24,7 @@ During Smart Nation API coLAB, we demonstrated SMS-based Smart Assistant to help
 We also developed other use cases such as finding daily essentials (e.g. AXS machine for paying bills) and community memories nearby from NLB’s Singapore Memory Project. We hope such approach could also help narrow the digital divide as Singapore becomes a more inclusive society. 
 
 ### Result
-::image-full{file="/2015/3/api-1.jpg" alt="Award" height="500px"}
+::image-full{file="/2015/3/api-1.jpg" alt="A man in a blue polo shirt receives an envelope marked Best in Show from a presenter, beside a woman and two children, in front of Smart Nation API coLAB and Intel banners" height="500px" caption="Receiving the Best in Show award"}
 In this project, we used Address and Public Transport API from SLA OneMap, AXS, Singapore Memory Project from NLB as well as Nokia HERE Map REST API to detect nearby locations. Our idea was selected as Best Use of Government Data (API), Best Use of Smart Living API and Best in Show. 
 
 

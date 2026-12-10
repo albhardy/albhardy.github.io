@@ -29,14 +29,14 @@ The National Environment Agency (NEA) organised the Clean and Green Hackathon 20
 ### Idea: Project Eva
 
 *Reduce household food waste with grocery tracking, reminders and an EnVironmentally-conscious Assistant (EVA)*
-::image-full{file="/2014/7/screenshots-app.png" alt="App Demo" height="350px"}
-::image-full{file="/2014/7/nea-1.jpg" alt="Presentation" height="500px"}
+::image-full{file="/2014/7/screenshots-app.png" alt="Prototype screens of EVA: a phone showing the robot assistant with a microphone button, and a web portal chat log of expiry reminders for chicken, apples and bananas" height="350px" caption="EVA on a phone and in the web portal, tracking groceries and reminding users of expiry dates"}
+::image-full{file="/2014/7/nea-1.jpg" alt="A presenter in a blue shirt speaks into a microphone beside a Clean and Green Hackathon 2014 banner, with two teammates behind him and an audience seated in front" height="500px" caption="Presenting Project Eva at the hackathon"}
 
 Our solution is a fun app that could support and motivate people to change their behaviour and reduce food waste. We prototyped EnVironmentally-conscious Assistant (EVA), a smart assistant app with voice recognition and text to speech technology that helps users track their grocery shopping inventory. The interactive app reminds users of food items that are nearing their expiry date, so they can eat them before they expire and have to be thrown away. When integrated with external sensors, the app could proactively suggest recipes and various tips to reduce food waste.
 
 ### Result
-::image-full{file="/2014/7/nea-3.jpg" alt="Award 2" height="500px"}
-::image-full{file="/2014/7/nea-2.jpg" alt="Award 1" height="500px"}
+::image-full{file="/2014/7/nea-3.jpg" alt="Four team members stand in front of a Clean and Green Hackathon 2014 banner, one holding a green envelope labelled Best Technology Prize" height="500px" caption="Our team receiving the Best Tech prize"}
+::image-full{file="/2014/7/nea-2.jpg" alt="Eight people pose together in front of Clean and Green Hackathon posters and recycling boxes" height="500px" caption="Group photo at the prize presentation"}
 We received valuable mentorship from Joseph Tay (Sustainability Consultant at Kainosis) and Olivier Soubiele (Associate Director Interactive Innovation at SingTel). The idea was presented to a group of judges:
 
   * Ronnie Tay, CEO, NEA (In attendance)
