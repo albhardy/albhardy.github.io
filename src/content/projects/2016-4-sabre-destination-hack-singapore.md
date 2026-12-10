@@ -1,6 +1,6 @@
 ---
 layout: project
-title: "Sabre's Destination Hack : Singapore"
+title: "Sabre's Destination Hack: Singapore"
 image_path: 
 orderid: 19
 date: 2016-10-14

@@ -4,7 +4,7 @@ title: Shaping Agentic AI for Supply Chain Financing
 image_path: 
 orderid: 36
 date: 2025-11-12
-blurb: 'Explore how agentic AI can plan scenarios and adjust supply chain financing for CFOs'
+blurb: 'Explore how agentic AI can make the most of cash surpluses through dynamic discounting, and cover shortfalls with receivables financing'
 ---
 
 With TASConnect, we explored how agentic AI could help supply chain financing in [NEC Financial Insights and Supply Chain Financing](https://www.nec.com/en/global/solutions/finance/nfi_scf/index.html)[^product]: AI agents that go beyond dashboards, running scenario planning and adjusting financing to improve working capital, liquidity and cash conversion cycles[^leaflet].

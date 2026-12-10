@@ -4,7 +4,7 @@ title: Agentic Finance in Action
 image_path: 
 orderid: 37
 date: 2026-11-18
-blurb: 'Build agentic AI into NEC Financial Insights, with finance teams in command'
+blurb: 'Build agentic AI into NEC Financial Insights so finance teams act faster, stay in command and keep supply chains resilient'
 ---
 
 Taking our 2025 work on [Shaping Agentic AI for Supply Chain Financing](/projects/2025-11-shaping-agentic-ai-supply-chain-financing/) to the next level, we integrated agentic AI into the NEC Financial Insights application itself.
