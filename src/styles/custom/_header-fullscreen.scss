@@ -270,12 +270,14 @@ Primary Nav Trigger components
 
 @include media-query($small-screen) {
   .cd-primary-nav-trigger {
-    width: 100px;
+    // Box sits 6px in from the screen edge so the tap glow's right side
+    // shows; width and icon offset absorb the 6px, so nothing moves.
+    width: 94px;
     padding-left: 1em;
     background-color: transparent;
     height: 30px;
     line-height: 30px;
-    right: 0em;
+    right: 6px;
     top: 50%;
     bottom: auto;
     -webkit-transform: translateY(-50%);
@@ -289,7 +291,7 @@ Primary Nav Trigger components
     }
     .cd-menu-icon {
       left: auto;
-      right: 1em;
+      right: calc(1em - 6px); // was 1em; see the 6px inset above
       -webkit-transform: translateX(0) translateY(-50%);
       -moz-transform: translateX(0) translateY(-50%);
       -ms-transform: translateX(0) translateY(-50%);
@@ -301,8 +303,10 @@ Primary Nav Trigger components
 $very-small-screen:600px;
 @include media-query($very-small-screen) {
   .cd-primary-nav-trigger {
+    // A small label beside the icon so the three lines read as "menu".
     .cd-menu-text {
-      display: none;
+      font-size: 0.7rem;
+      letter-spacing: 1px;
     }
   }
 }

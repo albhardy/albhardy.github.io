@@ -18,7 +18,7 @@ const nextUrl = next?.url ?? null;
   (previous || next) && (
     <nav class="post-nav" aria-label="More posts">
       {previous && (
-        <a href={previous.url} class="post-nav__link post-nav__link--prev" rel="prev">
+        <a href={previous.url} class="post-nav__link tap-glow post-nav__link--prev" rel="prev">
           <span class="post-nav__label">
             <span aria-hidden="true">⇐</span> Previous<span class="sr-only">:</span>
           </span>
@@ -26,7 +26,7 @@ const nextUrl = next?.url ?? null;
         </a>
       )}
       {next && (
-        <a href={next.url} class="post-nav__link post-nav__link--next" rel="next">
+        <a href={next.url} class="post-nav__link tap-glow post-nav__link--next" rel="next">
           <span class="post-nav__label">
             Next<span class="sr-only">:</span> <span aria-hidden="true">⇒</span>
           </span>

@@ -139,6 +139,17 @@ a.site-title:hover {
   background: url('/assets/alb.svg') bottom center;
   background-size: 100%;
 }
+// The logo SVG is 200px wide but the mark is only the first ~40px, so the
+// link covers just the mark and the tap glow outlines the logo itself.
+// The mark's smallest enclosing circle is centred at (20.25, 20.75) with an
+// 18.3px radius, so a 40px circle holds all of it with 1-2px to spare.
+.cd-logo .site-title {
+  width: 40px;
+  height: 40px;
+  padding: 0; // minima adds 45px right padding on phones, which widens the circle
+  border-radius: 50%;
+  text-indent: 200px; // keep the hidden "+ Albert" text out of view
+}
 /* -------------------------------- 
 
 Section Heading

@@ -380,3 +380,85 @@ Embedded video
 .yt-facade__button:focus-visible .yt-facade__play {
   background: $custom-brand-color-primary;
 }
+
+/* --------------------------------
+Tap glow: replaces the browser's blue tap flash on the logo, menu, project and
+workshop cards, back links, previous/next cards and pager. The script in
+Header.astro adds .is-tapped on each click or tap: a faint red fill, a thin
+red border and a soft glow, fading out together. The ring sits outside the
+element, --tap-pad away (its padding), and its corners follow the element's
+border-radius: square on the logo and menu button, rounded elsewhere.
+-------------------------------- */
+.tap-glow {
+  --tap-pad: 4px;
+  --tap-line: #{rgba($custom-brand-color-primary, 0.55)}; // the thin red line
+  --tap-halo: #{rgba($custom-brand-color-primary, 0.3)}; // the soft glow outside it
+  -webkit-tap-highlight-color: transparent;
+  &.is-tapped {
+    animation: tap-glow 0.5s ease-out;
+  }
+}
+// Project and workshop list items: padded like the previous/next cards, with
+// a thin ring at the edge (no band). Negative margins cancel the padding, so
+// the text stays aligned with the year headings and the spacing is unchanged.
+// A flex column stops the items' negative margins from collapsing together.
+.project__list--cards {
+  display: flex;
+  flex-direction: column;
+}
+a.project__item.tap-glow:not(.project__item--viewall) {
+  --tap-pad: 0px;
+  --item-pad-x: 16px;
+  padding: 12px var(--item-pad-x);
+  margin: -6px calc(-1 * var(--item-pad-x));
+  border-radius: 12px;
+  // Lighter line and glow than the small buttons: these boxes are large.
+  --tap-line: #{rgba($custom-brand-color-primary, 0.25)};
+  --tap-halo: #{rgba($custom-brand-color-primary, 0.12)};
+  @media screen and (max-width: 600px) {
+    // On phones the page margin is 15px: 8px of it pads the text and
+    // 7px stays clear between the box and the screen edge.
+    --item-pad-x: 8px;
+  }
+}
+// "View more": glow the pill button, not the full-width row around it.
+a.project__item--viewall.tap-glow {
+  --tap-pad: 4px;
+  &.is-tapped {
+    animation: none;
+  }
+  &.is-tapped .project__viewall {
+    animation: tap-glow 0.5s ease-out;
+  }
+}
+// Logo: a soft glow around the circle that holds the mark (see .cd-logo in
+// custom.scss), with no line.
+.cd-logo .site-title.tap-glow {
+  --tap-pad: 0px;
+  --tap-line: transparent;
+}
+// Menu button: thin ring at its edge with rounded corners, like the list items.
+.cd-primary-nav-trigger.tap-glow {
+  --tap-pad: 0px;
+  border-radius: 8px;
+}
+// "All projects" / "All workshops": rounded like the menu overlay links.
+a.post-back.tap-glow {
+  border-radius: 8px;
+}
+@keyframes tap-glow {
+  from {
+    box-shadow:
+      inset 0 0 0 999px rgba($custom-brand-color-primary, 0.08),
+      0 0 0 var(--tap-pad, 4px) rgba($custom-brand-color-primary, 0.08),
+      0 0 0 calc(var(--tap-pad, 4px) + 1px) var(--tap-line),
+      0 0 14px calc(var(--tap-pad, 4px) + 1px) var(--tap-halo);
+  }
+  to {
+    box-shadow:
+      inset 0 0 0 999px rgba($custom-brand-color-primary, 0),
+      0 0 0 var(--tap-pad, 4px) rgba($custom-brand-color-primary, 0),
+      0 0 0 calc(var(--tap-pad, 4px) + 1px) rgba($custom-brand-color-primary, 0),
+      0 0 14px calc(var(--tap-pad, 4px) + 1px) rgba($custom-brand-color-primary, 0);
+  }
+}

@@ -16,7 +16,7 @@ const pages = Array.from({ length: total }, (_, i) => i + 1);
       <ul class="pager__list">
         {current > 1 && (
           <li class="pager__item pager__item--prev">
-            <a class="pager__link" href={notesPageUrl(current - 1)} rel="prev">
+            <a class="pager__link tap-glow" href={notesPageUrl(current - 1)} rel="prev">
               <span aria-hidden="true">⇐</span> Prev
             </a>
           </li>
@@ -29,7 +29,7 @@ const pages = Array.from({ length: total }, (_, i) => i + 1);
                 {n}
               </span>
             ) : (
-              <a class="pager__link" href={notesPageUrl(n)}>
+              <a class="pager__link tap-glow" href={notesPageUrl(n)}>
                 <span class="sr-only">Page </span>
                 {n}
               </a>
@@ -38,7 +38,7 @@ const pages = Array.from({ length: total }, (_, i) => i + 1);
         ))}
         {current < total && (
           <li class="pager__item pager__item--next">
-            <a class="pager__link" href={notesPageUrl(current + 1)} rel="next">
+            <a class="pager__link tap-glow" href={notesPageUrl(current + 1)} rel="next">
               Next <span aria-hidden="true">⇒</span>
             </a>
           </li>

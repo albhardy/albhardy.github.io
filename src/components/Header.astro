@@ -8,7 +8,7 @@ const links = NAVIGATION.map((link) => ({ ...link, active: path.includes(link.ur
 
 <header class="cd-header">
   <div class="cd-logo">
-    <a class="site-title page-link nonanimated" href="/">{SITE.title}</a>
+    <a class="site-title page-link nonanimated tap-glow" href="/">{SITE.title}</a>
   </div>
 
   <nav>
@@ -17,7 +17,7 @@ const links = NAVIGATION.map((link) => ({ ...link, active: path.includes(link.ur
         links.map((link, i) => (
           <Fragment>
             <li class={link.active ? 'active' : ''}>
-              <a class="page-link animated" href={link.url}>{link.title}</a>
+              <a class="page-link animated tap-glow" href={link.url}>{link.title}</a>
             </li>
             {" "}
             {i < links.length - 1 && <span class="menu-separator" />}{" "}
@@ -28,7 +28,7 @@ const links = NAVIGATION.map((link) => ({ ...link, active: path.includes(link.ur
   </nav>
 
   <a
-    class="cd-primary-nav-trigger"
+    class="cd-primary-nav-trigger tap-glow"
     href="#primary-nav"
     role="button"
     aria-label="Menu"
@@ -45,7 +45,7 @@ const links = NAVIGATION.map((link) => ({ ...link, active: path.includes(link.ur
       links.map((link, i) => (
         <Fragment>
           <li class={link.active ? 'active' : ''}>
-            <a class="page-link" href={link.url}>{link.title}</a>
+            <a class="page-link tap-glow" href={link.url}>{link.title}</a>
           </li>
           {" "}
           {i < links.length - 1 && <span class="menu-separator" />}{" "}
@@ -62,6 +62,7 @@ const links = NAVIGATION.map((link) => ({ ...link, active: path.includes(link.ur
   const trigger = document.querySelector<HTMLElement>('.cd-primary-nav-trigger');
   const nav = document.querySelector<HTMLElement>('.cd-primary-nav');
   const icon = document.querySelector<HTMLElement>('.cd-menu-icon');
+  const label = document.querySelector<HTMLElement>('.cd-menu-text');
 
   // On wide screens, hide the header while scrolling down and show it when scrolling up.
   if (header && document.documentElement.clientWidth > WIDE) {
@@ -93,6 +94,7 @@ const links = NAVIGATION.map((link) => ({ ...link, active: path.includes(link.ur
     header.classList.toggle('menu-is-open', open);
     nav.classList.toggle('is-visible', open);
     trigger.setAttribute('aria-expanded', String(open));
+    if (label) label.textContent = open ? 'Close' : 'Menu';
     // Change the body overflow after the transition (Firefox breaks transitions otherwise).
     nav.addEventListener('transitionend', () => document.body.classList.toggle('overflow-hidden', open), {
       once: true,
@@ -100,6 +102,25 @@ const links = NAVIGATION.map((link) => ({ ...link, active: path.includes(link.ur
   }
 
   trigger?.addEventListener('click', toggleMenu);
+
+  // Tap glow: play a short red glow on any .tap-glow element when it is
+  // clicked or tapped (styles in style.scss). The header is on every page,
+  // so this one listener covers the whole site.
+  document.addEventListener('click', (event) => {
+    const el = (event.target as Element | null)?.closest<HTMLElement>('.tap-glow');
+    if (!el) return;
+    el.classList.remove('is-tapped');
+    void el.offsetWidth; // restart the animation on repeated taps
+    el.classList.add('is-tapped');
+  });
+  document.addEventListener('animationend', (event) => {
+    // The glow can run on a child (the "View more" pill), so clear the tapped ancestor.
+    if (event.animationName === 'tap-glow') (event.target as Element).closest('.is-tapped')?.classList.remove('is-tapped');
+  });
+  // Coming back with the Back button can restore a page mid-glow; clear it.
+  window.addEventListener('pageshow', () => {
+    document.querySelectorAll('.is-tapped').forEach((el) => el.classList.remove('is-tapped'));
+  });
   trigger?.addEventListener('keydown', (event) => {
     if (event.key === ' ') toggleMenu(event);
   });

@@ -24,6 +24,7 @@ const { Content } = await render(note);
   description={note.data.description ?? excerpt(note.body)}
   previous={previous}
   next={next}
+  back={{ url: '/notes/', label: 'All notes' }}
 >
   <Content />
 </Post>

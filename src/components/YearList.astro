@@ -28,9 +28,9 @@ const { groups, viewAll, style } = Astro.props;
         <h2 class={g === 0 ? 'project__year' : 'project__year project__year__next'} id={`${group.year}-ref`}>
           Year {group.year}
         </h2>
-        <div class="project__list">
+        <div class="project__list project__list--cards">
           {group.items.map((item) => (
-            <a class="project__item" href={item.href}>
+            <a class="project__item tap-glow" href={item.href}>
               <div class="project__date">
                 {item.datetime ? (
                   <time datetime={item.datetime} class={item.repeat ? 'sr-only' : undefined}>
@@ -47,7 +47,7 @@ const { groups, viewAll, style } = Astro.props;
             </a>
           ))}
           {viewAll && g === groups.length - 1 && (
-            <a class="project__item project__item--viewall" href={viewAll.href}>
+            <a class="project__item project__item--viewall tap-glow" href={viewAll.href}>
               <span class="project__viewall">{viewAll.label} &rArr;</span>
             </a>
           )}
