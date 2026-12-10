@@ -442,6 +442,77 @@ a.project__item--viewall.tap-glow {
   --tap-pad: 0px;
   border-radius: 8px;
 }
+// Desktop header links (Projects, Notes, About): on hover or keyboard focus a
+// rounded outline draws itself around the label: two lines start together at
+// the top-right and bottom-left corners and run clockwise until they meet,
+// fading in from 0% to 20% black over the red button, with a soft red glow. When the pointer leaves,
+// both lines carry on clockwise and fade back to 0% (Header.astro adds
+// .is-leaving, then resets the outline out of sight). Padding is cancelled by
+// negative margins, so the labels don't move. The outline is an SVG rect.
+//
+// How the lines are cut: a 4-part dash pattern [dash, gap, dash, gap] half an
+// outline long (--trace-half), so it repeats twice round the outline, shifted
+// by --trace-start so the two copies begin at the top-right and bottom-left
+// corners (exactly half an outline apart). Hidden [0 0 0 H] -> drawn [0 0 H 0]
+// grows both lines forward; drawn -> leaving [0 H 0 0] moves their tails
+// forward. The script measures both values; without it (pathLength="100") the
+// lines start at the top-left and bottom-right instead.
+a.nav-trace {
+  --tap-pad: 0px;
+  position: relative;
+  padding: 6px 14px;
+  margin: -6px -14px;
+  border-radius: 999px; // pill, like "View more projects"
+  transition: background-color 0.3s ease, box-shadow 0.3s ease, color 0.2s ease;
+  // Hover / keyboard focus: a solid brand-red button with white text (4.6:1),
+  // the same red as the other links. (`a.` + :hover outranks the site-wide
+  // a:hover near-black.)
+  &:hover,
+  &:focus-visible {
+    background-color: $custom-brand-color-primary;
+    color: #fff;
+    box-shadow: 0 0 12px 1px rgba($custom-brand-color-primary, 0.22);
+    outline: none; // the button itself shows focus
+  }
+}
+.nav-trace__outline {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  pointer-events: none;
+  rect {
+    width: calc(100% - 1px); // where supported, keeps the right/bottom edge inside
+    height: calc(100% - 1px);
+    fill: none;
+    stroke: #000; // a soft dark line on the red hover button
+    stroke-opacity: 0;
+    // 1px line centred 0.5px in, so it sits on the button's edge on whole
+    // pixels; its corner radius is half its height (set by the script; 17.5
+    // in the markup), so it follows the pill shape.
+    stroke-width: 1;
+    stroke-dasharray: 0 0 0 var(--trace-half, 50);
+    stroke-dashoffset: calc(-1 * var(--trace-start, 0));
+    transition: stroke-dasharray 0.5s ease, stroke-opacity 0.5s ease;
+  }
+}
+a.nav-trace:hover .nav-trace__outline rect,
+a.nav-trace:focus-visible .nav-trace__outline rect {
+  stroke-dasharray: 0 0 var(--trace-half, 50) 0;
+  stroke-opacity: 0.2;
+}
+// Leaving: the gaps before the dashes grow, so the tails follow the heads round.
+a.nav-trace.is-leaving .nav-trace__outline rect {
+  stroke-dasharray: 0 var(--trace-half, 50) 0 0;
+  stroke-opacity: 0;
+}
+@media (prefers-reduced-motion: reduce) {
+  a.nav-trace,
+  .nav-trace__outline rect {
+    transition: none;
+  }
+}
 // "All projects" / "All workshops": rounded like the menu overlay links.
 a.post-back.tap-glow {
   border-radius: 8px;
