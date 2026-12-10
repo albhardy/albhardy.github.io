@@ -1,17 +1,28 @@
 ---
 layout: event
-title: "LKYSPP — Futures for Public Policy"
+title: "Futures for Public Policy by LKYSPP"
 date: 12-09-2023
 category: workshop
+blurb: 'Futures thinking and scenario planning for public policy'
 excerpt_separator: <!--more-->
 ---
 
-Futures Thinking enhances the capacity of policymakers to anticipate change in complex environments, surface hidden assumptions, and to uncover weaknesses and inflexibilities in their organisations. Futures Thinking plays an important role in provoking policymakers out of their comfort zones, to consider the bigger systemic context beyond their immediate domains, and to activate the imagination, at both the individual and organisational levels, so that the future is not simply a linear extrapolation of the present.
-
-To think about the Future has never been more relevant as we seek to make sense of our place in a landscape of rapid and profound change. Given the ever-increasing disruptions that policymakers face in their various policy domains, and where complex interconnections between socio-economic, political, technological and environmental forces are poorly understood, Futures Thinking helps to sensitise organisations to fundamental surprise by rehearsing for different futures, thus deepening their agility and resilience.
-
-In this run of Futures for Public Policy, we will deep dive into the Future of Work, where we uncover the future challenges and opportunities in the evolving landscape of work, workforce and workplace and investigate the implications on economic and social policy. By applying our Futures Thinking to the world of work, we will explore possible future scenarios facing workers, employers and society at large, and examine the impact of these global trends on Singapore and beyond.
+A four-day executive course on futures thinking and scenario planning for public policy by the Lee Kuan Yew School of Public Policy, starting 12 September 2023, with the future of work as its theme.
 
 <!--more-->
 
-Reference: [LKYSPP Executive Education - Futures for Public Policy](https://lkyspp.nus.edu.sg/executive-education/programmes/futures-for-public-policy/)
+The third run of the course brought together 40 participants from 11 countries. We explored how futures thinking helps policymakers anticipate change, surface hidden assumptions and rehearse for different futures, applied to the future of work, the workforce and the workplace.
+
+What we learned:
+- Futures thinking and scenario planning for public policy and strategic planning
+- Anticipating challenges and opportunities in the changing world of work
+- Signals of change in food, from a site visit to Synthesis and its Menu of 2033 report
+- How futures thinking can be built into an organisation, from alumnus Saravanan Sugumaran of MORROW Intelligence
+
+::image-full{file="/2023/09/lkyspp-futures-cohort.jpg" alt="The course participants, seated and standing in two rows, giving a thumbs-up at the Lee Kuan Yew School of Public Policy" caption="The third Futures for Public Policy cohort: 40 participants from 11 countries (photo: LKYSPP Executive Education)"}
+
+::image-full{file="/2023/09/lkyspp-futures-session.jpg" alt="A facilitator gestures in the middle of a horseshoe-shaped classroom while participants at their desks look on, with a painting projected on two screens" caption="A session in progress (photo: LKYSPP Executive Education)"}
+
+References:
+- [LKYSPP Executive Education – Futures for Public Policy](https://lkyspp.nus.edu.sg/executive-education/programmes/futures-for-public-policy/)
+- [LKYSPP Executive Education on LinkedIn: course wrap-up](https://www.linkedin.com/posts/weve-wrapped-up-the-third-run-of-our-futures-ugcPost-7112728517309562880-rzs6/)

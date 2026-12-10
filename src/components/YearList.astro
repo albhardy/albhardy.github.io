@@ -8,6 +8,8 @@ export interface YearListItem {
   dateLabel: string;
   datetime?: string;
   blurb?: string;
+  /** Same date label as the item above: hide it visually, keep it for screen readers. */
+  repeat?: boolean;
 }
 
 interface Props {
@@ -30,7 +32,13 @@ const { groups, viewAll, style } = Astro.props;
           {group.items.map((item) => (
             <a class="project__item" href={item.href}>
               <div class="project__date">
-                {item.datetime ? <time datetime={item.datetime}>{item.dateLabel}</time> : item.dateLabel}
+                {item.datetime ? (
+                  <time datetime={item.datetime} class={item.repeat ? 'sr-only' : undefined}>
+                    {item.dateLabel}
+                  </time>
+                ) : (
+                  item.dateLabel
+                )}
               </div>
               <div class="project__title">{truncateWords(plainText(item.title), 18)}</div>
               {item.blurb !== undefined && (

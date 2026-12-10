@@ -15,9 +15,11 @@ interface Props {
   description?: string;
   previous?: Link;
   next?: Link;
+  /** Optional link back to the listing page, shown above the title. */
+  back?: { url: string; label: string };
 }
 
-const { title, heading = title, date, description, previous, next } = Astro.props;
+const { title, heading = title, date, description, previous, next, back } = Astro.props;
 ---
 
 <Base title={title} description={description} type="article" published={date} wrap={false}>
@@ -25,6 +27,11 @@ const { title, heading = title, date, description, previous, next } = Astro.prop
     <article class="post" itemscope itemtype="http://schema.org/BlogPosting">
       <div class="wrapper">
         <header class="post-header">
+          {back && (
+            <a class="post-back" href={back.url}>
+              <span aria-hidden="true">⇐</span> {back.label}
+            </a>
+          )}
           <h1 class="section-title" itemprop="name headline">{heading}</h1>
           <p class="post-meta">
             <time datetime={isoDate(date)} itemprop="datePublished">{formatDate(date)}</time>

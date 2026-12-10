@@ -95,12 +95,14 @@ export function neighbours<T>(newestFirst: T[], item: T) {
 export async function eventYearGroups() {
   return groupByYear(await getEvents(), (e) => e.data.date).map((g) => ({
     year: g.year,
-    items: g.items.map((e) => ({
+    items: g.items.map((e, i) => ({
       href: eventUrl(e),
       title: e.data.title,
       dateLabel: monthName(e.data.date),
       datetime: isoDate(e.data.date),
       blurb: e.data.blurb ?? '',
+      // Same month as the entry above: shown once, still read out by screen readers.
+      repeat: i > 0 && monthName(g.items[i - 1].data.date) === monthName(e.data.date),
     })),
   }));
 }

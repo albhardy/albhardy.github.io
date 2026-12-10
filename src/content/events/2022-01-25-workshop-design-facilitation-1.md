@@ -22,4 +22,6 @@ What we learned:
 - Preparing for a facilitation session
 - The stages of a facilitated process, and process tools for each stage
 
+::image-full{file="/2022/01/design-facilitation-being-neutral.jpg" alt="A flip chart titled Being Neutral: collect input from everyone, read verbal and non-verbal cues, paraphrase, summarise, probe assumptions and synthesise to seek agreement, scribe word for word, affirm effort, vote anonymously, and let those with power vote last or not at all" caption="Being neutral as a facilitator, from reading cues to letting those with power vote last"}
+
 Reference: [Studio Dojo – (In)visible Facilitation: Design & Innovation (formerly Design Facilitation 1)](https://www.studiodojo.com/design-facilitation-1/)

@@ -24,7 +24,7 @@ const { Content } = await render(event);
 
 <Post
   title={event.data.title}
-  heading={`Event: ${event.data.title}`}
+  back={{ url: '/workshops/', label: 'All workshops' }}
   date={event.data.date}
   description={event.data.blurb ?? excerpt(event.body)}
   previous={previous}

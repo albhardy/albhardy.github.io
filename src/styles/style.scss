@@ -64,6 +64,31 @@ a.project__item--viewall:focus-visible .project__viewall {
   color: #fff;
 }
 
+/* "⇐ All workshops" above a page title: same small uppercase label as the post-nav cards,
+   with a 44px tap target. (`a.` outranks the site-wide `a:link, a:visited` colour.) */
+a.post-back {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  width: fit-content;
+  min-height: 44px;
+  margin: 0 auto 8px;
+  padding: 0 12px;
+  font-size: 0.75rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: $grey-color;
+  text-decoration: none;
+  transition: color 0.2s ease;
+
+  &:hover,
+  &:focus-visible {
+    color: $custom-brand-color-primary;
+    text-decoration: none;
+  }
+}
+
 /* Previous / next cards at the end of a note or project. Each card keeps its side, even
    when it is the only one; on phones they stack. */
 .post-nav {
