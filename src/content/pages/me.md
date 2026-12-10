@@ -4,29 +4,29 @@ title: About
 permalink: /me/
 ---
 
-## Navigating the Unknown, Designing for People
+## Navigating the Unknown, Designing with People
 
-__Most of my work starts before anyone knows what the answer looks like. I help organisations make sense of what technology now allows, test early ideas with prototypes, and find designs that work for people and the business.__
+__Most of my work starts before anyone knows what the answer looks like. I help organisations make sense of what technology now allows, bring early ideas to life with the people they affect, and shape designs that work for users, business and society.__
 
 ### What I do
 
-**Make sense of emerging technology.** At [NEC Laboratories Asia Pacific](https://sg.nec.com/en_SG/about/about-nec-asia-pacific/nec-labs-singapore/) (formerly NEC Laboratories Singapore), I work with early research in generative and agentic AI, video analytics and recognition AI, digital identity and recommendation systems, across public safety, transport, tourism, hospitality and healthcare. My part is working out where a technology is useful, and for whom.
+**Explore emerging technology.** At [NEC Laboratories Asia Pacific](https://sg.nec.com/en_SG/about/about-nec-asia-pacific/nec-labs-singapore/) (formerly NEC Laboratories Singapore), I work with early research in AI, from recognition and data analytics to generative and agentic AI. My part is working out where a technology matters, and for whom.
 
-**Prototype with people.** I set up the lab's user experience practice and helped launch the [Advanced Centre for Experimentation](https://www.nec.com/en/press/201708/global_20170803_01.html) in 2017, a living lab for building proofs-of-concept with customers and partners. Recent work includes [The GEAR](/projects/2023-08-Kajima-TheGear/), Kajima's innovation hub for human-centric, sustainable workplaces, where NEC is a technology partner.
+**Prototype with people.** I set up the lab's user experience practice and helped launch the [Advanced Centre for Experimentation](https://www.nec.com/en/press/201708/global_20170803_01.html) in 2017, a living lab for building proofs-of-concept with customers and partners. Recent work includes agentic AI for [supply chain financing](/projects/2025-11-shaping-agentic-ai-supply-chain-financing/), later built into [NEC Financial Insights](/projects/2026-11-agentic-finance-in-action/) for CFO and treasury teams, and the smart building solution for [The GEAR](/projects/2023-08-Kajima-TheGear/), Kajima’s innovation hub for human-centric, sustainable workplaces.
 
-**Shape the business case.** I lead business design for new platforms, products and services: value propositions, partnerships and the path from research to market.
+**Shape the business.** I lead business design for new platforms, products and services, exploring how an idea that serves users and society could also work as a business: the value proposition, the partners and the possible paths to market. That has meant co-creating with partners such as SWAT Mobility on [Ally](/projects/2019-10-itswc-ally/), KKday on the [3Gen Trip Planner](/projects/2022-01-3Gen-trip-planner/) and TASConnect on [agentic finance](/projects/2025-11-shaping-agentic-ai-supply-chain-financing/).
 
 ### Where I come from
 
-**Web design and HCI (2001–2006).** After a degree in [Computer Engineering](https://www.ntu.edu.sg/), I joined Singapore Network Services (now [CrimsonLogic](https://www.crimsonlogic.com/)) as a web designer for legal, trade and logistics platforms such as TradeNet and LawNet. Our team built Rich Internet Applications in Flash, including a call-centre CRM shown at Macromedia's 2004 product launch. Alongside, I completed a part-time [Master's in Information Studies](https://www.ntu.edu.sg/education/graduate-programme/master-of-science-in-information-studies), focusing on human-computer interaction.
+**Web design and HCI (2001–2006).** After graduating in computer engineering, I joined Singapore Network Services (now [CrimsonLogic](https://www.crimsonlogic.com/)) as a web designer for legal, trade and logistics platforms such as TradeNet and LawNet. Our team built Rich Internet Applications in Flash, including a call-centre CRM shown at Macromedia's 2004 product launch. Alongside, I completed a part-time Master's in Information Studies, focusing on human-computer interaction.
 
-**Instructional design (2006–2008).** As a visual designer at ICUS, a corporate e-learning provider, I designed interactive courses for aviation, banking and consulting professionals. Instructional designers taught me to design for how adults learn: clear structure, motivation and engagement.
+**Instructional design (2006–2008).** As a visual designer at [ICUS](https://web.archive.org/web/20080501145437/http://www.icus.net/), a corporate e-learning provider, I designed interactive courses for aviation, banking and consulting professionals. Instructional designers taught me to design for how adults learn: clear structure, motivation and engagement. ICUS was later acquired by Academee, which was itself [sold to Oliver Wyman](https://www.manchestereveningnews.co.uk/business/business-news/academee-sold-to-us-giant-949487).
 
 **Corporate R&D and hackathons (2008–2016).** At ST Electronics (now [ST Engineering](https://www.stengg.com/)), I helped conceptualise command-and-control systems such as [iSACC](/projects/2010-2-singaporeairshow/) for airport operations and SCDF's [emergency response system ACES](https://www.dsta.gov.sg/latest-news/news-releases/news-releases-2009/fact-sheet-contract-signing-ceremony-for-scdfs-next-generation-command-and-control-system). My role grew into project and product management. In an organisation built around structured, plan-driven project delivery, I introduced user-centred design alongside Agile development, both still relatively new there at the time. Complex systems work better when the people who operate them help shape the design.
 
-From 2014, [community hackathons](/projects/) organised by [UP Singapore](https://upsingapore.com/) became my place to prototype ideas on ageing, health, tourism and port operations with people from the public, private and people sectors. They moved my work toward social impact.
+From 2014, [community hackathons](/projects/) organised by [UP Singapore](https://www.padang.co/up-sg) became my place to prototype ideas on ageing, health, tourism and port operations with the public, private and people sectors. They moved my work toward social impact.
 
-**Social value creation R&D (2016–now).** I joined the lab, then NEC Laboratories Singapore, as its first team member with a design background. The work described above started here, from mobility projects such as [ALLY](/projects/2019-10-itswc-ally/) to open innovation with partners.
+**Social value creation R&D (2016–now).** I joined the lab, then NEC Laboratories Singapore, as its first team member with a design background. Following NEC’s [Social Value Design](https://www.nec.com/en/global/design/svd/policy/index.html) approach, which designs from society’s point of view as well as the user’s, I work across public safety, mobility, healthcare, tourism and finance. My focus is how AI turns data into better decisions and services: from AI that perceives and uncovers insight, to AI that optimises and recommends, and now to generative and agentic AI that converses and acts alongside people. The work described above started here, through co-creation and open innovation with partners.
 
 ## Awards and Patents
 
@@ -82,7 +82,7 @@ From 2014, [community hackathons](/projects/) organised by [UP Singapore](https:
 
 <div class="custom-divider"></div>
 
-My work has evolved over time. The [external references](/ref) collect past projects and what others have written about them, and the [courses and workshops](/workshops) list what I've learned along the way, with notes and links for anyone exploring the same fields. Both reflect the same aim: collaborative, innovative design that leads to meaningful change.
+My work has evolved over time. The [external references](/ref) collect past projects and what others have written about them, and the [courses and workshops](/workshops) list what I've learned along the way, with notes and links for anyone exploring the same fields. Both come back to one idea: put the pieces together, and the answer takes shape.
 
 <style>
 .project__item {
