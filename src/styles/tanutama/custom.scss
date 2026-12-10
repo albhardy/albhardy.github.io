@@ -213,24 +213,29 @@ https://stackoverflow.com/questions/8572952/border-length-smaller-than-div-width
 figure > img, figure > picture > img{
   margin: 0 auto;
 }
+// Captions read as notes, not body text: smaller, grey, slightly
+// tracked, with a short brand-coloured rule above.
 figcaption {
-  font-size: 0.85em;
-  text-align: center;
-  line-height: 1.4em;
-  margin-top: 10px;
+  max-width: 36em;
+  margin: 10px auto 0;
+  padding-top: 12px;
   position: relative;
   z-index: 1;
-  padding-top: 10px
+  font-size: 0.78em;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+  text-align: center;
+  color: $grey-color;
 }
 
 figcaption:before {
-  content: " ";
+  content: "";
   position: absolute;
-  left: 40%;
+  left: 50%;
   top: 0;
-  height: 1px;
-  width: 20%;
-  border-top: 5px solid $grey-color-light;
+  width: 32px;
+  margin-left: -16px;
+  border-top: 2px solid $custom-brand-color-primary;
 }
 @include small-screen() {
   figure > img, figure > picture > img{
@@ -247,19 +252,24 @@ Content
   line-height: 1.2em;
   margin: 1.2em 0;
 }
+// Highlighted intro. "clone" gives every wrapped line its own padding
+// and rounded ends (Safari still needs the -webkit- prefix). Line height
+// leaves a small gap so each line reads as a separate rounded strip.
 .sublead{
   font-size: 1.25em;
-  line-height: 1.3em;
-  color:$custom-brand-color-primary;
+  line-height: 1.6;
   display: inline;
+  padding: 0.12em 0.45em;
+  border-radius: 0.3em;
   background: $custom-brand-color-primary;
   color: #fff;
-  box-shadow: 10px 0 0 $custom-brand-color-primary, -10px 0 0 $custom-brand-color-primary;
-  &:after {
-    content: "";
-    display: block;
-    margin-bottom: 20px;
-  }
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+// Space below the intro. (A block ::after spacer would show as an empty
+// red strip once each line is cloned.)
+.sublead + * {
+  margin-top: 20px;
 }
 .project {
   margin-bottom: 20px;
