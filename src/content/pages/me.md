@@ -35,15 +35,15 @@ From 2014, [community hackathons](/projects/) organised by [UP Singapore](https:
     <div class="project__list">
        <div class="project__item">
           <div class="project__date"><time datetime="">2026</time></div>
-          <div class="project__title">NEC Service Excellence Award (Group) for CFO Corner at Singapore FinTech Festival</div>
+          <div class="project__title">NEC Service Excellence Award (Group) for <a href="/projects/2025-11-shaping-agentic-ai-supply-chain-financing/">CFO Corner at Singapore FinTech Festival</a></div>
        </div>
        <div class="project__item">
           <div class="project__date"><time datetime="">2025</time></div>
-          <div class="project__title">NEC Service Excellence Award (Group) for AI Concierge at Singapore FinTech Festival</div>
+          <div class="project__title">NEC Service Excellence Award (Group) for <a href="/projects/2024-11-ai-concierge-digital-banking/">AI Concierge at Singapore FinTech Festival</a></div>
        </div>
        <div class="project__item">
           <div class="project__date"><time datetime="">2024</time></div>
-          <div class="project__title">NEC Service Excellence Award (Group) for AI Concierge at Milipol Asia-Pacific and NLB Blackbox</div>
+          <div class="project__title">NEC Service Excellence Award (Group) for <a href="/projects/2023-08-Kajima-TheGear/">Kajima AI Camera System</a>, <a href="/projects/2024-04-ai-concierge-public-services/">AI Concierge at Milipol Asia-Pacific</a> and NLB Blackbox</div>
        </div>
        <div class="project__item">
           <div class="project__date"><time datetime="">2019</time></div>
@@ -52,11 +52,11 @@ From 2014, [community hackathons](/projects/) organised by [UP Singapore](https:
        </div>
       <div class="project__item">
           <div class="project__date"><time datetime="">2018</time></div>
-          <div class="project__title">NEC Corporation Certificate of Achievements Award on Creation of Advanced Centre for Experimentation (ACE)</div>
+          <div class="project__title">NEC Corporation Certificate of Achievements Award on Creation of <a href="https://sg.nec.com/en_SG/press/201708/20170803_01.html">Advanced Centre for Experimentation (ACE)</a></div>
        </div>
        <div class="project__item">
           <div class="project__date"><time datetime="">2017</time></div>
-          <div class="project__title">NEC APAC Innovation Award for Ministry of Home Affairs Multi-Analytics Integrated System Project</div>
+          <div class="project__title">NEC APAC Innovation Award for <a href="/projects/2017-5-smart-command-centre/">Ministry of Home Affairs Multi-Analytics Integrated System Project</a></div>
        </div>
      </div>
 </div>
