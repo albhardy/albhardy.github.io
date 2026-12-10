@@ -9,14 +9,51 @@ Last reviewed: December 2026.
 
 | Layer | Copy | Job |
 |---|---|---|
-| Footer line (`SITE.tagline`) | Tangled to tangible. | Craft: how, in three words |
-| Tab title, default search description, RSS (`SITE.description`) | Making society's complex challenges tangible | Plain statement of what I do and for whom |
-| Homepage headline | From what's possible to what matters. | Promise: what |
+| Homepage headline | From Tangled to Tangible. | Craft: the signature, shown once where the intro explains it |
+| Browser tab, footer, default search description, RSS (`SITE.description`) | Complexity, shaped into clarity. | Value: repeated on every page, works without context |
+| Homepage search description | Albert Hardy connects what people and organisations need with what technology now allows. | Plain statement for search results and link previews |
 | Homepage intro | Challenges in society have many sides and shift as we act on them. No one holds the whole answer, but everyone holds a piece. I connect what people and organisations need with what technology now allows, and turn ideas into something people can experience, question and build on. That's where the pieces come together, shaped into designs that serve users, business and society. | Approach: how, and for whom |
 | About heading | Navigating the Unknown, Designing with People | Stance |
 | About lead | Most of my work starts before anyone knows what the answer looks like. I help organisations make sense of what technology now allows, bring early ideas to life with the people they affect, and shape designs that work for users, business and society. | Story |
 
 Signature line: **No one holds the whole answer, but everyone holds a piece.**
+
+The three parts of the story, carried across the lines without repeating any one line:
+
+| Line | The challenge | The result | The people |
+|---|---|---|---|
+| From Tangled to Tangible. | tangled | tangible | |
+| Complexity, shaped into clarity. | complexity | shaped, clarity | |
+| Navigating the Unknown, Designing with People | the unknown | | with people |
+| Homepage intro | many sides, shift | experience, question, build on | everyone holds a piece |
+
+### Decision log
+
+**December 2026: retired "From what's possible to what matters." as the homepage headline,
+replaced by "From Tangled to Tangible."**
+
+Reasoning:
+
+- **One main idea.** Three short transformation lines were competing (possible → matters,
+  tangled → tangible, complexity → clarity), each promising a different end state.
+  A unified brand needs one main idea, with the other lines supporting it.
+- **"Tangled to tangible." scored highest** on the brand review (relevance, resonance, clarity,
+  distinctiveness, memorability, credibility, versatility): 31/35, against 26 for the other two short lines.
+  It is the most distinctive and memorable, and honest: it claims something people can experience,
+  not adoption or scale, which holds for every project.
+- **"What matters" is subjective,** like "meaningful", which was rejected for the same reason.
+- **The intro explains the new headline:** sentences 1–2 describe the tangle, sentence 3 makes it tangible,
+  sentence 4 gives the result.
+- **"Complexity, shaped into clarity."** moved to the footer as well as the tab, so the value line
+  repeats on every page while the signature appears once as the headline.
+
+Headline styling: title case, "From Tangled to Tangible.", chosen over all uppercase
+(slower to read, flattens the hierarchy under the uppercase "HELLO, I'M ALBERT" and competes with the
+uppercase menu and year labels) and sentence case "Tangled to tangible." (reads like a label, least emphasis).
+
+Earlier steps in the same review: the tab line went from "Shaping a human-centred, sustainable future."
+(generic, unsupported "sustainable") to "Making society's complex challenges tangible" (rejected:
+"making" describes an activity, not value) to "Complexity, shaped into clarity."
 
 ## Voice rules
 

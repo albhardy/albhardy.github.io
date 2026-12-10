@@ -4,9 +4,8 @@ export const SITE = {
   title: '+ Albert',
   name: 'Albert',
   author: 'Albert Hardy',
+  /** Brand line: browser tab, footer, default search description and RSS. */
   description: 'Complexity, shaped into clarity.',
-  /** Short brand line shown in the footer. */
-  tagline: 'Tangled to tangible.',
   social: { twitter: 'alberthardy', linkedin: 'alberthardy' },
   notesPerPage: 5,
 };
