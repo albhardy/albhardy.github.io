@@ -4,7 +4,9 @@ export const SITE = {
   title: '+ Albert',
   name: 'Albert',
   author: 'Albert Hardy',
-  description: 'Shaping a human-centred, sustainable future.',
+  description: 'Complexity, shaped into clarity.',
+  /** Short brand line shown in the footer. */
+  tagline: 'Tangled to tangible.',
   social: { twitter: 'alberthardy', linkedin: 'alberthardy' },
   notesPerPage: 5,
 };
