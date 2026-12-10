@@ -2,7 +2,7 @@
 layout: project
 title: Agentic Finance in Action
 image_path: 
-orderid: 36
+orderid: 37
 date: 2026-11-18
 blurb: 'Build agentic AI into NEC Financial Insights, with finance teams in command'
 ---

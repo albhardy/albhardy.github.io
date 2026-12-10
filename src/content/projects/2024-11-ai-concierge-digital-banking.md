@@ -2,7 +2,7 @@
 layout: project
 title: AI Concierge for Digital Banking
 image_path: 
-orderid: 34
+orderid: 35
 date: 2024-11-06
 blurb: 'Make banking services more accessible and engaging through personalised, real-time customer interactions'
 ---

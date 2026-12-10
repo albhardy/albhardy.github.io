@@ -2,7 +2,7 @@
 layout: project
 title: Smart Building Solution for The GEAR
 image_path: 
-orderid: 32
+orderid: 33
 date: 2023-08-04
 blurb: 'Shape analytics around workplace scenarios to understand and improve human-centric, sustainable buildings'
 ---

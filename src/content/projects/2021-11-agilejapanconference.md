@@ -2,7 +2,7 @@
 layout: project
 title: Agile Japan 2021 Conference
 image_path: 
-orderid: 30
+orderid: 31
 date: 2021-11-17
 blurb: 'Apply agile remote collaboration to prototype and explore new businesses'
 ---

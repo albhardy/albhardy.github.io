@@ -2,7 +2,7 @@
 layout: project
 title: Shaping Agentic AI for Supply Chain Financing
 image_path: 
-orderid: 35
+orderid: 36
 date: 2025-11-12
 blurb: 'Explore how agentic AI can plan scenarios and adjust supply chain financing for CFOs'
 ---

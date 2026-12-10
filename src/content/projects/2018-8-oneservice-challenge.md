@@ -2,7 +2,7 @@
 layout: project
 title: OneService Innovation Challenge 2018
 image_path: 
-orderid: 25
+orderid: 26
 date: 2018-08-31
 blurb: 'Help residents form interest groups to organise and join activities in their neighbourhood'
 ---

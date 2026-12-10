@@ -54,7 +54,7 @@ Press coverage, event recaps and talks about my work. For the story behind each 
 - Delivered Traffic Monitoring Command Center and Commuter Information System Project
 
 # 2017
-- Straits Times: [Singapore taps NEC's facial recognition technology to fight crime](http://www.straitstimes.com/asia/east-asia/spore-taps-necs-facial-recognition-technology-to-fight-crime) highlights Smart Command Centre
+- Straits Times: [Singapore fights crime the smart, integrated way with facial recognition technology](https://www.straitstimes.com/asia/east-asia/singapore-fights-crime-the-smart-integrated-way-with-facial-recognition-technology) highlights the [Smart Command Centre](/projects/2017-5-smart-command-centre/) ([video](https://www.youtube.com/watch?v=EFK_xFRVrHY)), followed by NEC’s [trials completion press release](https://sg.nec.com/en_SG/press/201801/20180117_01.html)
 - NEC ACE launch is mentioned by Straits Times: [NEC opens first 'living lab' in Singapore; to hire 50 more researchers, engineers](http://www.straitstimes.com/business/companies-markets/nec-opens-first-living-lab-in-singapore-to-hire-50-more-researchers) and HWZone: [NEC opens first Advanced Centre for Experimentation (ACE) in Singapore](http://www.hardwarezone.com.sg/tech-news-nec-opens-first-advanced-centre-experimentation-ace-singapore)
 
 

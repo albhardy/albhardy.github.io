@@ -2,7 +2,7 @@
 layout: project
 title: AI Concierge for Public Services
 image_path: 
-orderid: 33
+orderid: 34
 date: 2024-04-03
 blurb: 'Give citizens interactive self-service through a digital avatar powered by language and video analytics'
 ---

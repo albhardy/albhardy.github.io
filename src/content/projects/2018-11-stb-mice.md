@@ -2,7 +2,7 @@
 layout: project
 title: STB Tourism Innovation Challenge for MICE 2018
 image_path: 
-orderid: 26
+orderid: 27
 date: 2018-11-15
 blurb: 'Track event delegates and VIPs to improve coordination and hospitality'
 ---
