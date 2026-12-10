@@ -533,3 +533,43 @@ a.post-back.tap-glow {
       0 0 14px calc(var(--tap-pad, 4px) + 1px) rgba($custom-brand-color-primary, 0);
   }
 }
+
+/* --------------------------------
+Animated logo (Header.astro): a red liquid inside the mark drains to leave a
+red outline, pauses, then refills; now and then the logo jitters. The script
+draws the liquid's wavy surface; this sets the colours and the jitter.
+-------------------------------- */
+.logo-anim {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 40px;
+  height: 40px;
+  overflow: visible;
+  pointer-events: none;
+}
+.logo-anim__liquid {
+  fill: #f22233; // the logo's own red
+}
+.logo-anim__outline {
+  fill: none;
+  stroke: #f22233;
+  stroke-width: 2.4; // clipped to the inside, so it shows as a 1.2px border
+}
+.logo-anim__body {
+  transform-box: view-box;
+  transform-origin: 20px 21px; // centre of the pin's head
+  &.is-jittering {
+    animation: logo-jitter 0.45s ease-out;
+  }
+}
+// --jitter is 1 or -1 (set by the script), so it sometimes tips left first.
+@keyframes logo-jitter {
+  0% { transform: none; }
+  15% { transform: translate(calc(var(--jitter, 1) * -1px), 0) rotate(calc(var(--jitter, 1) * -3deg)); }
+  32% { transform: translate(calc(var(--jitter, 1) * 1px), -1px) rotate(calc(var(--jitter, 1) * 2.5deg)); }
+  50% { transform: translate(calc(var(--jitter, 1) * -1px), 0.5px) rotate(calc(var(--jitter, 1) * -1.5deg)); }
+  68% { transform: rotate(calc(var(--jitter, 1) * 1deg)); }
+  84% { transform: rotate(calc(var(--jitter, 1) * -0.4deg)); }
+  100% { transform: none; }
+}

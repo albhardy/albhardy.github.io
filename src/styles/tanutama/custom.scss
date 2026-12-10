@@ -136,8 +136,9 @@ a.site-title:hover {
   left: 0;
   height:40px;
   width: 200px;
-  background: url('/assets/alb.svg') bottom center;
-  background-size: 100%;
+  // The white tile of alb.svg; the mark itself is drawn inline (Header.astro)
+  // so it can animate.
+  background: #fff;
 }
 // The logo SVG is 200px wide but the mark is only the first ~40px, so the
 // link covers just the mark and the tap glow outlines the logo itself.
@@ -148,7 +149,9 @@ a.site-title:hover {
   height: 40px;
   padding: 0; // minima adds 45px right padding on phones, which widens the circle
   border-radius: 50%;
-  text-indent: 200px; // keep the hidden "+ Albert" text out of view
+  position: relative;
+  overflow: visible; // let the jittering logo move past the circle
+  text-indent: 0; // the "+ Albert" text is now screen-reader-only
 }
 /* -------------------------------- 
 
