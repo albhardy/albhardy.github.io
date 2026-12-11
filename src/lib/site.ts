@@ -1,7 +1,7 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
 
 export const SITE = {
-  title: '+ Albert',
+  title: 'Albert',
   name: 'Albert',
   author: 'Albert Hardy',
   /** Brand line: browser tab, footer, default search description and RSS. */
