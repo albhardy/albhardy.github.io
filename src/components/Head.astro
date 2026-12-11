@@ -7,9 +7,11 @@ interface Props {
   description?: string;
   type?: 'website' | 'article';
   published?: Date;
+  /** Ask search engines not to index this page (e.g. lab pages). */
+  noindex?: boolean;
 }
 
-const { title, description = SITE.description, type = 'website', published } = Astro.props;
+const { title, description = SITE.description, type = 'website', published, noindex = false } = Astro.props;
 const fullTitle = title ? `${title} | ${SITE.name}` : `${SITE.name} | ${SITE.description}`;
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
 
@@ -45,6 +47,7 @@ const jsonLd =
   <meta name="generator" content={Astro.generator} />
   <meta name="author" content={SITE.author} />
   <meta name="description" content={description} />
+  {noindex && <meta name="robots" content="noindex" />}
   <link rel="canonical" href={canonical} />
   <meta property="og:title" content={title ?? SITE.name} />
   <meta property="og:locale" content="en_US" />

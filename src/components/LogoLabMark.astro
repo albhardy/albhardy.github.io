@@ -1,0 +1,190 @@
+---
+// The logo as an SVG with the extra layers its motions need. Used for each
+// card in the logo motion lab (one motion) and for the header logo (several
+// motions, in one SVG). Styles: src/styles/_logo-motion.scss. Motions:
+// src/scripts/logo-motion.ts.
+import { LOGO_PATH, LOGO_HOLE as H } from '../lib/site';
+
+interface Props {
+  /** One motion, or several separated by spaces: liquid spark jitter drop dolphin rocket eye typing glint breathe */
+  motion: string;
+  /** Unique per instance, for the SVG clip-path, filter and gradient ids. */
+  uid: string;
+  size: number;
+  class?: string;
+}
+
+const { motion, uid, size, class: extra } = Astro.props;
+const list = motion.split(/\s+/);
+const has = (m: string) => list.includes(m);
+// One motion: its class is always on (lab cards). Several (the header): the
+// script adds each motion's class only while it plays.
+const classes = ['lm-mark', list.length === 1 && `lm-mark--${motion}`, extra].filter(Boolean).join(' ');
+const LOGO_OUTER = LOGO_PATH.slice(0, LOGO_PATH.indexOf('Z') + 1); // the mark without its hole
+const TIP = { x: 25.4, y: 38.3 }; // the pin's point
+const SPARKLE = { x: 30.6, y: 8.6 }; // on the ring, top right
+const s = 2.6; // sparkle size
+const sparkle = `M${SPARKLE.x} ${SPARKLE.y - s}Q${SPARKLE.x} ${SPARKLE.y} ${SPARKLE.x + s} ${SPARKLE.y}Q${SPARKLE.x} ${SPARKLE.y} ${SPARKLE.x} ${SPARKLE.y + s}Q${SPARKLE.x} ${SPARKLE.y} ${SPARKLE.x - s} ${SPARKLE.y}Q${SPARKLE.x} ${SPARKLE.y} ${SPARKLE.x} ${SPARKLE.y - s}Z`;
+---
+
+<svg class={classes} viewBox="0 0 40 40" width={size} height={size} aria-hidden="true" focusable="false">
+  <defs>
+    <clipPath id={`${uid}-clip`}>
+      <path d={LOGO_PATH} clip-rule="evenodd" />
+    </clipPath>
+    <clipPath id={`${uid}-outer`}>
+      <path d={LOGO_OUTER} />
+    </clipPath>
+    <clipPath id={`${uid}-hole`}>
+      <circle cx={H.cx} cy={H.cy} r={H.r} />
+    </clipPath>
+    {
+      /* Spark: a "gooey" filter (blur, then a sharp alpha threshold) so white
+         droplets stretch and merge like liquid. */
+      has('spark') && (
+        <filter id={`${uid}-goo`} filterUnits="userSpaceOnUse" x="0" y="0" width="40" height="40">
+          <feGaussianBlur in="SourceGraphic" stdDeviation="1.4" result="blur" />
+          <feColorMatrix in="blur" mode="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 20 -8" result="goo" />
+          <feComposite in="SourceGraphic" in2="goo" operator="atop" />
+        </filter>
+      )
+    }
+    {
+      has('dolphin') && (
+        <clipPath id={`${uid}-water`}>
+          <rect class="lm-water-clip" x="-30" y="-60" width="100" height="160" />
+        </clipPath>
+      )
+    }
+    {
+      has('glint') && (
+        <linearGradient id={`${uid}-shine`} x1="0" x2="1" y1="0" y2="0">
+          <stop offset="0" stop-color="#fff" stop-opacity="0" />
+          <stop offset="0.5" stop-color="#fff" stop-opacity="0.85" />
+          <stop offset="1" stop-color="#fff" stop-opacity="0" />
+        </linearGradient>
+      )
+    }
+  </defs>
+
+  {
+    has('drop') && (
+      <>
+        <ellipse class="lm-shadow" cx={TIP.x} cy={TIP.y + 1} rx="6" ry="1.3" />
+        <circle class="lm-ripple" cx={TIP.x} cy={TIP.y} r="3" />
+      </>
+    )
+  }
+  {
+    /* Rocket: clouds behind it and smoke from its engine (the script adds them). */
+    has('rocket') && (
+      <>
+        <g class="lm-clouds lm-clouds--back" />
+        <g class="lm-smoke" />
+      </>
+    )
+  }
+
+  {/* Dolphin: hide whatever is under the water line (the script moves it). */}
+  <g clip-path={has('dolphin') ? `url(#${uid}-water)` : undefined}>
+    <g class="lm-body">
+      {
+        /* Rocket exhaust: three red strokes, behind the body, coming out between
+           the two tails (the fins once the logo tilts 30.5° anticlockwise). The
+           script sets their lengths. */
+        has('rocket') && (
+          <g class="lm-flame" transform="translate(15.6 27.2) rotate(30.5)">
+            <line class="lm-flame-line" x1="0" y1="2" x2="0" y2="2" />
+            <line class="lm-flame-line" x1="-2.6" y1="1.4" x2="-2.6" y2="1.4" />
+            <line class="lm-flame-line" x1="2.6" y1="1.4" x2="2.6" y2="1.4" />
+          </g>
+        )
+      }
+      {
+        /* The logo itself. With the liquid motion it's a red liquid clipped to
+           the mark (full, it looks like the logo), with a border underneath. */
+        has('liquid') ? (
+          <g clip-path={`url(#${uid}-clip)`}>
+            <path class="lm-liquid" d="M-2 -2H42V42H-2Z" />
+            <path class="lm-outline" d={LOGO_PATH} />
+          </g>
+        ) : (
+          <path class="lm-logo" d={LOGO_PATH} fill-rule="evenodd" />
+        )
+      }
+      {
+        /* Spark of inspiration: a red disc under white liquid droplets that start
+           as the hole and curl into three lobes as the red swirls in; at the
+           "eureka" a white star flashes in the middle and the light (the core)
+           opens into the hole. The script draws the droplets and the rays. */
+        has('spark') && (
+          <g clip-path={`url(#${uid}-outer)`}>
+            <circle class="lm-spark-fill" cx={H.cx} cy={H.cy} r="0" />
+            <g class="lm-spark-mind" filter={`url(#${uid}-goo)`} />
+            <circle class="lm-spark-core" cx={H.cx} cy={H.cy} r="0" />
+            <path
+              class="lm-spark-star"
+              d="M0 -1Q0 0 1 0Q0 0 0 1Q0 0 -1 0Q0 0 0 -1Z"
+              transform={`translate(${H.cx} ${H.cy}) scale(0)`}
+            />
+          </g>
+        )
+      }
+
+      {has('breathe') && <circle class="lm-hole" cx={H.cx} cy={H.cy} r={H.r - 0.4} />}
+
+      {
+        (has('eye') || has('dolphin')) && (
+          <g clip-path={`url(#${uid}-hole)`}>
+            <g class="lm-pupil">
+              <circle cx={H.cx} cy={H.cy} r="2.6" />
+              <circle class="lm-catchlight" cx={H.cx + 0.9} cy={H.cy - 0.9} r="0.7" />
+            </g>
+            <rect class="lm-lid" x={H.cx - H.r} y={H.cy - H.r} width={2 * H.r} height={2 * H.r} />
+          </g>
+        )
+      }
+
+      {
+        has('typing') && (
+          <g>
+            {[-2.6, 0, 2.6].map((dx, i) => (
+              <circle class={`lm-dot lm-dot--${i}`} cx={H.cx + dx} cy={H.cy} r="1.05" />
+            ))}
+          </g>
+        )
+      }
+
+      {
+        has('glint') && (
+          <>
+            <g clip-path={`url(#${uid}-clip)`}>
+              <g transform="rotate(25 20 20)">
+                <rect class="lm-shine" x="-16" y="-20" width="10" height="80" fill={`url(#${uid}-shine)`} />
+              </g>
+            </g>
+            <path class="lm-sparkle" d={sparkle} />
+          </>
+        )
+      }
+    </g>
+  </g>
+
+  {
+    has('rocket') && (
+      <>
+        <g class="lm-clouds lm-clouds--front" />
+        <g class="lm-twinkle" />
+      </>
+    )
+  }
+  {has('spark') && <g class="lm-spark-rays" />}
+  {
+    has('dolphin') && (
+      <>
+        <path class="lm-water" d="" />
+        <g class="lm-splash" />
+      </>
+    )
+  }
+</svg>

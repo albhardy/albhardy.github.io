@@ -1,0 +1,425 @@
+---
+// Logo motion lab: a showcase of ways the header logo could move. Not linked
+// from the menu and marked noindex. The two "Live now" motions match the header.
+import Base from '../../../layouts/Base.astro';
+import LogoLabMark from '../../../components/LogoLabMark.astro';
+
+const motions = [
+  {
+    id: 'liquid',
+    name: 'Liquid refill',
+    tags: ['Live now', 'Captivating'],
+    summary: 'The red drains to an outline, pauses, then pours back in with a rippling surface.',
+    desktop: 'On load, then every 25–40s',
+    phones: 'On load, then every 25–40s',
+    every: 9000,
+    duration: 4700,
+  },
+  {
+    id: 'spark',
+    name: 'Spark of inspiration',
+    tags: ['New', 'Energetic', 'Inspiring'],
+    summary: 'Red liquid swirls into the hole like a whirlpool, and the white that’s left curls into three lobes of liquid that keep flowing round each other like mercury. Then it glows: a bright flash, rays burst out, and the light opens up into the ring’s hole.',
+    desktop: 'On load, then every 25–40s (in place of Liquid refill)',
+    phones: 'On load, then every 25–40s',
+    every: 7000,
+    duration: 4300,
+  },
+  {
+    id: 'jitter',
+    name: 'Restless jitter',
+    tags: ['Live now', 'Quirky'],
+    summary: 'A quick wiggle, ±3° and about a pixel of shake, tipping left or right first at random.',
+    desktop: 'Every 8–20s',
+    phones: 'Every 8–20s',
+    every: 3500,
+    duration: 450,
+  },
+  {
+    id: 'drop',
+    name: 'Drop pin',
+    tags: ['Fun', 'Natural'],
+    summary: 'The pin lifts, drops and lands with a squash-and-stretch bounce, and a ripple spreads from its tip, like a pin landing on a map.',
+    desktop: 'On load and on hover',
+    phones: 'On load and when you scroll back to the top',
+    every: 4000,
+    duration: 1300,
+  },
+  {
+    id: 'dolphin',
+    name: 'Dolphin leap',
+    tags: ['New', 'Quirky', 'Fun'],
+    summary: 'The logo dives into a water line and porpoises: two leaps with its nose following the arc and a splash at every exit and entry. A last leap comes up diagonally from the lower left and glides into its own spot, where it looks around and blinks as the water drains away.',
+    desktop: 'Now and then, or on hover',
+    phones: 'Now and then',
+    every: 7500,
+    duration: 5000,
+  },
+  {
+    id: 'rocket',
+    name: 'Rocket launch',
+    tags: ['New', 'Fun', 'Energetic'],
+    summary: 'The logo tilts back into a rocket (its two tails become fins, the ring’s hole a porthole), rumbles as the engine lights and smoke billows, blasts off through the clouds, then flies back up from below and lands in place. Every launch differs: the drift, the speed and the clouds, and now and then a sputter, a barrel roll, a twinkle where it vanished or a wobble on landing.',
+    desktop: 'Now and then, or on hover',
+    phones: 'Now and then',
+    every: 7000,
+    duration: 4500,
+  },
+  {
+    id: 'eye',
+    name: 'Curious eye',
+    tags: ['Quirky', 'Captivating'],
+    summary: 'A pupil appears in the ring and looks around, blinking now and then.',
+    desktop: 'Follows your mouse (try it on this page)',
+    phones: 'Glances around and looks the way you scroll',
+    every: 5000,
+    duration: 2400,
+  },
+  {
+    id: 'typing',
+    name: 'Typing bubble',
+    tags: ['Fun', 'Connector'],
+    summary: 'The speech-bubble side comes alive: three dots pulse inside the ring, then the bubble gives a little pop.',
+    desktop: 'Now and then, or on hover',
+    phones: 'Now and then',
+    every: 4500,
+    duration: 2500,
+  },
+  {
+    id: 'glint',
+    name: 'Glint',
+    tags: ['Elegant'],
+    summary: 'A band of light sweeps across the red like polished enamel, with a brief sparkle on the rim.',
+    desktop: 'Every 20–30s, and on hover',
+    phones: 'Every 20–30s',
+    every: 3500,
+    duration: 1400,
+  },
+  {
+    id: 'breathe',
+    name: 'Breathing',
+    tags: ['Elegant', 'Natural'],
+    summary: 'A slow, calm pulse: the logo swells by about 3% as the hole widens, then settles.',
+    desktop: 'A quiet idle loop between bigger moments',
+    phones: 'A quiet idle loop between bigger moments',
+    every: 7000,
+    duration: 6400,
+  },
+];
+---
+
+<Base title="Logo motion lab" description="Ways the logo could move, side by side." noindex>
+  <article class="page lm-page">
+    <header class="post-header">
+      <h1 class="section-title">Logo motion lab</h1>
+    </header>
+    <div class="post-content">
+      <p>
+        Ten ways the logo could move. Each card replays on its own; press Play to see it again. The large logo
+        shows the detail, and the small one shows it at real size in the header. This page isn't linked from
+        the menu.
+      </p>
+
+      <div class="lm-grid">
+        {
+          motions.map((m) => (
+            <section
+              class="lm-card"
+              data-motion={m.id}
+              data-every={m.every}
+              data-duration={m.duration}
+              aria-labelledby={`lm-${m.id}`}
+            >
+              <div class="lm-stage">
+                <LogoLabMark motion={m.id} uid={`lm-${m.id}-big`} size={128} />
+              </div>
+              <div class="lm-mini" aria-hidden="true">
+                <span class="lm-mini__tile">
+                  <LogoLabMark motion={m.id} uid={`lm-${m.id}-small`} size={40} />
+                </span>
+                <span class="lm-mini__label">Real size</span>
+              </div>
+              <div class="lm-info">
+                <div class="lm-head">
+                  <h2 class="lm-name" id={`lm-${m.id}`}>
+                    {m.name}
+                  </h2>
+                  <button type="button" class="lm-play">
+                    Play
+                  </button>
+                </div>
+                <ul class="lm-tags">
+                  {m.tags.map((t) => (
+                    <li class={t === 'Live now' ? 'lm-tag lm-tag--live' : t === 'New' ? 'lm-tag lm-tag--new' : 'lm-tag'}>{t}</li>
+                  ))}
+                </ul>
+                <p class="lm-summary">{m.summary}</p>
+                <dl class="lm-when">
+                  <dt>Desktop</dt>
+                  <dd>{m.desktop}</dd>
+                  <dt>Phones</dt>
+                  <dd>{m.phones}</dd>
+                </dl>
+              </div>
+            </section>
+          ))
+        }
+      </div>
+      <p class="lm-note">
+        Visitors who ask their device for reduced motion would see the still logo. On this page the cards then
+        don't replay by themselves, but Play still works.
+      </p>
+    </div>
+  </article>
+</Base>
+
+<style is:global>
+  /* ---------- Layout ---------- */
+  .lm-page .post-content > p {
+    max-width: 40em;
+  }
+  .lm-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 24px;
+    margin: 24px 0;
+  }
+  .lm-card {
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #e3e3e3;
+    border-radius: 12px;
+    overflow: hidden;
+    background: #fff;
+  }
+  .lm-stage {
+    overflow: hidden; /* so the rocket flies out of view */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 200px;
+    background: #fff;
+  }
+  .lm-mini {
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    height: 50px;
+    padding: 0 10px;
+    background: #fdfdfd;
+    border-top: 1px solid #eee;
+    box-shadow: inset 0 -1px 0 rgba(0, 0, 0, 0.12);
+  }
+  .lm-mini__tile {
+    display: block;
+    width: 40px;
+    height: 40px;
+    background: #fff;
+  }
+  .lm-mini__label {
+    margin-left: auto;
+    font-size: 0.7rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #727272;
+  }
+  .lm-info {
+    padding: 16px 20px 20px;
+  }
+  .lm-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  /* `.lm-page` outranks the article's own h2 and dl styles. */
+  .lm-page .lm-name {
+    margin: 0;
+    line-height: 1.2;
+    font-family: var(--font-oswald);
+    font-size: 1.5rem;
+    font-weight: 400;
+    color: #e60e0e;
+  }
+  .lm-play {
+    min-height: 36px;
+    padding: 0 18px;
+    border: 1px solid #e60e0e;
+    border-radius: 999px;
+    background: #fff;
+    color: #e60e0e;
+    font: inherit;
+    font-size: 0.75rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease;
+  }
+  .lm-play:hover,
+  .lm-play:focus-visible {
+    background: #e60e0e;
+    color: #fff;
+  }
+  .lm-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin: 10px 0 0;
+    padding: 0;
+    list-style: none;
+  }
+  .lm-tag {
+    padding: 2px 10px;
+    border-radius: 999px;
+    background: #f2f2f2;
+    color: #444;
+    font-size: 0.75rem;
+  }
+  .lm-tag--live {
+    background: #fde8e8;
+    color: #b00b0b;
+  }
+  .lm-tag--new {
+    background: #e8f1fd;
+    color: #0b4fb0;
+  }
+  .lm-summary {
+    margin: 12px 0;
+  }
+  .lm-when {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 4px 12px;
+    margin: 0;
+    font-size: 0.875rem;
+  }
+  .lm-page .lm-when dt {
+    margin: 0;
+    color: #727272;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-size: 0.7rem;
+    line-height: 1.6rem;
+  }
+  .lm-page .lm-when dd {
+    margin: 0;
+    line-height: 1.6rem;
+  }
+  .lm-note {
+    color: #727272;
+    font-size: 0.875rem;
+  }
+</style>
+
+<script>
+  import { playMotion, lookAt, blink as blinkMarks, type Motion } from '../../../scripts/logo-motion';
+
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const finePointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+  const random = (min: number, max: number) => min + Math.random() * (max - min);
+  const cards = [...document.querySelectorAll<HTMLElement>('.lm-card')];
+
+  /* ---------- Curious eye ---------- */
+  const eyeCard = cards.find((c) => c.dataset.motion === 'eye');
+  const eyeMarks = eyeCard ? [...eyeCard.querySelectorAll<SVGSVGElement>('.lm-mark--eye')] : [];
+  const MAX_LOOK = 4; // how far the pupil can move inside the hole (logo units)
+  // The card's eye also follows the pointer (desktop) or glances around (phones)
+  // between plays; while a play runs, it's left alone.
+  const look = (x: number, y: number) => lookAt(eyeMarks, x, y);
+  const blink = () => blinkMarks(eyeMarks);
+  let eyeShowRunning = false;
+  if (eyeMarks.length) {
+    if (finePointer) {
+      // Desktop: each pupil looks towards the mouse, further when it's further away.
+      let pending = false;
+      let px = 0, py = 0;
+      window.addEventListener('pointermove', (e) => {
+        px = e.clientX;
+        py = e.clientY;
+        if (pending || eyeShowRunning) return;
+        pending = true;
+        requestAnimationFrame(() => {
+          pending = false;
+          eyeMarks.forEach((m) => {
+            const r = m.getBoundingClientRect();
+            const dx = px - (r.left + r.width / 2);
+            const dy = py - (r.top + r.height * 0.42);
+            const dist = Math.hypot(dx, dy) || 1;
+            const reach = Math.min(1, dist / 150);
+            const pupil = m.querySelector<SVGGElement>('.lm-pupil');
+            if (pupil) pupil.style.transform = `translate(${((dx / dist) * reach * MAX_LOOK).toFixed(2)}px, ${((dy / dist) * reach * MAX_LOOK).toFixed(2)}px)`;
+          });
+        });
+      });
+    } else if (!reduceMotion) {
+      // Phones: glance around now and then, and look the way you scroll.
+      const glance = () => {
+        if (!eyeShowRunning) {
+          const a = random(0, Math.PI * 2);
+          const d = random(0.3, 1);
+          look(Math.cos(a) * d, Math.sin(a) * d);
+        }
+        window.setTimeout(glance, random(1400, 3000));
+      };
+      window.setTimeout(glance, 1500);
+      let lastY = window.scrollY;
+      window.addEventListener(
+        'scroll',
+        () => {
+          const y = window.scrollY;
+          if (!eyeShowRunning && Math.abs(y - lastY) > 4) look(0, y > lastY ? 1 : -1);
+          lastY = y;
+        },
+        { passive: true }
+      );
+    }
+    if (!reduceMotion) {
+      const randomBlink = () => {
+        blink();
+        window.setTimeout(randomBlink, random(3000, 6000));
+      };
+      window.setTimeout(randomBlink, random(2000, 4000));
+    }
+  }
+
+  /* ---------- Playing a card ---------- */
+  // One play at a time per card; both of its logos (large and real size) move together.
+  async function play(card: HTMLElement) {
+    if (card.dataset.busy) return;
+    card.dataset.busy = '1';
+    const motion = card.dataset.motion as Motion;
+    if (motion === 'eye') eyeShowRunning = true;
+    try {
+      await playMotion(motion, [...card.querySelectorAll<SVGSVGElement>('.lm-mark')]);
+    } finally {
+      if (motion === 'eye') eyeShowRunning = false;
+      delete card.dataset.busy;
+    }
+  }
+  cards.forEach((card) => card.querySelector('.lm-play')?.addEventListener('click', () => play(card)));
+
+  /* ---------- Auto-replay while a card is on screen ---------- */
+  if (!reduceMotion) {
+    const visible = new Set<HTMLElement>();
+    const observer = new IntersectionObserver(
+      (entries) =>
+        entries.forEach((e) => {
+          const card = e.target as HTMLElement;
+          if (e.isIntersecting) {
+            if (!visible.has(card)) window.setTimeout(() => play(card), 300);
+            visible.add(card);
+          } else {
+            visible.delete(card);
+          }
+        }),
+      { threshold: 0.4 }
+    );
+    cards.forEach((card, i) => {
+      observer.observe(card);
+      window.setInterval(() => {
+        if (visible.has(card) && !document.hidden) play(card);
+      }, Number(card.dataset.every) + i * 150);
+    });
+  }
+</script>
