@@ -37,6 +37,7 @@ const cast: {
   part: string;
   gives: string;
   stage: string;
+  origin: { word: string; ja: string; meaning: string };
   shape: string;
   colour: { hex: string; ink: string };
   acts: { act: string; summary: string }[];
@@ -52,6 +53,7 @@ const cast: {
     part: 'Explore thoughtfully',
     gives: 'Brings curiosity and thoughtful guidance.',
     stage: 'Curiosity',
+    origin: { word: 'pikon', ja: 'ピコン', meaning: 'the little ping of a light coming on, the moment you notice something new and it starts to make sense.' },
     shape: 'Ring',
     colour: { hex: '#F00B29', ink: '#000' },
     acts: [
@@ -70,6 +72,7 @@ const cast: {
     part: 'Imagine freely',
     gives: 'Brings imagination and adaptability.',
     stage: 'Possibility',
+    origin: { word: 'yura-yura', ja: 'ゆらゆら', meaning: 'a gentle, swaying motion, like water that is never quite still.' },
     shape: 'Square',
     colour: { hex: '#0041E0', ink: '#fff' },
     acts: [
@@ -88,6 +91,7 @@ const cast: {
     part: 'Act with purpose',
     gives: 'Brings patience and purposeful action.',
     stage: 'Action',
+    origin: { word: 'toki', ja: '時', meaning: 'time, or the moment when something happens.' },
     shape: 'Triangle',
     colour: { hex: '#FFC800', ink: '#000' },
     acts: [
@@ -106,6 +110,7 @@ const cast: {
     part: 'Hold space',
     gives: 'Brings empathy and resilience.',
     stage: 'Connection',
+    origin: { word: 'niko-niko', ja: 'ニコニコ', meaning: 'a warm, open smile.' },
     shape: 'Cross',
     colour: { hex: '#03964E', ink: '#000' },
     acts: [
@@ -239,6 +244,10 @@ const cycle = (['niko', 'piko', 'yura', 'toki'] as Who[]).map((id) => byId[id]);
                 <p class="mi-gives">{c.gives}</p>
                 <p class="mi-summary">{c.about}</p>
               </div>
+              <footer class="mi-origin">
+                <span>The name</span> From the Japanese <i>{c.origin.word}</i> (<span lang="ja">{c.origin.ja}</span>):{' '}
+                {c.origin.meaning}
+              </footer>
             </section>
           ))
         }
@@ -518,6 +527,22 @@ const cycle = (['niko', 'piko', 'yura', 'toki'] as Who[]).map((id) => byId[id]);
   }
   .mi-summary {
     margin: 6px 0 0;
+  }
+  /* Footer: the origin and meaning of the name */
+  .mi-origin {
+    padding: 10px 20px;
+    border-top: 1px solid #eee;
+    background: #fdfdfd;
+    color: #555;
+    font-size: 0.8125rem;
+    line-height: 1.5;
+  }
+  .mi-origin > span:first-child {
+    margin-right: 6px;
+    color: #727272;
+    font-size: 0.7rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
   }
 
   /* ---------- The flow: each part with the stage it leads to, joined by arrows ---------- */
