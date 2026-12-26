@@ -1,0 +1,605 @@
+---
+// Interplay lab: the brand's four characters (mascots) on one shared stage, with each one's two moves right
+// under it, then "Meet the characters": their parts as a cycle, followed by a card per character in that order.
+// Not linked from the menu and marked noindex. The stage is ported from the "Mascot motion system"
+// artifact; its engine lives in src/scripts/mascots.js.
+import Base from '../../../layouts/Base.astro';
+
+type Who = 'niko' | 'piko' | 'yura' | 'toki';
+
+// Two icons per mascot, both part of its identity:
+// - faces: the character icon, drawn on its brand colour.
+// - shapes: the identity icon used in the collective identity.
+const faces: Record<Who, string> = {
+  niko:
+    '<rect width="100" height="100" fill="#03964e"/><circle cx="31" cy="52" r="17" fill="#fef7e8"/><circle cx="69" cy="52" r="17" fill="#fef7e8"/><circle cx="34" cy="50" r="10" fill="#000"/><circle cx="72" cy="50" r="10" fill="#000"/><circle cx="37.5" cy="46" r="3.4" fill="#fff"/><circle cx="75.5" cy="46" r="3.4" fill="#fff"/>',
+  piko: '<rect width="100" height="100" fill="#f00b29"/><circle cx="50" cy="50" r="35" fill="#fef7e8"/><circle cx="56" cy="47" r="16" fill="#000"/><circle cx="61.5" cy="41" r="5.2" fill="#fff"/>',
+  yura: '<rect width="100" height="100" fill="#0041e0"/><rect x="20" y="20" width="60" height="60" rx="7" fill="#fff"/><rect x="42" y="26" width="32" height="32" rx="3" fill="#000"/><circle cx="64.5" cy="34" r="4.6" fill="#fff"/>',
+  toki: '<rect width="100" height="100" fill="#ffc800"/><path d="M50 18 84 78H16Z" fill="#fff" stroke="#fff" stroke-width="9" stroke-linejoin="round"/><path d="M50 45 67 73H33Z" fill="#000" stroke="#000" stroke-width="3" stroke-linejoin="round"/><circle cx="54" cy="59" r="4.2" fill="#fff"/>',
+};
+const shapes: Record<Who, string> = {
+  niko: '<path d="M6 6 26 26M26 6 6 26" stroke="#03964e" stroke-width="9" stroke-linecap="round"/>',
+  piko: '<circle cx="16" cy="16" r="10.5" fill="none" stroke="#f00b29" stroke-width="9"/>',
+  yura: '<rect x="2" y="2" width="28" height="28" rx="4" fill="#0041e0"/>',
+  toki: '<path d="M16 4 29 27H3Z" fill="#ffc800" stroke="#ffc800" stroke-width="4" stroke-linejoin="round"/>',
+};
+
+// In stage order: the engine places them left to right as Piko, Yura, Toki, Niko (and as a 2 × 2 grid
+// on phones), so the move panels under the stage line up with them.
+// engine: the mascot's name inside src/scripts/mascots.js. ink: text colour that reads on the brand colour.
+const cast: {
+  id: Who;
+  name: string;
+  engine: string;
+  role: string;
+  traits: string[];
+  about: string;
+  part: string;
+  gives: string;
+  stage: string;
+  shape: string;
+  colour: { hex: string; ink: string };
+  acts: { act: string; summary: string }[];
+}[] = [
+  {
+    id: 'piko',
+    name: 'Piko',
+    engine: 'red',
+    role: 'The Thoughtful Steward',
+    traits: ['Confident', 'Curious', 'Open-minded'],
+    about:
+      'Confident without being controlling. Piko leads by listening, observing and asking questions. Open to different perspectives, always willing to discover something new.',
+    part: 'Explore thoughtfully',
+    gives: 'Brings curiosity and thoughtful guidance.',
+    stage: 'Curiosity',
+    shape: 'Ring',
+    colour: { hex: '#F00B29', ink: '#000' },
+    acts: [
+      { act: 'Inspect', summary: 'Walks over to one of the others and takes a long, careful look.' },
+      { act: 'Double take', summary: 'Glances one way, then snaps round to look again.' },
+    ],
+  },
+  {
+    id: 'yura',
+    name: 'Yura',
+    engine: 'blue',
+    role: 'The Free Spirit',
+    traits: ['Calm', 'Playful', 'Imaginative'],
+    about:
+      'Calm in chaos, playful in spirit. Yura sees possibilities where others see limitations. It delights in unexpected transformations, bending expectations without losing its composure.',
+    part: 'Imagine freely',
+    gives: 'Brings imagination and adaptability.',
+    stage: 'Possibility',
+    shape: 'Square',
+    colour: { hex: '#0041E0', ink: '#fff' },
+    acts: [
+      { act: 'Yin yang', summary: 'Splits into two drops that circle one another, then flow back into one.' },
+      { act: 'Burst', summary: 'Bursts into a ring of drops that hang in the air and are drawn home.' },
+    ],
+  },
+  {
+    id: 'toki',
+    name: 'Toki',
+    engine: 'yellow',
+    role: 'The Steady Flame',
+    traits: ['Patient', 'Courageous', 'Decisive'],
+    about:
+      'Courageous but never reckless. Toki understands that strength is knowing when to act. It observes quietly, gathers focus and moves with conviction at precisely the right moment.',
+    part: 'Act with purpose',
+    gives: 'Brings patience and purposeful action.',
+    stage: 'Action',
+    shape: 'Triangle',
+    colour: { hex: '#FFC800', ink: '#000' },
+    acts: [
+      { act: 'Flare up', summary: 'Crouches low, then flares up tall and throws sparks.' },
+      { act: 'Left', summary: 'Darts to the left with its fire streaming behind, then settles.' },
+    ],
+  },
+  {
+    id: 'niko',
+    name: 'Niko',
+    engine: 'green',
+    role: 'The Open Heart',
+    traits: ['Open-hearted', 'Empathetic', 'Resilient'],
+    about:
+      'Niko connects without forcing closeness. It recognises differences, creates space for others and respects boundaries. Its strength lies in holding tension, adapting to resistance and nurturing connections through mutual respect.',
+    part: 'Hold space',
+    gives: 'Brings empathy and resilience.',
+    stage: 'Connection',
+    shape: 'Cross',
+    colour: { hex: '#03964E', ink: '#000' },
+    acts: [
+      { act: 'Circle', summary: 'Grows new rings until four links close a circle, then lets go one by one.' },
+      { act: 'Reach', summary: 'The rings part, one turns away, and the other reaches out to hold it again.' },
+    ],
+  },
+];
+const byId = Object.fromEntries(cast.map((c) => [c.id, c])) as Record<Who, (typeof cast)[number]>;
+// The collective identity reads as a cycle that starts with Niko.
+const cycle = (['niko', 'piko', 'yura', 'toki'] as Who[]).map((id) => byId[id]);
+---
+
+<Base
+  title="Interplay lab"
+  description="Interplay: exploring human and agentic AI systems through four characters. Different minds. Shared possibilities."
+  noindex
+>
+  <article class="page mi-page">
+    <header class="post-header">
+      <h1 class="section-title">Interplay lab</h1>
+    </header>
+    <div class="post-content">
+      <p class="mi-tagline">Different minds. Shared possibilities.</p>
+      <p>
+        Interplay explores how people, AI agents and the systems around them shape each other over time. Through
+        four expressive characters, it makes ideas about intelligence, agency, collaboration and uncertainty easier
+        to grasp: playful, approachable and human.
+      </p>
+      <p>
+        Its central idea is that intelligence isn't only what one mind knows or does. It is also what grows out of
+        the interaction between minds. That leaves room to explore cooperation, disagreement, negotiation,
+        decision-making and adaptation, without assuming that everything ends in harmony.
+      </p>
+      <p>
+        Piko, Yura, Toki and Niko aren't fixed roles in a system. Each stands for a different way of thinking,
+        acting and relating. On the stage below they notice and answer one another. Press a move under a character
+        to play it.
+      </p>
+
+      <section class="mi-show" aria-label="Stage">
+        <div class="mi-tools">
+          <label class="mi-wind" for="mi-wind">
+            <span>Wind</span>
+            <input id="mi-wind" type="range" min="-100" max="100" value="15" step="1" />
+            <output id="mi-windOut" for="mi-wind">Light, to the right</output>
+          </label>
+          <div class="mi-buttons">
+            <button type="button" class="mi-btn" id="mi-buildAll">Build all</button>
+            <button type="button" class="mi-btn" id="mi-ptsBtn" aria-pressed="false">Anchor points</button>
+            <button type="button" class="mi-btn" id="mi-settle" aria-pressed="false">Logo pose</button>
+            <button type="button" class="mi-btn" id="mi-pause" aria-pressed="false">Pause</button>
+          </div>
+        </div>
+        <div class="mi-stage" id="mi-stage">
+          <canvas
+            id="mi-gl"
+            role="img"
+            aria-label="Four animated characters: Piko, a red ring; Yura, a blue liquid drop; Toki, a yellow flame; and Niko, a green knot"
+          ></canvas>
+          <canvas id="mi-over" aria-hidden="true"></canvas>
+          <p id="mi-msg">Loading the characters</p>
+        </div>
+        <div class="mi-controls">
+          {
+            cast.map((c) => (
+              <section class="mi-ctrl" style={`background:${c.colour.hex};color:${c.colour.ink}`} aria-label={`${c.name}'s moves`}>
+                <h3 class="mi-ctrl__name">
+                  {c.name} <span>{c.role}</span>
+                </h3>
+                <ul class="mi-moves">
+                  {c.acts.map((a) => (
+                    <li>
+                      <button type="button" class="mi-play" data-who={c.engine} data-act={a.act} data-label={a.act}>
+                        {a.act}
+                      </button>
+                      <p>{a.summary}</p>
+                    </li>
+                  ))}
+                </ul>
+              </section>
+            ))
+          }
+        </div>
+        <p class="mi-hint">
+          You can also click a character on the stage, move the pointer to stir the air, or swipe fast across Yura to
+          flick drops.
+        </p>
+      </section>
+
+      <h2 class="mi-heading">Meet the characters</h2>
+      <p>
+        Niko creates space for different perspectives. Piko explores with curiosity and care. Yura discovers new
+        possibilities through imagination. Toki turns those possibilities into purposeful action, creating new
+        experiences and opportunities for connection.
+      </p>
+      <ol class="mi-flow" aria-label="The flow">
+        {
+          cycle.map((c) => (
+            <li>
+              <svg viewBox="0 0 32 32" role="img" aria-label={`${c.name}'s identity icon`} set:html={shapes[c.id]} />
+              <div>
+                <b>{c.part}</b>
+                <span>{c.stage}</span>
+              </div>
+            </li>
+          ))
+        }
+      </ol>
+
+      <div class="mi-chars">
+        {
+          cycle.map((c) => (
+            <section class="mi-card mi-char" aria-labelledby={`mi-${c.id}`}>
+              <div class="mi-info">
+                <div class="mi-who">
+                  <svg class="mi-who__face" viewBox="0 0 100 100" role="img" aria-label={`${c.name}'s character icon`} set:html={faces[c.id]} />
+                  <h3 class="mi-name" id={`mi-${c.id}`}>
+                    {c.name} <span>{c.role}</span>
+                  </h3>
+                  <p class="mi-part">
+                    <b>{c.part}</b>
+                    <svg viewBox="0 0 32 32" role="img" aria-label={`${c.name}'s identity icon`} set:html={shapes[c.id]} />
+                  </p>
+                </div>
+                <ul class="mi-tags">
+                  {c.traits.map((t) => (
+                    <li class="mi-tag">{t}</li>
+                  ))}
+                </ul>
+                <p class="mi-gives">{c.gives}</p>
+                <p class="mi-summary">{c.about}</p>
+              </div>
+            </section>
+          ))
+        }
+      </div>
+    </div>
+  </article>
+</Base>
+
+<style is:global>
+  /* ---------- Layout ---------- */
+  .mi-page .post-content > p {
+    max-width: 40em;
+  }
+  .mi-card {
+    border: 1px solid #e3e3e3;
+    border-radius: 12px;
+    overflow: hidden;
+    background: #fff;
+  }
+
+  .mi-page .mi-tagline {
+    margin: 0 0 16px;
+    font-family: var(--font-oswald);
+    font-size: 1.5rem;
+    line-height: 1.3;
+  }
+
+  /* ---------- Shared stage: wider than the text column, so the four fit in a row ---------- */
+  .mi-show {
+    --mi-w: min(1180px, calc(100vw - 32px));
+    width: var(--mi-w);
+    margin: 24px 0 8px calc((100% - var(--mi-w)) / 2); /* centred on the text column */
+    border: 1px solid #e3e3e3;
+    border-radius: 12px;
+    overflow: hidden;
+    background: #fef7e8; /* the mascots' own cream */
+  }
+  .mi-tools {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px 16px;
+    padding: 12px 16px;
+    background: #fff;
+    border-bottom: 1px solid #eee;
+  }
+  .mi-wind {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 0.875rem;
+  }
+  .mi-wind span {
+    font-size: 0.7rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #727272;
+  }
+  .mi-wind input {
+    width: min(180px, 36vw);
+    accent-color: #e60e0e;
+  }
+  .mi-wind output {
+    min-width: 9.5em;
+  }
+  .mi-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .mi-stage {
+    position: relative;
+    height: clamp(320px, 36vw, 440px);
+  }
+  #mi-gl,
+  #mi-over {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    display: block;
+  }
+  #mi-gl {
+    touch-action: pan-y;
+  }
+  #mi-over {
+    pointer-events: none;
+  }
+  #mi-msg {
+    position: absolute;
+    inset: auto 16px 16px;
+    margin: 0;
+    text-align: center;
+  }
+  .mi-hint {
+    margin: 0;
+    padding: 10px 16px;
+    background: #fff;
+    color: #727272;
+    font-size: 0.875rem;
+  }
+  @media screen and (max-width: 700px) {
+    .mi-stage {
+      height: min(125vw, 560px);
+    }
+  }
+
+  /* ---------- Moves: one coloured panel under each mascot ---------- */
+  .mi-controls {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  @media screen and (max-width: 700px) {
+    /* the stage shows the four as a 2 × 2 grid here: Piko and Yura above, Toki and Niko below */
+    .mi-controls {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+  .mi-ctrl {
+    padding: 14px 16px 18px;
+  }
+  .mi-page .mi-ctrl__name {
+    margin: 0;
+    font-family: var(--font-oswald);
+    font-size: 1.375rem;
+    font-weight: 400;
+    line-height: 1.2;
+    color: inherit;
+  }
+  .mi-ctrl__name span {
+    display: block;
+    font-size: 0.875rem;
+  }
+  .mi-moves {
+    margin: 12px 0 0;
+    padding: 0;
+    list-style: none;
+  }
+  .mi-moves li + li {
+    margin-top: 12px;
+  }
+  .mi-moves p {
+    margin: 6px 0 0;
+    font-size: 0.8125rem;
+    line-height: 1.4;
+  }
+  .mi-play {
+    min-height: 36px;
+    padding: 0 16px;
+    border: 0;
+    border-radius: 999px;
+    background: #fef7e8;
+    color: #14110c;
+    font: inherit;
+    font-size: 0.75rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease;
+  }
+  .mi-play:hover,
+  .mi-play:focus-visible {
+    background: #fff;
+  }
+  .mi-play:focus-visible {
+    outline: 3px solid #14110c;
+    outline-offset: 2px;
+  }
+  .mi-play[data-busy] {
+    background: #14110c;
+    color: #fef7e8;
+    cursor: default;
+  }
+
+  /* ---------- Toolbar buttons: the pill of the logo motion lab ---------- */
+  .mi-btn {
+    min-height: 36px;
+    padding: 0 18px;
+    border: 1px solid #e60e0e;
+    border-radius: 999px;
+    background: #fff;
+    color: #e60e0e;
+    font: inherit;
+    font-size: 0.75rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease;
+  }
+  .mi-btn:hover,
+  .mi-btn:focus-visible,
+  .mi-btn[aria-pressed='true'] {
+    background: #e60e0e;
+    color: #fff;
+  }
+
+  /* ---------- Character cards: one per row ---------- */
+  .mi-page .mi-heading {
+    margin: 40px 0 12px;
+    font-family: var(--font-oswald);
+    font-weight: 400;
+  }
+  .mi-chars {
+    display: grid;
+    gap: 24px;
+    margin: 20px 0 24px;
+  }
+  /* The character icon next to the name and subtitle */
+  .mi-who {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px 14px;
+  }
+  .mi-who__face {
+    flex: none;
+    width: 56px;
+    height: 56px;
+    border-radius: 8px;
+  }
+  /* On the right: the mascot's part in the collective identity, beside its identity icon */
+  .mi-page .mi-part {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 0 0 0 auto;
+  }
+  .mi-part b {
+    font-family: var(--font-oswald);
+    font-size: 1.25rem;
+    font-weight: 400;
+    line-height: 1.2;
+    text-align: right;
+  }
+  .mi-part svg {
+    flex: none;
+    width: 40px;
+    height: 40px;
+  }
+  .mi-info {
+    padding: 16px 20px 20px;
+  }
+  /* `.mi-page` outranks the article's own heading styles. */
+  .mi-page .mi-name {
+    margin: 0;
+    line-height: 1.2;
+    font-family: var(--font-oswald);
+    font-size: 1.5rem;
+    font-weight: 400;
+    color: #e60e0e;
+  }
+  .mi-page .mi-name span {
+    display: block;
+    margin-top: 2px;
+    font-size: 0.875rem;
+    color: #444;
+  }
+  .mi-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin: 10px 0 0;
+    padding: 0;
+    list-style: none;
+  }
+  .mi-tag {
+    padding: 2px 10px;
+    border-radius: 999px;
+    background: #f2f2f2;
+    color: #444;
+    font-size: 0.75rem;
+  }
+  .mi-page .mi-gives {
+    margin: 12px 0 0;
+    font-weight: 600;
+  }
+  .mi-summary {
+    margin: 6px 0 0;
+  }
+
+  /* ---------- The flow: each part with the stage it leads to, joined by arrows ---------- */
+  .mi-flow {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px 36px;
+    margin: 24px 0 28px;
+    padding: 0;
+    list-style: none;
+  }
+  .mi-flow li {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .mi-flow li + li::before {
+    content: '→';
+    position: absolute;
+    top: 50%;
+    left: -28px;
+    transform: translateY(-50%);
+    color: #e60e0e;
+    font-size: 1.25rem;
+  }
+  .mi-flow svg {
+    flex: none;
+    width: 32px;
+    height: 32px;
+  }
+  .mi-flow b {
+    display: block;
+    font-family: var(--font-oswald);
+    font-size: 1.25rem;
+    font-weight: 400;
+    line-height: 1.2;
+  }
+  .mi-flow span {
+    display: block;
+    margin-top: 2px;
+    color: #e60e0e;
+    font-size: 0.75rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+  }
+  @media screen and (max-width: 600px) {
+    /* one step per line, the arrows pointing down */
+    .mi-flow {
+      grid-template-columns: 1fr;
+      gap: 28px;
+    }
+    .mi-flow li + li::before {
+      content: '↓';
+      top: -26px;
+      left: 6px;
+      transform: none;
+    }
+  }
+</style>
+
+<script>
+  import { startMascots } from '../../../scripts/mascots.js';
+
+  const mascots = startMascots();
+  (window as unknown as { mascotLab: typeof mascots }).mascotLab = mascots; // for checking from the console
+
+  /* ---------- Move buttons ---------- */
+  // Each button plays one of a mascot's own moves (data-who, data-act) on the stage right above it.
+  // It shows "Playing" until the move ends.
+  document.querySelectorAll<HTMLButtonElement>('.mi-play').forEach((button) => {
+    button.addEventListener('click', () => {
+      if (button.dataset.busy) return;
+      const { who, act, label } = button.dataset;
+      const seconds = who && act ? mascots.act(who, act) : 0;
+      if (!seconds) return;
+      button.dataset.busy = '1';
+      button.textContent = 'Playing';
+      window.setTimeout(() => {
+        delete button.dataset.busy;
+        button.textContent = label ?? act ?? '';
+      }, seconds * 1000);
+    });
+  });
+</script>
